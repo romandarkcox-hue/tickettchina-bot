@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-URC-2026-12-08-18671",
-      "time": 1795340742.6582263
-    },
-    {
       "id": "KJA-HRB-2026-12-03-10894",
       "time": 1795342537.352602
     },
@@ -359,28 +355,14 @@
     {
       "id": "KHV-BJS-2026-11-30-8200",
       "time": 1795943751.4352074
+    },
+    {
+      "id": "MOW-HRB-2026-12-02-17981",
+      "time": 1795945545.6154823
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "6547",
-      "link": "/search/MOW0212HRB1?t=DP17962467001796343300001310SVOKJAHRB_3b1b8b655cc044038203d244dcf86eab_18130&search_date=29112026&expected_price_uuid=01a225be-ed1c-8030-a576-8da8ecab9a0d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=dCiG9v9E8wor7FrFUZyk0A&expected_price_source=share&expected_price_currency=rub&expected_price=18130",
-      "origin_airport": "SVO",
-      "destination_airport": "HRB",
-      "departure_at": "2026-12-02T21:25:00+03:00",
-      "airline": "DP",
-      "destination": "HRB",
-      "origin": "MOW",
-      "price": 18130,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1310,
-      "duration_to": 505,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22
-    },
     {
       "flight_number": "2891",
       "link": "/search/IKT1812HRB1?t=IO17976300001797639600000160IKTHRB_eafdfda050ec1aaa40c941450dccbd5a_9435&search_date=28112026&expected_price_uuid=01a223d7-c547-8030-eb79-e29b68c338fe&static_fare_key=TY%7CP1%7CH1%7CL1_1_15%7CCH1%7CR1%7CTBC1&itinerary_key=quTUmvmDH5ojthgzL-fINQ&expected_price_source=share&expected_price_currency=rub&expected_price=9435",
@@ -684,6 +666,7 @@
     2591380,
     7377942,
     2665866,
-    5422901
+    5422901,
+    10377274
   ]
 }
