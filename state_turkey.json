@@ -419,28 +419,13 @@
     {
       "id": "IST-BAK-2026-12-09-7436",
       "time": 1795950067.2992558
+    },
+    {
+      "id": "AYT-AER-2026-12-14-9972",
+      "time": 1795951853.1633408
     }
   ],
   "queue": [
-    {
-      "flight_number": "3037",
-      "link": "/search/AYT0112AER1?t=A417961588001796223600001080AYTSAWISTAER_5be00ad987675dcd7f805b1380c244c9_9975&search_date=29112026&expected_price_uuid=01a225a4-b4f6-8030-6c93-646a121607fc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pRiRJ69Rl8Tgspv4vn2IAw&expected_price_source=share&expected_price_currency=rub&expected_price=9975",
-      "origin_airport": "AYT",
-      "destination_airport": "AER",
-      "departure_at": "2026-12-01T21:00:00+03:00",
-      "airline": "VF",
-      "destination": "AER",
-      "origin": "AYT",
-      "price": 9975,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1080,
-      "duration_to": 205,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "3554",
       "link": "/search/AYT2712KZN1?t=U617983572001798374000000280AYTKZN_8c45459ad541d1f6c2f6a8d971a543f7_10783&search_date=29112026&expected_price_uuid=01a225c0-1a82-8030-6414-033bb77289fe&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=QUGS2Sk115XBdOYYiWzUJA&expected_price_source=share&expected_price_currency=rub&expected_price=10783",
@@ -742,6 +727,7 @@
     4946510,
     2614824,
     4210043,
-    5174229
+    5174229,
+    3726841
   ]
 }
