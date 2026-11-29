@@ -279,28 +279,13 @@
     {
       "id": "DXB-MOW-2026-12-23-11933",
       "time": 1795944936.20121
+    },
+    {
+      "id": "DXB-LED-2026-11-30-14314",
+      "time": 1795946733.1541438
     }
   ],
   "queue": [
-    {
-      "flight_number": "716",
-      "link": "/search/DXB2312LED1?t=UT17980431001798106700001120DWCVKOLED_032cb2949f85ca13cec195f22b5909d0_14296&search_date=29112026&expected_price_uuid=01a225d7-4f59-8030-a642-bb9862a74b1c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=rLMVyseBACDgiF_HEGdimA&expected_price_source=share&expected_price_currency=rub&expected_price=14296",
-      "origin_airport": "DWC",
-      "destination_airport": "LED",
-      "departure_at": "2026-12-23T16:25:00+04:00",
-      "airline": "UT",
-      "destination": "LED",
-      "origin": "DXB",
-      "price": 14296,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1120,
-      "duration_to": 480,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "300",
       "link": "/search/SHJ0512BAK1?t=G917964696001796484600000250SHJGYD_c2b0d187d0c934fdd235405c755a827e_15464&search_date=27112026&expected_price_uuid=01a21e25-0947-8030-6bbf-dfd26262388f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=U_R0QhPjvVtCpj0rsnnc1Q&expected_price_source=share&expected_price_currency=rub&expected_price=15465",
