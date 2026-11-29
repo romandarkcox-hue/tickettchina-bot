@@ -106,7 +106,8 @@
   4937812,
   2565306,
   7545011,
-  4706928
+  4706928,
+  4811454
  ],
  "wish_order": {
   "morning": [
@@ -193,9 +194,9 @@
  "done_morning": "2026-11-29",
  "done_day": "2026-11-29",
  "done_night": "2026-11-28",
- "done_history": "2026-11-28",
+ "done_history": "2026-11-29",
  "done_vk_morning": "2026-11-29",
  "done_vk_day": "2026-11-29",
  "done_vk_night": "2026-11-28",
- "done_vk_history": "2026-11-28"
+ "done_vk_history": "2026-11-29"
 }
