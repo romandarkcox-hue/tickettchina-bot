@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MRV-DXB-2026-11-24-12037",
-      "time": 1795336529.2170749
-    },
-    {
       "id": "EVN-SHJ-2026-11-28-17472",
       "time": 1795338338.6462963
     },
@@ -279,27 +275,13 @@
     {
       "id": "MOW-SHJ-2026-12-13-8716",
       "time": 1795939532.6779358
+    },
+    {
+      "id": "EVN-DXB-2026-12-05-14358",
+      "time": 1795941330.0467138
     }
   ],
   "queue": [
-    {
-      "flight_number": "3393",
-      "link": "/search/EVN0312DXB1?t=A417962872001796431500002405EVNKRRDWC_35d4980fbd31ff810fea695a4ad5fd89_14148&search_date=28112026&expected_price_uuid=01a22480-f614-8031-20ac-4043a0bcdec0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Awcp61nFaignhbwDYQK24g&expected_price_source=share&expected_price_currency=rub&expected_price=14148",
-      "origin_airport": "EVN",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-03T08:40:00+04:00",
-      "airline": "3F",
-      "destination": "DXB",
-      "origin": "EVN",
-      "price": 14148,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 2405,
-      "duration_to": 375,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 8.28255820807545
-    },
     {
       "flight_number": "7549",
       "link": "/search/BAK1112DXB1?t=FS17970027001797076500001230GYDSCODXB_a778ce71527801353bad465677e9426c_16397&search_date=28112026&expected_price_uuid=01a2216d-ff3c-8030-2c43-c1ebf74deeaa&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ovVWBGVkv2rwTrgsc3rniw&expected_price_source=share&expected_price_currency=rub&expected_price=16310",
