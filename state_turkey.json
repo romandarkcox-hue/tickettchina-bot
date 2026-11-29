@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "KRR-IST-2026-11-23-3690",
-      "time": 1795330866.3077514
-    },
-    {
-      "id": "EVN-IST-2026-12-15-6520",
-      "time": 1795332654.4428575
-    },
-    {
       "id": "KZN-AYT-2026-11-24-5076",
       "time": 1795334461.2679493
     },
@@ -423,27 +415,13 @@
     {
       "id": "KRR-IST-2026-12-01-3690",
       "time": 1795935666.2752984
+    },
+    {
+      "id": "TBS-IST-2026-12-10-6766",
+      "time": 1795937455.2823288
     }
   ],
   "queue": [
-    {
-      "flight_number": "228",
-      "link": "/search/TBS1012IST1?t=VF17968827001796888700000160TBSSAW_078b09435efae7beb16aac921ebbfa3a_6766&search_date=29112026&expected_price_uuid=01a225af-f479-8031-27f4-8ff2027deb38&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=afRty9eSVKI1E-GlOWjosA&expected_price_source=share&expected_price_currency=rub&expected_price=6766",
-      "origin_airport": "TBS",
-      "destination_airport": "SAW",
-      "departure_at": "2026-12-10T06:05:00+04:00",
-      "airline": "VF",
-      "destination": "IST",
-      "origin": "TBS",
-      "price": 6766,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 160,
-      "duration_to": 160,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 6.827586206896552
-    },
     {
       "flight_number": "5051",
       "link": "/search/AER2911AYT1?t=A417959716001795980600000150AERAYT_2669bb8bc6f302d5c213fd8d6e64d921_4785&search_date=29112026&expected_price_uuid=01a225be-1661-8030-e56c-132a7802e47a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=TvRQuSYrV-9fY2VNbvvcSg&expected_price_source=share&expected_price_currency=rub&expected_price=4785",
@@ -883,6 +861,7 @@
     1634109,
     4829528,
     7101268,
-    910081
+    910081,
+    4787449
   ]
 }
