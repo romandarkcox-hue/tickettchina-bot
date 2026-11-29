@@ -419,27 +419,13 @@
     {
       "id": "MOW-AYT-2026-11-30-3600",
       "time": 1795932176.7049289
+    },
+    {
+      "id": "LED-AYT-2026-11-29-6840",
+      "time": 1795933851.2325985
     }
   ],
   "queue": [
-    {
-      "flight_number": "624",
-      "link": "/search/LED2911AYT1?t=DP17959692001796040600001190LEDVKOAYT_46dc067304d501a6cc1707668b085e42_5999&search_date=29112026&expected_price_uuid=01a225d1-f4e2-8030-e89a-0e06c52a3970&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=kxmjqrIK94nbLafNlj3g4Q&expected_price_source=share&expected_price_currency=rub&expected_price=5999",
-      "origin_airport": "LED",
-      "destination_airport": "AYT",
-      "departure_at": "2026-11-29T16:20:00+03:00",
-      "airline": "6R",
-      "destination": "AYT",
-      "origin": "LED",
-      "price": 5999,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1190,
-      "duration_to": 410,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 14.960919540229886
-    },
     {
       "flight_number": "769",
       "link": "/search/KRR0112IST1?t=DP17961426001796151600000150KRRIST_3762b90bd7d69a3453a79d04f94d5155_3690&search_date=29112026&expected_price_uuid=01a225d8-e8a0-8030-ac97-d279f1480273&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6D7LCIluI_u7w6aNhXsvtg&expected_price_source=share&expected_price_currency=rub&expected_price=3690",
@@ -913,6 +899,7 @@
     7050985,
     4805301,
     1634109,
-    4829528
+    4829528,
+    7101268
   ]
 }
