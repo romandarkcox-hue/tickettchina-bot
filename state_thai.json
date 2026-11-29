@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MSQ-HKT-2026-11-22-33943",
-      "time": 1795337437.7062151
-    },
-    {
       "id": "BKK-MOW-2026-11-24-21581",
       "time": 1795339256.0771775
     },
@@ -267,27 +263,13 @@
     {
       "id": "VVO-BKK-2026-11-30-17293",
       "time": 1795940446.5728347
+    },
+    {
+      "id": "LED-HKT-2026-11-30-22325",
+      "time": 1795942239.589179
     }
   ],
   "queue": [
-    {
-      "flight_number": "29",
-      "link": "/search/LED3011HKT1?t=SU17960544001796112000000720LEDSVOHKT_518cf11c74900551b1ccbefbf580b861_22608&search_date=29112026&expected_price_uuid=01a225f2-df60-8030-aa9f-84bd70171a4c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=uzw0E52AazJ40BKv-ZEslQ&expected_price_source=share&expected_price_currency=rub&expected_price=22608",
-      "origin_airport": "LED",
-      "destination_airport": "HKT",
-      "departure_at": "2026-11-30T16:00:00+03:00",
-      "airline": "SU",
-      "destination": "HKT",
-      "origin": "LED",
-      "price": 22608,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 720,
-      "duration_to": 630,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 14.75574712643678
-    },
     {
       "flight_number": "6526",
       "link": "/search/OVB3011HKT1?t=SU17960250001796112000001450OVBSVOHKT_d6ce25923ce630d026a992306c17e59a_27211&search_date=29112026&expected_price_uuid=01a225f1-5364-8030-ebb2-524fe7af55a3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=SiQlWNRU1V0_oYLa9Oaqzw&expected_price_source=share&expected_price_currency=rub&expected_price=27211",
