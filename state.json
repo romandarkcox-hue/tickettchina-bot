@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KJA-HRB-2026-12-03-10894",
-      "time": 1795342537.352602
-    },
-    {
       "id": "LED-BJS-2026-12-08-18717",
       "time": 1795344345.2603467
     },
@@ -359,28 +355,14 @@
     {
       "id": "MOW-HRB-2026-12-02-17981",
       "time": 1795945545.6154823
+    },
+    {
+      "id": "IKT-HRB-2026-12-18-9435",
+      "time": 1795947339.4009871
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "2891",
-      "link": "/search/IKT1812HRB1?t=IO17976300001797639600000160IKTHRB_eafdfda050ec1aaa40c941450dccbd5a_9435&search_date=28112026&expected_price_uuid=01a223d7-c547-8030-eb79-e29b68c338fe&static_fare_key=TY%7CP1%7CH1%7CL1_1_15%7CCH1%7CR1%7CTBC1&itinerary_key=quTUmvmDH5ojthgzL-fINQ&expected_price_source=share&expected_price_currency=rub&expected_price=9435",
-      "origin_airport": "IKT",
-      "destination_airport": "HRB",
-      "departure_at": "2026-12-18T21:40:00+08:00",
-      "airline": "IO",
-      "destination": "HRB",
-      "origin": "IKT",
-      "price": 9435,
-      "gate": "ИрАэро",
-      "return_transfers": 0,
-      "duration": 160,
-      "duration_to": 160,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 20
-    },
     {
       "flight_number": "6475",
       "link": "/search/LED0312HRB1?t=SU17962842001796343300000685LEDKJAHRB_bd8fb4e53056b69be0e9a0a0fc740549_20945&search_date=29112026&expected_price_uuid=01a2250e-d617-8031-2bca-8add747a3425&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=yqokmEl9CwTNoEdrT0SUFw&expected_price_source=share&expected_price_currency=rub&expected_price=20945",
@@ -667,6 +649,7 @@
     7377942,
     2665866,
     5422901,
-    10377274
+    10377274,
+    9263545
   ]
 }
