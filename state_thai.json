@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "HKT-MOW-2026-12-18-22741",
-      "time": 1795341048.3828151
-    },
-    {
-      "id": "HKT-LED-2026-12-18-26404",
-      "time": 1795342840.5685017
-    },
-    {
       "id": "TAS-BKK-2026-11-23-13356",
       "time": 1795414999.8390584
     },
@@ -271,28 +263,13 @@
     {
       "id": "BKK-MOW-2026-12-27-18188",
       "time": 1795945841.0892236
+    },
+    {
+      "id": "HKT-MOW-2026-12-26-18633",
+      "time": 1795947641.5031698
     }
   ],
   "queue": [
-    {
-      "flight_number": "5522",
-      "link": "/search/HKT2612MOW1?t=C617983008001798393800001790HKTTASDME_a0de58ffae38748693fab91a13e70478_18633&search_date=29112026&expected_price_uuid=01a225f4-8999-8031-6372-2fcc2df1cf06&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ilT1QMj6s96J9khMjzq1LA&expected_price_source=share&expected_price_currency=rub&expected_price=18633",
-      "origin_airport": "HKT",
-      "destination_airport": "DME",
-      "departure_at": "2026-12-26T16:00:00+07:00",
-      "airline": "C6",
-      "destination": "MOW",
-      "origin": "HKT",
-      "price": 18633,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1790,
-      "duration_to": 700,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "530",
       "link": "/search/HKT2212LED1?t=C617979291001797978900001070HKTTASLED_79c4336aad7589a5e71ab694bea5203d_21642&search_date=29112026&expected_price_uuid=01a225e8-b99b-8030-624b-c40b22e83a15&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gSGG7hBEtcy9md-fQUPzMA&expected_price_source=share&expected_price_currency=rub&expected_price=21642",
