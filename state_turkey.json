@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IST-BAK-2026-12-17-6564",
-      "time": 1795345266.2664714
-    },
-    {
       "id": "AYT-AER-2026-12-16-9597",
       "time": 1795347058.242517
     },
@@ -419,28 +415,13 @@
     {
       "id": "TAS-IST-2026-11-30-11134",
       "time": 1795948254.3707182
+    },
+    {
+      "id": "IST-BAK-2026-12-09-7436",
+      "time": 1795950067.2992558
     }
   ],
   "queue": [
-    {
-      "flight_number": "854",
-      "link": "/search/IST0712BAK1?t=PC17966850001796698200000160SAWGYD_ceb1dc79698ed3d58bf7960f19f54da2_7460&search_date=29112026&expected_price_uuid=01a2251d-8ddb-8031-65d9-8a0c6a414aa1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=hvJ0hq21tu-U66sBhC7fFA&expected_price_source=share&expected_price_currency=rub&expected_price=7460",
-      "origin_airport": "SAW",
-      "destination_airport": "GYD",
-      "departure_at": "2026-12-07T23:10:00+03:00",
-      "airline": "PC",
-      "destination": "BAK",
-      "origin": "IST",
-      "price": 7460,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 160,
-      "duration_to": 160,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "3037",
       "link": "/search/AYT0112AER1?t=A417961588001796223600001080AYTSAWISTAER_5be00ad987675dcd7f805b1380c244c9_9975&search_date=29112026&expected_price_uuid=01a225a4-b4f6-8030-6c93-646a121607fc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pRiRJ69Rl8Tgspv4vn2IAw&expected_price_source=share&expected_price_currency=rub&expected_price=9975",
@@ -760,6 +741,7 @@
     2446494,
     4946510,
     2614824,
-    4210043
+    4210043,
+    5174229
   ]
 }
