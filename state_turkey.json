@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AYT-AER-2026-12-16-9597",
-      "time": 1795347058.242517
-    },
-    {
       "id": "AYT-LED-2026-12-18-11760",
       "time": 1795348870.283753
     },
@@ -423,28 +419,13 @@
     {
       "id": "AYT-AER-2026-12-14-9972",
       "time": 1795951853.1633408
+    },
+    {
+      "id": "AYT-KZN-2026-12-27-10783",
+      "time": 1795953666.395732
     }
   ],
   "queue": [
-    {
-      "flight_number": "3554",
-      "link": "/search/AYT2712KZN1?t=U617983572001798374000000280AYTKZN_8c45459ad541d1f6c2f6a8d971a543f7_10783&search_date=29112026&expected_price_uuid=01a225c0-1a82-8030-6414-033bb77289fe&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=QUGS2Sk115XBdOYYiWzUJA&expected_price_source=share&expected_price_currency=rub&expected_price=10783",
-      "origin_airport": "AYT",
-      "destination_airport": "KZN",
-      "departure_at": "2026-12-27T07:40:00+03:00",
-      "airline": "U6",
-      "destination": "KZN",
-      "origin": "AYT",
-      "price": 10783,
-      "gate": "Hit ticket",
-      "return_transfers": 0,
-      "duration": 280,
-      "duration_to": 280,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "840",
       "link": "/search/AYT1812LED1?t=DP17975982001797669000001180AYTVKOSVOLED_e861d46f9fe739fe263a8192074ead8f_11550&search_date=29112026&expected_price_uuid=01a225e4-2072-8030-e660-9fea36c03549&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4LAlYfi9JmAGGgXuKpBz-w&expected_price_source=share&expected_price_currency=rub&expected_price=11550",
@@ -728,6 +709,7 @@
     2614824,
     4210043,
     5174229,
-    3726841
+    3726841,
+    2825614
   ]
 }
