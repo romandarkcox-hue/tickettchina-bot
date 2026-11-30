@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "AUH-MOW-2026-11-23-12822",
-      "time": 1795426542.0444748
-    },
-    {
-      "id": "DXB-MOW-2026-11-25-12809",
-      "time": 1795428334.9160976
-    },
-    {
       "id": "DXB-MRV-2026-12-19-14735",
       "time": 1795430133.2024858
     },
@@ -283,28 +275,13 @@
     {
       "id": "AUH-MOW-2026-11-30-10482",
       "time": 1796031335.099282
+    },
+    {
+      "id": "DXB-MOW-2026-12-02-11379",
+      "time": 1796033135.7182512
     }
   ],
   "queue": [
-    {
-      "flight_number": "716",
-      "link": "/search/DXB2412MOW1?t=UT17981295001798149000000385DWCVKO_b00b668425985bef76500f443e8d7961_12014&search_date=30112026&expected_price_uuid=01a22b00-085f-8030-acd3-31b6eff2bb31&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR0%7CTBC1&itinerary_key=NgwN5WidQ0xlcKAr9Qvhiw&expected_price_source=share&expected_price_currency=rub&expected_price=12021",
-      "origin_airport": "DWC",
-      "destination_airport": "VKO",
-      "departure_at": "2026-12-24T16:25:00+04:00",
-      "airline": "UT",
-      "destination": "MOW",
-      "origin": "DXB",
-      "price": 12021,
-      "gate": "Utair",
-      "return_transfers": 0,
-      "duration": 385,
-      "duration_to": 385,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "1794",
       "link": "/search/DXB3011LED1?t=DP17960688001796117700000875DWCVKOSVOLED_55516b6c2528d7e8115f96793c3bc99c_14324&search_date=30112026&expected_price_uuid=01a22b0d-bc21-8031-2cc4-18e8f01dd95e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=sAREWYlAtJjyBBH1Bldpnw&expected_price_source=share&expected_price_currency=rub&expected_price=14333",
