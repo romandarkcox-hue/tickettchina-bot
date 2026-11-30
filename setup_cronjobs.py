@@ -36,9 +36,9 @@ JOBS = [
     {"title": "tickettchina: Турция каждые 30 мин", "workflow": "post_turkey.yml",
      "hours": list(range(9, 17)), "minutes": [0, 30]},
     {"title": "tickettchina: ОАЭ каждые 30 мин", "workflow": "post_uae.yml",
-     "hours": list(range(9, 14)), "minutes": [5, 35]},
+     "hours": list(range(9, 16)), "minutes": [5, 35]},
     {"title": "tickettchina: Таиланд каждые 30 мин", "workflow": "post_thai.yml",
-     "hours": list(range(9, 14)), "minutes": [20, 50]},
+     "hours": list(range(9, 16)), "minutes": [20, 50]},
     # Канал @dobroeytroru: у каждого поста своё время и свой режим
     {"title": "dobroeytro: Доброе утро 06:30", "workflow": "utro.yml",
      "hours": [6], "minutes": [30], "inputs": {"mode": "morning"}},
