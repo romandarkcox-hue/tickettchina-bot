@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-HKT-2026-11-30-15431",
-      "time": 1795418443.1609173
-    },
-    {
       "id": "MOW-BKK-2026-12-08-24481",
       "time": 1795420239.5942318
     },
@@ -271,27 +267,13 @@
     {
       "id": "LED-BKK-2026-12-01-21976",
       "time": 1796021449.8191705
+    },
+    {
+      "id": "TAS-BKK-2026-12-07-19471",
+      "time": 1796023250.1007624
     }
   ],
   "queue": [
-    {
-      "flight_number": "525",
-      "link": "/search/TAS0712BKK1?t=C617966805001796712000000405TASBKK_707e57c3e606427338c716888642a811_19471&search_date=30112026&expected_price_uuid=01a22b1d-e21c-8030-e71c-5671a334b91b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UFvcF_icv72ZZGPYnPZcSQ&expected_price_source=share&expected_price_currency=rub&expected_price=19483",
-      "origin_airport": "TAS",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-07T21:55:00+05:00",
-      "airline": "C6",
-      "destination": "BKK",
-      "origin": "TAS",
-      "price": 19483,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 405,
-      "duration_to": 405,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 0
-    },
     {
       "flight_number": "602",
       "link": "/search/ALA3011HKT1?t=C617960682001796109000000560ALATASHKT_16b342d42c2908f79463df2a4667da6d_22492&search_date=30112026&expected_price_uuid=01a22ad2-4dc4-8030-6f5f-f5e9e1491f7c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hwKFmJ1OHu86_pyHXRsUzw&expected_price_source=share&expected_price_currency=rub&expected_price=22492",
