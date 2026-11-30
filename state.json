@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BJS-MOW-2026-11-27-20649",
-      "time": 1795432541.9829793
-    },
-    {
       "id": "SHA-MOW-2026-12-10-22510",
       "time": 1795434339.2883756
     },
@@ -359,29 +355,14 @@
     {
       "id": "LED-BJS-2026-12-02-18332",
       "time": 1796035542.7825234
+    },
+    {
+      "id": "BJS-VVO-2026-12-15-6334",
+      "time": 1796037346.9646788
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "6242",
-      "link": "/search/BJS1512VVO1?t=S717973252001797341400000150PKXVVO_7d50de5d43e3028b64d6ec4cd7213eae_6334&search_date=29112026&expected_price_uuid=01a2294e-aed9-8030-2b39-4afd769df5b9&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=noJCAukySxfi39sBikV07w&expected_price_source=share&expected_price_currency=rub&expected_price=6334",
-      "origin_airport": "PKX",
-      "destination_airport": "VVO",
-      "departure_at": "2026-12-15T09:00:00+08:00",
-      "airline": "S7",
-      "destination": "VVO",
-      "origin": "BJS",
-      "price": 6334,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 150,
-      "duration_to": 150,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 21,
-      "reverse": true
-    },
     {
       "flight_number": "6037",
       "link": "/search/SHA1412MOW1?t=MU17972547001797372300002260PVGTASSVO_8b32faedf8bd2832a1f2fcbf4f53c3c8_17805&search_date=30112026&expected_price_uuid=01a22b03-a243-8031-2345-da16efe1c20d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=C6sqdYpzRRkkOVDdkLOYpg&expected_price_source=share&expected_price_currency=rub&expected_price=17816",
@@ -646,6 +627,7 @@
     2594963,
     736885,
     1670219,
-    3837043
+    3837043,
+    7076237
   ]
 }
