@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-BKK-2026-12-08-24481",
-      "time": 1795420239.5942318
-    },
-    {
       "id": "VVO-CNX-2026-11-29-19482",
       "time": 1795422041.3765066
     },
@@ -271,27 +267,13 @@
     {
       "id": "TAS-BKK-2026-12-07-19471",
       "time": 1796023250.1007624
+    },
+    {
+      "id": "ALA-HKT-2026-12-01-20572",
+      "time": 1796025042.3361487
     }
   ],
   "queue": [
-    {
-      "flight_number": "602",
-      "link": "/search/ALA3011HKT1?t=C617960682001796109000000560ALATASHKT_16b342d42c2908f79463df2a4667da6d_22492&search_date=30112026&expected_price_uuid=01a22ad2-4dc4-8030-6f5f-f5e9e1491f7c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hwKFmJ1OHu86_pyHXRsUzw&expected_price_source=share&expected_price_currency=rub&expected_price=22492",
-      "origin_airport": "ALA",
-      "destination_airport": "HKT",
-      "departure_at": "2026-11-30T19:50:00+06:00",
-      "airline": "HH",
-      "destination": "HKT",
-      "origin": "ALA",
-      "price": 22492,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 560,
-      "duration_to": 460,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 5.651494252873563
-    },
     {
       "flight_number": "272",
       "link": "/search/MOW0112BKK1?t=SU17961609001796208000000545SVOBKK_0470188bdc8a429e6f3ecca04d54c9e6_19503&search_date=30112026&expected_price_uuid=01a22b1b-0dd9-8030-69b4-0c00b903de01&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=GVpQaM_PA39HiOj58XAE0g&expected_price_source=share&expected_price_currency=rub&expected_price=19515",
