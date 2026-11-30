@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-HKT-2026-11-25-26761",
-      "time": 1795425641.430567
-    },
-    {
       "id": "HKT-MOW-2026-12-19-22187",
       "time": 1795427439.0297563
     },
@@ -271,27 +267,13 @@
     {
       "id": "MOW-HKT-2026-12-01-27213",
       "time": 1796028650.3167799
+    },
+    {
+      "id": "OVB-HKT-2026-12-10-33514",
+      "time": 1796030453.8812711
     }
   ],
   "queue": [
-    {
-      "flight_number": "446",
-      "link": "/search/OVB1012HKT1?t=C617969280001796972700000745OVBTASHKT_2efcd92ddc35b51915ab534eda627d03_31808&search_date=30112026&expected_price_uuid=01a22b18-8fcb-8031-2a9c-eaf42b7dd87c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SpJHgopbdNa7MBNcBxO1Tw&expected_price_source=share&expected_price_currency=rub&expected_price=31827",
-      "origin_airport": "OVB",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-10T18:40:00+07:00",
-      "airline": "C6",
-      "destination": "HKT",
-      "origin": "OVB",
-      "price": 31827,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 745,
-      "duration_to": 590,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 17.36111111111111
-    },
     {
       "flight_number": "3482",
       "link": "/search/HKT0112MOW1?t=EO17961249001796146800000605HKTSVO_204931150ce5f5607f73ce35f6d08838_17700&search_date=30112026&expected_price_uuid=01a22b1b-9805-8030-2cc4-ab04aa4c4263&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=xPFYc7fjxke3If-ivzR1mw&expected_price_source=share&expected_price_currency=rub&expected_price=17711",
