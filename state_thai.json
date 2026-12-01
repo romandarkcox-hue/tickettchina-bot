@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-BKK-2026-12-07-26581",
-      "time": 1795504839.2422798
-    },
-    {
       "id": "VVO-BKK-2026-11-29-15954",
       "time": 1795506638.7193232
     },
@@ -271,27 +267,13 @@
     {
       "id": "MOW-BKK-2026-12-09-25864",
       "time": 1796107843.4288552
+    },
+    {
+      "id": "ALA-BKK-2026-12-02-16951",
+      "time": 1796109644.4068046
     }
   ],
   "queue": [
-    {
-      "flight_number": "5202",
-      "link": "/search/ALA0212BKK1?t=DV17961714001796245500001115ALAHKTDMK_8565ff4c256a60f6769d6ce739919c2e_16951&search_date=01122026&expected_price_uuid=01a2303e-2306-8031-6ed1-54cae5d332d2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BzGZ5Rc0HQT1tQ9-HbZ4cg&expected_price_source=share&expected_price_currency=rub&expected_price=16943",
-      "origin_airport": "ALA",
-      "destination_airport": "DMK",
-      "departure_at": "2026-12-02T00:30:00+06:00",
-      "airline": "DV",
-      "destination": "BKK",
-      "origin": "ALA",
-      "price": 16943,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1115,
-      "duration_to": 540,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 4.990421455938698
-    },
     {
       "flight_number": "3888",
       "link": "/search/MOW0312HKT1?t=3U17963349001796406000000945SVOTFUHKT_8589bdc7322f2eef50e15131b84558f2_27957&search_date=01122026&expected_price_uuid=01a23041-ddef-8030-689c-f5f8a086780b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=s6-CEQfE-5yJeKTsJEUegw&expected_price_source=share&expected_price_currency=rub&expected_price=27943",
