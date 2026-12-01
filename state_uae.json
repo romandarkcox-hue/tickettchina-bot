@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "DXB-MRV-2026-11-26-13240",
-      "time": 1795514733.2056394
-    },
-    {
       "id": "SHJ-BAK-2026-11-26-15293",
       "time": 1795516537.8432713
     },
@@ -279,27 +275,13 @@
     {
       "id": "OVB-DXB-2026-12-09-14334",
       "time": 1796117732.0396118
+    },
+    {
+      "id": "BAK-SHJ-2026-12-03-18226",
+      "time": 1796119536.8481112
     }
   ],
   "queue": [
-    {
-      "flight_number": "578",
-      "link": "/search/BAK1012DXB1?t=VF17969205001796963100000710GYDESBDXB_f56c843b3a6f0e6e2b4911bcb717d47f_18293&search_date=01122026&expected_price_uuid=01a22ef0-43d2-8030-61e1-e64ca9880859&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ho_jDBJitmPsl901zuPFYA&expected_price_source=share&expected_price_currency=rub&expected_price=18275",
-      "origin_airport": "GYD",
-      "destination_airport": "DXB",
-      "departure_at": "2026-12-10T16:35:00+04:00",
-      "airline": "VF",
-      "destination": "DXB",
-      "origin": "BAK",
-      "price": 18275,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 710,
-      "duration_to": 400,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 8.962816091954021
-    },
     {
       "flight_number": "754",
       "link": "/search/AUH0212MOW1?t=DP17962341001796253600000385AUHVKO_a4aec9d3c011c9710e0c027a181dd56e_10503&search_date=01122026&expected_price_uuid=01a23032-a275-8031-2bdd-a6d586adde63&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Li9S4CIJcS651WSQSTVfNg&expected_price_source=share&expected_price_currency=rub&expected_price=10498",
