@@ -271,27 +271,13 @@
     {
       "id": "MOW-HKT-2026-12-04-27960",
       "time": 1796111440.1668806
+    },
+    {
+      "id": "TAS-HKT-2026-12-04-18166",
+      "time": 1796113240.7880204
     }
   ],
   "queue": [
-    {
-      "flight_number": "537",
-      "link": "/search/TAS0412HKT1?t=HY17964180001796448000000380TASHKT_5cb1f356d1c0b27ea83311e906be4e99_18159&search_date=01122026&expected_price_uuid=01a2303d-4ffa-8030-a0c9-82b39deb2201&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WFL0U31q7Lp64s72vg0QNg&expected_price_source=share&expected_price_currency=rub&expected_price=18150",
-      "origin_airport": "TAS",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-04T21:00:00+05:00",
-      "airline": "HY",
-      "destination": "HKT",
-      "origin": "TAS",
-      "price": 18150,
-      "gate": "Uzbekistan airways",
-      "return_transfers": 0,
-      "duration": 380,
-      "duration_to": 380,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 0
-    },
     {
       "flight_number": "5727",
       "link": "/search/OVB0512BKK1?t=S717965125001796562300000830OVBXIYBKK_62f61c9c8e2e9abf69cbd5cd67ed8f6a_29568&search_date=01122026&expected_price_uuid=01a23030-f1aa-8030-202b-a391d8063d4e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OEQUXfJksKKbLl6_t2FeLw&expected_price_source=share&expected_price_currency=rub&expected_price=29553",
