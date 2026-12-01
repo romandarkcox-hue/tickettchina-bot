@@ -419,27 +419,13 @@
     {
       "id": "KZN-IST-2026-12-09-5183",
       "time": 1796112066.1459029
+    },
+    {
+      "id": "LED-IST-2026-12-01-7368",
+      "time": 1796113857.723974
     }
   ],
   "queue": [
-    {
-      "flight_number": "204",
-      "link": "/search/LED0112IST1?t=DP17961594001796227800001140LEDVKOIST_30781309a415416cacbc1c1498bdfbc9_6654&search_date=01122026&expected_price_uuid=01a2302f-d184-8030-a04a-ae139daf5ad9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Vbixea_YfDGElitMKo5jdw&expected_price_source=share&expected_price_currency=rub&expected_price=6652",
-      "origin_airport": "LED",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-01T21:10:00+03:00",
-      "airline": "DP",
-      "destination": "IST",
-      "origin": "LED",
-      "price": 6652,
-      "gate": "Т-Банк",
-      "return_transfers": 0,
-      "duration": 1140,
-      "duration_to": 415,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 24.3432293377121
-    },
     {
       "flight_number": "769",
       "link": "/search/KRR0912AYT1?t=DP17968230001796850900000465KRRISTSAWAYT_980485fd1e1dbd6faa3275945ad32bab_5911&search_date=01122026&expected_price_uuid=01a23008-2687-8030-26a0-784d7acbbe0b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Y_-lgn6Eak5uA9AAdARp3w&expected_price_source=share&expected_price_currency=rub&expected_price=5912",
@@ -875,6 +861,7 @@
     4051537,
     3918221,
     3976570,
-    4018552
+    4018552,
+    4130283
   ]
 }
