@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-HKT-2026-11-25-27672",
-      "time": 1795508441.008315
-    },
-    {
       "id": "HKT-MOW-2026-12-22-21439",
       "time": 1795510258.0340643
     },
@@ -275,27 +271,13 @@
     {
       "id": "TAS-HKT-2026-12-04-18166",
       "time": 1796113240.7880204
+    },
+    {
+      "id": "OVB-BKK-2026-12-07-26111",
+      "time": 1796115056.0912204
     }
   ],
   "queue": [
-    {
-      "flight_number": "5727",
-      "link": "/search/OVB0512BKK1?t=S717965125001796562300000830OVBXIYBKK_62f61c9c8e2e9abf69cbd5cd67ed8f6a_29568&search_date=01122026&expected_price_uuid=01a23030-f1aa-8030-202b-a391d8063d4e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OEQUXfJksKKbLl6_t2FeLw&expected_price_source=share&expected_price_currency=rub&expected_price=29553",
-      "origin_airport": "OVB",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-05T23:15:00+07:00",
-      "airline": "S7",
-      "destination": "BKK",
-      "origin": "OVB",
-      "price": 29553,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 830,
-      "duration_to": 545,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 14.341269841269842
-    },
     {
       "flight_number": "446",
       "link": "/search/OVB1012HKT1?t=C617969280001796972700000745OVBTASHKT_2efcd92ddc35b51915ab534eda627d03_30002&search_date=01122026&expected_price_uuid=01a23040-eb52-8030-a6a2-1f2fa7cedf26&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SpJHgopbdNa7MBNcBxO1Tw&expected_price_source=share&expected_price_currency=rub&expected_price=29987",
