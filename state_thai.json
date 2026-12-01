@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-BKK-2026-11-30-14569",
-      "time": 1795501447.682856
-    },
-    {
-      "id": "MOW-BKK-2026-12-07-24772",
-      "time": 1795503040.4633942
-    },
-    {
       "id": "LED-BKK-2026-12-07-26581",
       "time": 1795504839.2422798
     },
@@ -275,27 +267,13 @@
     {
       "id": "ALA-HKT-2026-12-02-11133",
       "time": 1796106135.7147162
+    },
+    {
+      "id": "MOW-BKK-2026-12-09-25864",
+      "time": 1796107843.4288552
     }
   ],
   "queue": [
-    {
-      "flight_number": "3888",
-      "link": "/search/MOW0312BKK1?t=3U17963349001796404800000925SVOTFUBKK_d5ef267a4ee782294fe4d58b6eecf30c_26330&search_date=01122026&expected_price_uuid=01a2303d-8dcb-8031-660c-ff253be5444d&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=HfCuXxSXHpWCOfnGoFj1oQ&expected_price_source=share&expected_price_currency=rub&expected_price=26317",
-      "origin_airport": "SVO",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-03T21:55:00+03:00",
-      "airline": "3U",
-      "destination": "BKK",
-      "origin": "MOW",
-      "price": 26317,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 925,
-      "duration_to": 680,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 11.709999999999999
-    },
     {
       "flight_number": "5202",
       "link": "/search/ALA0212BKK1?t=DV17961714001796245500001115ALAHKTDMK_8565ff4c256a60f6769d6ce739919c2e_16951&search_date=01122026&expected_price_uuid=01a2303e-2306-8031-6ed1-54cae5d332d2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BzGZ5Rc0HQT1tQ9-HbZ4cg&expected_price_source=share&expected_price_currency=rub&expected_price=16943",
