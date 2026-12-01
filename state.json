@@ -363,28 +363,14 @@
     {
       "id": "BQS-HRB-2026-12-10-8565",
       "time": 1796120148.7942166
+    },
+    {
+      "id": "LED-HRB-2026-12-01-18710",
+      "time": 1796121939.9488807
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "6573",
-      "link": "/search/LED0112HRB1?t=SU17961609001796343300002740LEDKJAHRB_d6328717b79974c91bc8b38f773b0f7f_18244&search_date=30112026&expected_price_uuid=01a22bf5-fbd5-8030-e22c-26752eefc492&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Wz1-qm5mn20twn7qZMABKQ&expected_price_source=share&expected_price_currency=rub&expected_price=18189",
-      "origin_airport": "LED",
-      "destination_airport": "HRB",
-      "departure_at": "2026-12-01T21:35:00+03:00",
-      "airline": "FV",
-      "destination": "HRB",
-      "origin": "LED",
-      "price": 18189,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 2740,
-      "duration_to": 520,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 21
-    },
     {
       "flight_number": "6242",
       "link": "/search/BJS2212VVO1?t=S717979300001797946200000150PKXVVO_7d3ac7e629b5181a39b593f0ffd819e3_6334&search_date=01122026&expected_price_uuid=01a22f0b-9c94-8031-2d40-226c5e3ac528&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=noJCAukySxfi39sBikV07w&expected_price_source=share&expected_price_currency=rub&expected_price=6329",
@@ -680,6 +666,7 @@
     8401670,
     10094398,
     1632596,
-    6565499
+    6565499,
+    1866822
   ]
 }
