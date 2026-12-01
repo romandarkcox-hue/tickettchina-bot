@@ -419,27 +419,13 @@
     {
       "id": "MOW-IST-2026-12-02-5942",
       "time": 1796119267.3049242
+    },
+    {
+      "id": "TAS-IST-2026-12-02-11130",
+      "time": 1796121053.514485
     }
   ],
   "queue": [
-    {
-      "flight_number": "742",
-      "link": "/search/TAS0212IST1?t=DP17961798001796227800000920TASVKOIST_fa2d526726ad845cb8b3dd0cb7502597_10469&search_date=01122026&expected_price_uuid=01a2302c-3441-8030-6fc5-542b2fbeaa42&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Ohf-mG7jQ07q_KO3Px14Rw&expected_price_source=share&expected_price_currency=rub&expected_price=10466",
-      "origin_airport": "TAS",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-02T02:50:00+05:00",
-      "airline": "DP",
-      "destination": "IST",
-      "origin": "TAS",
-      "price": 10466,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 920,
-      "duration_to": 580,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 23.845977011494256
-    },
     {
       "flight_number": "784",
       "link": "/search/IST2712MOW1?t=U617983884001798405500000285ISTDME_43675310939151ea78b42ed08e0a0c27_5687&search_date=01122026&expected_price_uuid=01a2300d-f194-8040-2322-3fafbd8e3cd7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Tv5RaK9rWD5EhEXtXBH-6w&expected_price_source=share&expected_price_currency=rub&expected_price=5688",
@@ -807,6 +793,7 @@
     4130283,
     3758816,
     854897,
-    2410224
+    2410224,
+    3306860
   ]
 }
