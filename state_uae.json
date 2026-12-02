@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BAK-DXB-2026-12-10-16419",
-      "time": 1795597533.4420319
-    },
-    {
       "id": "DXB-MOW-2026-11-27-9351",
       "time": 1795599332.3205743
     },
@@ -291,27 +287,13 @@
     {
       "id": "LED-DXB-2026-12-08-9832",
       "time": 1796200546.7810614
+    },
+    {
+      "id": "OVB-DXB-2026-12-08-14511",
+      "time": 1796202337.8442445
     }
   ],
   "queue": [
-    {
-      "flight_number": "688",
-      "link": "/search/OVB0912DXB1?t=DP17968596001796913300001075OVBVKODWC_094744fc4568ede98e0748e43ac4df12_13424&search_date=02122026&expected_price_uuid=01a2354a-89bd-8040-a3a6-b473d0f902e7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=QqH3ikPIxNzze-2EKzdTSw&expected_price_source=share&expected_price_currency=rub&expected_price=13424",
-      "origin_airport": "OVB",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-09T23:40:00+07:00",
-      "airline": "R3",
-      "destination": "DXB",
-      "origin": "OVB",
-      "price": 13424,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1075,
-      "duration_to": 665,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.132246852764094
-    },
     {
       "flight_number": "6132",
       "link": "/search/EVN0712DXB1?t=A417966865001796789400001715EVNMRVDWC_0cd765d799250ad067a689f8d9e18adb_14241&search_date=01122026&expected_price_uuid=01a2339b-2890-8030-6e69-0a50a2c0fd06&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=aM10TJeS9sb71A6x6fX5Yw&expected_price_source=share&expected_price_currency=rub&expected_price=14241",
