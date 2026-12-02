@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-DXB-2026-11-26-9521",
-      "time": 1795592133.385992
-    },
-    {
       "id": "MRV-DXB-2026-11-28-7460",
       "time": 1795593934.2431142
     },
@@ -291,27 +287,13 @@
     {
       "id": "KRR-DXB-2026-12-14-6848",
       "time": 1796195132.52722
+    },
+    {
+      "id": "SVX-DXB-2026-12-03-9296",
+      "time": 1796196934.325983
     }
   ],
   "queue": [
-    {
-      "flight_number": "340",
-      "link": "/search/SVX0612DXB1?t=A417965377001796789400004255SVXAERDWC_e5f28b07c2d25a610fa1a2196575f11d_9241&search_date=02122026&expected_price_uuid=01a2350f-dd98-8031-2fd4-1221976c8005&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=T67AEd7kU9BQH2jWWLzcGQ&expected_price_source=share&expected_price_currency=rub&expected_price=9241",
-      "origin_airport": "SVX",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-06T06:15:00+05:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "SVX",
-      "price": 9241,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 4255,
-      "duration_to": 520,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 10.400810071154899
-    },
     {
       "flight_number": "6287",
       "link": "/search/MRV0512DXB1?t=A417964315001796450400000255MRVDWC_a161647e8bfaab5cf69a67fd37e3445f_7389&search_date=02122026&expected_price_uuid=01a2355a-dcd4-8030-639f-b21fe588cbdf&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=g2gqTPj8Xx08zSqqoqia8g&expected_price_source=share&expected_price_currency=rub&expected_price=7389",
