@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "KHV-BJS-2026-11-29-7930",
-      "time": 1795598144.431197
-    },
-    {
-      "id": "LED-HRB-2026-11-26-16152",
-      "time": 1795599941.222867
-    },
-    {
       "id": "KJA-HRB-2026-11-26-8902",
       "time": 1795601738.8661308
     },
@@ -367,28 +359,14 @@
     {
       "id": "KHV-HRB-2026-12-14-9315",
       "time": 1796202943.4083998
+    },
+    {
+      "id": "MOW-HRB-2026-12-07-18132",
+      "time": 1796204741.659902
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "6547",
-      "link": "/search/MOW0912HRB1?t=DP17968515001796948100001310SVOKJAHRB_1eab960e12946d9044b424a159089748_18164&search_date=02122026&expected_price_uuid=01a23517-57e0-8030-28e2-8094acd4bf9b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=dCiG9v9E8wor7FrFUZyk0A&expected_price_source=share&expected_price_currency=rub&expected_price=18164",
-      "origin_airport": "SVO",
-      "destination_airport": "HRB",
-      "departure_at": "2026-12-09T21:25:00+03:00",
-      "airline": "DP",
-      "destination": "HRB",
-      "origin": "MOW",
-      "price": 18164,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1310,
-      "duration_to": 505,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 21
-    },
     {
       "flight_number": "6635",
       "link": "/search/KJA0312HRB1?t=SU17963259001796343300000230KJAHRB_304250ff932aba7985777af7e6edecf6_11036&search_date=02122026&expected_price_uuid=01a234dc-dc23-8030-68bb-b04d937bd2b8&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nBBXveA9wMbjiVLKEaeKMQ&expected_price_source=share&expected_price_currency=rub&expected_price=11036",
@@ -731,6 +709,7 @@
     2004460,
     5264739,
     1850059,
-    9927406
+    9927406,
+    1116985
   ]
 }
