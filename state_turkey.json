@@ -419,27 +419,13 @@
     {
       "id": "BAK-IST-2026-12-16-7222",
       "time": 1796200255.2447386
+    },
+    {
+      "id": "MOW-IST-2026-12-05-5916",
+      "time": 1796202069.6621466
     }
   ],
   "queue": [
-    {
-      "flight_number": "995",
-      "link": "/search/MOW0212IST1?t=DP17962089001796227800000315VKOIST_3c7b7decd5f3e51ba0cb657aace95e61_5056&search_date=02122026&expected_price_uuid=01a23551-6766-8031-6f6a-f1b17cba4daf&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=OMXZR0ylaTA4GMha0r2m-g&expected_price_source=share&expected_price_currency=rub&expected_price=5056",
-      "origin_airport": "VKO",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-02T10:55:00+03:00",
-      "airline": "DP",
-      "destination": "IST",
-      "origin": "MOW",
-      "price": 5056,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 315,
-      "duration_to": 315,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 23.026666666666664
-    },
     {
       "flight_number": "595",
       "link": "/search/LED0412IST1?t=DP17964267001796485200000975LEDMCXIST_9eedb091288dfcbdc66196a5c506ed82_8055&search_date=02122026&expected_price_uuid=01a23537-5d17-8030-2096-cd15a56b591d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=7J6GsA219orIWWzWIO8RBA&expected_price_source=share&expected_price_currency=rub&expected_price=8055",
@@ -873,6 +859,7 @@
     4889513,
     73842,
     7038559,
-    3646386
+    3646386,
+    2387509
   ]
 }
