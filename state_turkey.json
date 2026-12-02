@@ -419,27 +419,13 @@
     {
       "id": "KRR-IST-2026-12-02-3715",
       "time": 1796191389.3587422
+    },
+    {
+      "id": "EVN-IST-2027-01-01-6402",
+      "time": 1796193054.3528728
     }
   ],
   "queue": [
-    {
-      "flight_number": "553",
-      "link": "/search/EVN0101IST1?t=PC17987733001798778400000145EVNSAW_6f4b128bff4eb3e5cbcd2d87806cddb0_6402&search_date=02122026&expected_price_uuid=01a234b1-0f1d-8030-a513-7877b1d39625&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=_JAv6a69Jwk3O-huOZBDZw&expected_price_source=share&expected_price_currency=rub&expected_price=6402",
-      "origin_airport": "EVN",
-      "destination_airport": "SAW",
-      "departure_at": "2027-01-01T03:15:00+04:00",
-      "airline": "PC",
-      "destination": "IST",
-      "origin": "EVN",
-      "price": 6402,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 145,
-      "duration_to": 145,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 6.891111111111112
-    },
     {
       "flight_number": "1015",
       "link": "/search/KZN0712IST1?t=N417966418001796660100000305KZNIST_7f1574863cd1ae877e3c4f548576caed_4701&search_date=02122026&expected_price_uuid=01a2354d-97b6-8030-e61b-b723f4a71a06&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=qV10Zx1lZ6kbUDRK0hBsNQ&expected_price_source=share&expected_price_currency=rub&expected_price=4701",
@@ -958,6 +944,7 @@
     2147190,
     3273513,
     5270099,
-    3761951
+    3761951,
+    7707983
   ]
 }
