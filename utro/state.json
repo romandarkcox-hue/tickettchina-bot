@@ -118,7 +118,8 @@
   483216,
   6240050,
   8612685,
-  424152
+  424152,
+  210640
  ],
  "wish_order": {
   "morning": [
@@ -199,9 +200,9 @@
  "done_morning": "2026-12-02",
  "done_day": "2026-12-02",
  "done_night": "2026-12-01",
- "done_history": "2026-12-01",
+ "done_history": "2026-12-02",
  "done_vk_morning": "2026-12-02",
  "done_vk_day": "2026-12-02",
  "done_vk_night": "2026-12-01",
- "done_vk_history": "2026-12-01"
+ "done_vk_history": "2026-12-02"
 }
