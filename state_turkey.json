@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AYT-LED-2026-12-16-11483",
-      "time": 1795609856.3139536
-    },
-    {
       "id": "IST-TAS-2026-12-18-13025",
       "time": 1795611669.3497307
     },
@@ -419,28 +415,13 @@
     {
       "id": "IST-BAK-2026-12-11-7595",
       "time": 1796212876.403371
+    },
+    {
+      "id": "AYT-LED-2026-12-18-10836",
+      "time": 1796214672.1878092
     }
   ],
   "queue": [
-    {
-      "flight_number": "3740",
-      "link": "/search/AYT0212LED1?t=S717962287001796289000001005AYTDMESVOLED_b91b1cd9cc2d657338d9eef3e22bb655_10958&search_date=02122026&expected_price_uuid=01a23555-c661-8030-6468-35901da89a3a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6Lwpz0h53s2pEDeI92-Adg&expected_price_source=share&expected_price_currency=rub&expected_price=10958",
-      "origin_airport": "AYT",
-      "destination_airport": "LED",
-      "departure_at": "2026-12-02T16:25:00+03:00",
-      "airline": "S7",
-      "destination": "LED",
-      "origin": "AYT",
-      "price": 10958,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1005,
-      "duration_to": 375,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "302",
       "link": "/search/IST1312TAS1?t=C617971776001797201600000280ISTTAS_3c46442c4c1b15b6a3608082170030f1_12849&search_date=02122026&expected_price_uuid=01a2353e-4515-8031-6147-6914ef63fd0c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OTYjBFG4E3y3vfqb10iRtg&expected_price_source=share&expected_price_currency=rub&expected_price=12849",
@@ -751,6 +732,7 @@
     4996267,
     3937163,
     3496460,
-    2007903
+    2007903,
+    2112287
   ]
 }
