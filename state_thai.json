@@ -291,27 +291,13 @@
     {
       "id": "ALA-HKT-2026-12-04-25834",
       "time": 1796203240.1321487
+    },
+    {
+      "id": "OVB-BKK-2026-12-07-26774",
+      "time": 1796205039.0352876
     }
   ],
   "queue": [
-    {
-      "flight_number": "5277",
-      "link": "/search/OVB0312BKK1?t=S717962563001796293500000620OVBIKTBKK_7be01ae5a51702e87e31e7a517c37439_24906&search_date=02122026&expected_price_uuid=01a2355b-8a96-8030-ef25-63812de2cfc0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=9jv-DOD6q3tCrkdrdLSf-A&expected_price_source=share&expected_price_currency=rub&expected_price=24905",
-      "origin_airport": "OVB",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-03T00:05:00+07:00",
-      "airline": "S7",
-      "destination": "BKK",
-      "origin": "OVB",
-      "price": 24905,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 620,
-      "duration_to": 525,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 14.252380952380953
-    },
     {
       "flight_number": "272",
       "link": "/search/MOW0312HKT1?t=SU17963337001796513700002760SVOBKKDMKHKT_e9a4b3454c31a0b70490efec70f34328_27147&search_date=02122026&expected_price_uuid=01a23563-aa92-8030-a3e8-35dcdbf1fbb7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RoxkEKdrcFrptjr_3xqgnA&expected_price_source=share&expected_price_currency=rub&expected_price=27146",
