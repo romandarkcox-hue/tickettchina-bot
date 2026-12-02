@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IST-TAS-2026-12-18-13025",
-      "time": 1795611669.3497307
-    },
-    {
       "id": "MOW-AYT-2026-11-27-3600",
       "time": 1795672965.259462
     },
@@ -419,29 +415,13 @@
     {
       "id": "AYT-LED-2026-12-18-10836",
       "time": 1796214672.1878092
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "302",
-      "link": "/search/IST1312TAS1?t=C617971776001797201600000280ISTTAS_3c46442c4c1b15b6a3608082170030f1_12849&search_date=02122026&expected_price_uuid=01a2353e-4515-8031-6147-6914ef63fd0c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OTYjBFG4E3y3vfqb10iRtg&expected_price_source=share&expected_price_currency=rub&expected_price=12849",
-      "origin_airport": "IST",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-13T16:00:00+03:00",
-      "airline": "C6",
-      "destination": "TAS",
-      "origin": "IST",
-      "price": 12849,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 280,
-      "duration_to": 280,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
+      "id": "IST-TAS-2026-12-26-13110",
+      "time": 1796216472.7123284
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-02",
   "used_photos": [
     3855080,
@@ -733,6 +713,7 @@
     3937163,
     3496460,
     2007903,
-    2112287
+    2112287,
+    2413252
   ]
 }
