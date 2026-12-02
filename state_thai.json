@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-BKK-2026-11-25-21627",
-      "time": 1795593040.5895512
-    },
-    {
       "id": "TAS-HKT-2026-11-30-14615",
       "time": 1795594846.1018949
     },
@@ -295,27 +291,13 @@
     {
       "id": "LED-BKK-2026-12-02-21628",
       "time": 1796197840.3640049
+    },
+    {
+      "id": "TAS-HKT-2026-12-04-18160",
+      "time": 1796199642.009821
     }
   ],
   "queue": [
-    {
-      "flight_number": "537",
-      "link": "/search/TAS0412HKT1?t=HY17964180001796448000000380TASHKT_5cb1f356d1c0b27ea83311e906be4e99_18159&search_date=02122026&expected_price_uuid=01a23505-7539-8030-6dec-235b96490d93&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WFL0U31q7Lp64s72vg0QNg&expected_price_source=share&expected_price_currency=rub&expected_price=18159",
-      "origin_airport": "TAS",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-04T21:00:00+05:00",
-      "airline": "HY",
-      "destination": "HKT",
-      "origin": "TAS",
-      "price": 18159,
-      "gate": "Uzbekistan airways",
-      "return_transfers": 0,
-      "duration": 380,
-      "duration_to": 380,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 0
-    },
     {
       "flight_number": "6542",
       "link": "/search/SVX0312BKK1?t=SU17962776001796372400001460SVXSVOBKK_521db862f9786e099b1ba38903b53d5a_22275&search_date=02122026&expected_price_uuid=01a2355f-02ab-8030-e119-bbc9d686c77d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nrJ8K_JGiTmwrAJT_on0IQ&expected_price_source=share&expected_price_currency=rub&expected_price=22274",
