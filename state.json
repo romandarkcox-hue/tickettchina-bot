@@ -363,28 +363,14 @@
     {
       "id": "VVO-SHA-2026-12-14-12212",
       "time": 1796287542.43244
+    },
+    {
+      "id": "BQS-HRB-2026-12-10-8600",
+      "time": 1796289339.1157997
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "875",
-      "link": "/search/BQS1012HRB1?t=IO17968677001796868300000070BQSHRB_c136a4fe7414c3b28cb2a411709dfde2_8570&search_date=03122026&expected_price_uuid=01a23a7b-0d66-8031-28dd-c3187002d741&static_fare_key=TY%7CP1%7CH1%7CL1_1_15%7CCH1%7CR1%7CTBC1&itinerary_key=sn4TZzdAP13tJAwAbZ3oDg&expected_price_source=share&expected_price_currency=rub&expected_price=8568",
-      "origin_airport": "BQS",
-      "destination_airport": "HRB",
-      "departure_at": "2026-12-10T01:55:00+09:00",
-      "airline": "IO",
-      "destination": "HRB",
-      "origin": "BQS",
-      "price": 8568,
-      "gate": "ИрАэро",
-      "return_transfers": 0,
-      "duration": 70,
-      "duration_to": 70,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22
-    },
     {
       "flight_number": "6547",
       "link": "/search/MOW0912HRB1?t=DP17968515001796948100001310SVOKJAHRB_1eab960e12946d9044b424a159089748_18164&search_date=03122026&expected_price_uuid=01a23a79-09ba-8030-e486-d20c489dce78&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=dCiG9v9E8wor7FrFUZyk0A&expected_price_source=share&expected_price_currency=rub&expected_price=18161",
@@ -757,6 +743,7 @@
     9733930,
     6923724,
     1189929,
-    7726190
+    7726190,
+    1362586
   ]
 }
