@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AER-AYT-2026-11-27-4786",
-      "time": 1795680066.5214763
-    },
-    {
       "id": "BAK-IST-2026-12-15-6628",
       "time": 1795681854.368616
     },
@@ -419,27 +415,13 @@
     {
       "id": "BAK-IST-2026-12-17-7323",
       "time": 1796283056.4106963
+    },
+    {
+      "id": "AER-AYT-2026-12-10-4728",
+      "time": 1796284869.3207436
     }
   ],
   "queue": [
-    {
-      "flight_number": "5051",
-      "link": "/search/AER1012AYT1?t=A417968806001796889000000140AERAYT_a9f7ddef2bcacb50e696d66aeec1b3f1_4735&search_date=03122026&expected_price_uuid=01a23a5f-fbe9-8031-27b8-0bad91cf1c72&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=5004c6TP4_IWVSMxcUU8Cg&expected_price_source=share&expected_price_currency=rub&expected_price=4731",
-      "origin_airport": "AER",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-10T05:30:00+03:00",
-      "airline": "A4",
-      "destination": "AYT",
-      "origin": "AER",
-      "price": 4731,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 140,
-      "duration_to": 140,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 11.791666666666666
-    },
     {
       "flight_number": "6824",
       "link": "/search/LED0312AYT1?t=DP17963343001796386200000865LEDSVOVKOAYT_2fcaa19503db6e6a5e5bfe9a7912f83a_6574&search_date=03122026&expected_price_uuid=01a23a6e-5bee-8031-2fb1-54adf1b24a35&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=8KVPzbGh0SquaA8PHxejAQ&expected_price_source=share&expected_price_currency=rub&expected_price=6568",
@@ -922,6 +904,7 @@
     5091001,
     3994546,
     4208789,
-    2306307
+    2306307,
+    7867540
   ]
 }
