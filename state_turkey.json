@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AYT-AER-2026-11-28-5808",
-      "time": 1795694466.261947
-    },
-    {
       "id": "AYT-LED-2026-12-18-10795",
       "time": 1795696259.456039
     },
@@ -419,28 +415,13 @@
     {
       "id": "AYT-MOW-2026-12-31-6424",
       "time": 1796297457.5785367
+    },
+    {
+      "id": "IST-BAK-2026-12-12-7883",
+      "time": 1796299272.6736
     }
   ],
   "queue": [
-    {
-      "flight_number": "2430",
-      "link": "/search/IST1212BAK1?t=W617970693001797115800000715ISTBUDGYD_26d835881c97c52fa400a19404f2626d_7936&search_date=03122026&expected_price_uuid=01a23a3f-9619-8031-623c-60966d5ec0d7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SpRu41djmGHZKJpSY0VpSQ&expected_price_source=share&expected_price_currency=rub&expected_price=7930",
-      "origin_airport": "IST",
-      "destination_airport": "GYD",
-      "departure_at": "2026-12-12T09:55:00+03:00",
-      "airline": "W6",
-      "destination": "BAK",
-      "origin": "IST",
-      "price": 7930,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 715,
-      "duration_to": 340,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "840",
       "link": "/search/AYT1612LED1?t=DP17974461001797498600000875AYTVKOSVOLED_6bcbff87588683215e20cbc1b0c753c9_10395&search_date=03122026&expected_price_uuid=01a2394c-efaf-8030-e0e2-85364c1c1d35&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=0q-Zu35QPwlavEbWzfSEug&expected_price_source=share&expected_price_currency=rub&expected_price=10415",
@@ -784,6 +765,7 @@
     3035684,
     7527922,
     1029667,
-    177842
+    177842,
+    4881190
   ]
 }
