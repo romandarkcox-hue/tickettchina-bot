@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-HKT-2026-11-27-19507",
-      "time": 1795675838.886491
-    },
-    {
-      "id": "TAS-BKK-2026-11-30-13747",
-      "time": 1795677641.1436913
-    },
-    {
       "id": "LED-HKT-2026-11-26-22245",
       "time": 1795679448.261089
     },
@@ -307,27 +299,13 @@
     {
       "id": "ALA-HKT-2026-12-06-24716",
       "time": 1796280638.7272441
+    },
+    {
+      "id": "TAS-HKT-2026-12-07-16923",
+      "time": 1796282441.6409836
     }
   ],
   "queue": [
-    {
-      "flight_number": "529",
-      "link": "/search/TAS0712HKT1?t=C617966844001796713800000370TASHKT_5aa8e61f5c7e7b867a76bf233f551a55_17175&search_date=03122026&expected_price_uuid=01a23a7f-2c6b-8030-a9e2-6ec44669b11f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=C8WvjDX_ubJ9aPqSLM6gPQ&expected_price_source=share&expected_price_currency=rub&expected_price=17172",
-      "origin_airport": "TAS",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-07T23:00:00+05:00",
-      "airline": "C6",
-      "destination": "HKT",
-      "origin": "TAS",
-      "price": 17172,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 370,
-      "duration_to": 370,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 0
-    },
     {
       "flight_number": "248",
       "link": "/search/MOW0812BKK1?t=MU17967483001796818800000935SVOPVGBKK_957b8080346a38f52f1df45f6219c03d_26107&search_date=03122026&expected_price_uuid=01a23a81-9200-8030-a04e-70d7e58dc17e&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1%7CR0%7CTBC1&itinerary_key=rev_acxV5WIiLXSwj-SPWQ&expected_price_source=share&expected_price_currency=rub&expected_price=26102",
