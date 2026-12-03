@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-AYT-2026-11-28-5287",
-      "time": 1795687267.5444856
-    },
-    {
       "id": "TAS-IST-2026-11-28-9674",
       "time": 1795689060.1845863
     },
@@ -419,27 +415,13 @@
     {
       "id": "LED-IST-2026-12-03-7424",
       "time": 1796290265.6242557
+    },
+    {
+      "id": "EVN-IST-2026-12-28-6464",
+      "time": 1796292068.6011
     }
   ],
   "queue": [
-    {
-      "flight_number": "553",
-      "link": "/search/EVN2812IST1?t=PC17984277001798432800000145EVNSAW_09f372e98a34d6c87dfa2c75771a24eb_5078&search_date=02122026&expected_price_uuid=01a2390d-cde3-8031-29d9-73e52fb6f563&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_JAv6a69Jwk3O-huOZBDZw&expected_price_source=share&expected_price_currency=rub&expected_price=5077",
-      "origin_airport": "EVN",
-      "destination_airport": "SAW",
-      "departure_at": "2026-12-28T03:15:00+04:00",
-      "airline": "PC",
-      "destination": "IST",
-      "origin": "EVN",
-      "price": 5077,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 145,
-      "duration_to": 145,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 6.891111111111112
-    },
     {
       "flight_number": "742",
       "link": "/search/TAS0712IST1?t=DP17966118001796645700000685TASVKOIST_20240413d404a3d9245a74a3ca4bf961_9869&search_date=03122026&expected_price_uuid=01a23a7c-e483-8030-ec25-0b93cfa90afe&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eTOjny-5QOo8WvOKX49LXw&expected_price_source=share&expected_price_currency=rub&expected_price=9867",
@@ -854,6 +836,7 @@
     7867540,
     73889,
     73890,
-    3236394
+    3236394,
+    3035684
   ]
 }
