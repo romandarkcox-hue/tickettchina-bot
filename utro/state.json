@@ -122,7 +122,8 @@
   210640,
   6741863,
   5581991,
-  8342636
+  8342636,
+  7876683
  ],
  "wish_order": {
   "morning": [
@@ -201,9 +202,9 @@
  "done_morning": "2026-12-03",
  "done_day": "2026-12-03",
  "done_night": "2026-12-02",
- "done_history": "2026-12-02",
+ "done_history": "2026-12-03",
  "done_vk_morning": "2026-12-03",
  "done_vk_day": "2026-12-03",
  "done_vk_night": "2026-12-02",
- "done_vk_history": "2026-12-02"
+ "done_vk_history": "2026-12-03"
 }
