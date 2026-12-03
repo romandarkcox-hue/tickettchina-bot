@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-HKT-2026-11-27-28294",
-      "time": 1795683042.071102
-    },
-    {
       "id": "OVB-BKK-2026-12-14-29847",
       "time": 1795684841.4607928
     },
@@ -307,27 +303,13 @@
     {
       "id": "OVB-BKK-2026-12-07-27956",
       "time": 1796287840.5695837
+    },
+    {
+      "id": "MOW-HKT-2026-12-06-28019",
+      "time": 1796289640.5810633
     }
   ],
   "queue": [
-    {
-      "flight_number": "3888",
-      "link": "/search/MOW0612HKT1?t=3U17965941001796687100001310SVOTFUHKT_f1ce0885d05b2b892fd5a6749709014f_27923&search_date=03122026&expected_price_uuid=01a23a8d-39dc-8031-2f96-af46946f0bcd&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=ynIncHiymBn0LOAcESKPzA&expected_price_source=share&expected_price_currency=rub&expected_price=27918",
-      "origin_airport": "SVO",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-06T21:55:00+03:00",
-      "airline": "3U",
-      "destination": "HKT",
-      "origin": "MOW",
-      "price": 27918,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 1310,
-      "duration_to": 710,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 24.720383141762454
-    },
     {
       "flight_number": "472",
       "link": "/search/SVX0712HKT1?t=C617966049001796713800001695SVXTASHKT_23c23e68bc90af8df69c43d65e57b475_27963&search_date=03122026&expected_price_uuid=01a23a8d-0e87-8030-2dd1-969869804007&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LqwqLH2_QLqMDtL-SatmDg&expected_price_source=share&expected_price_currency=rub&expected_price=27958",
