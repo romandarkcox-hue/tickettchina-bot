@@ -303,27 +303,13 @@
     {
       "id": "MRV-DXB-2026-12-15-7391",
       "time": 1796281541.3270807
+    },
+    {
+      "id": "SVX-DXB-2026-12-06-10290",
+      "time": 1796283334.7863266
     }
   ],
   "queue": [
-    {
-      "flight_number": "219",
-      "link": "/search/SVX0412DXB1?t=A417963892001796531400002430SVXAERDWC_6f7998e4d6bdbef741dde80726f8dea2_9525&search_date=03122026&expected_price_uuid=01a23a75-699d-8031-6ff8-668c4a072990&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2if1qzZn0PzunqpU_sxgJw&expected_price_source=share&expected_price_currency=rub&expected_price=9523",
-      "origin_airport": "SVX",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-04T13:00:00+05:00",
-      "airline": "U6",
-      "destination": "DXB",
-      "origin": "SVX",
-      "price": 9523,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 2430,
-      "duration_to": 515,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 10.400810071154899
-    },
     {
       "flight_number": "793",
       "link": "/search/MOW0812DXB1?t=DP17967237001796751000000395VKODWC_0144ef9c60bb159e5720c10868f52526_7588&search_date=03122026&expected_price_uuid=01a23a7f-dad3-8031-2aee-9143718b6378&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6HRsfjJdNZWZ_iDQRL--oA&expected_price_source=share&expected_price_currency=rub&expected_price=7587",
