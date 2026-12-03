@@ -62,6 +62,9 @@ AIRLINES = {
     "FZ": "flydubai", "G9": "Air Arabia", "VN": "Vietnam Airlines", "VJ": "VietJet",
     "MH": "Malaysia Airlines", "AK": "AirAsia", "OD": "Batik Air", "KE": "Korean Air",
     "OZ": "Asiana",
+    # Вьетнам
+    "QH": "Bamboo Airways", "VU": "Vietravel Airlines", "9G": "Sun PhuQuoc Airways",
+    "HH": "Qanot Sharq", "GJ": "Loong Air",
 }
 
 

@@ -1,0 +1,186 @@
+# Настройки бота для канала @tickettvietnam (бот @vietnammm_bot)
+
+[telegram]
+# Канал, куда публиковать. Бот должен быть администратором канала с правом публикации.
+chat_id = "@tickettvietnam"
+# Переменная окружения с токеном бота этого канала (бот канала Вьетнама)
+bot_token_env = "VIETNAM_BOT_TOKEN"
+# Где помнить, что уже опубликовано
+state_file = "state_vietnam.json"
+
+[search]
+currency = "rub"
+# true — цена в одну сторону, false — туда-обратно
+one_way = true
+# Вылеты от сегодня и на сколько дней вперёд
+days_ahead = 30
+# Только прямые рейсы
+direct_only = false
+# Максимум пересадок (0 — только прямые)
+max_transfers = 1
+
+[posting]
+# Всего постов в день (без обратных)
+posts_per_run = 9
+# Из них самых дешёвых по всем направлениям сразу
+cheapest_count = 3
+# Плюс самый дешёвый билет из каждого из этих городов, если из него ещё нет билета в топе.
+# Новосибирск, Екатеринбург и Владивосток чаще всего ищут Вьетнам (анализ 03.12.2026,
+# research/vietnam_report.txt), Москва — главный рынок (1-я в рейтингах всех городов Вьетнама).
+featured_origins = ["MOW", "OVB", "SVX", "VVO"]
+# Плюс N самых популярных маршрутов из стран СНГ (по рейтингу поисков, не больше
+# одного из города): билеты оттуда дороже российских и в «самые дешёвые» не попадают.
+cis_count = 2
+cis_origins = ["ALA", "NQZ", "CIT", "TAS", "SKD", "MSQ", "EVN", "BAK", "TBS", "BSZ", "OSS", "DYU"]
+# Как считать популярность: "searches" — рейтинг популярных направлений Aviasales
+# с учётом размера города вылета; "cache" — сколько цен в кэше (почти
+# у всех маршрутов цены на каждый день, поэтому так их не различить)
+popularity = "searches"
+# Плюс обратные билеты (из Вьетнама домой): N самых популярных маршрутов по поискам.
+# 0 — не публиковать.
+reverse_count = 4
+# Не больше N обратных из одного города — чтобы были не только из Нячанга и Фукуока
+reverse_max_per_city = 2
+# Часы публикаций по Москве: с 9:10 до 15:40 (запуски в :10 и :40, по посту за раз)
+hours = [9, 16]
+# Не повторять тот же билет (направление + дата вылета + цена) N дней. 0 — не проверять.
+skip_same_ticket_days = 7
+
+[card]
+# Картинка к каждому посту (card.py). Тест: python bot.py --config config_vietnam.toml --card --chat ID
+enabled = true
+
+# Фон — фото города, куда летим (у обратного билета — домашний город, список в card.py).
+# Города нет ни здесь, ни в card.py — фото неба.
+city_photos = true
+# Цветные фоны городов Вьетнама тоже есть в card.py (nhatrang, phuquoc, hochiminh, hanoi, danang):
+# чтобы включить их вместо фото, добавьте раздел [card.gradients] — NHA = "nhatrang" и т. д.
+
+# Темы поиска на Pixabay (на английском). Нячанга и Фукуока на Pixabay мало (~50 фото),
+# поэтому к ним добавлены общие вьетнамские пейзажи — бухта Халонг, пляжи, лодки, рисовые поля.
+[card.photos]
+NHA = ["nha trang", "nha trang beach", "nha trang bay", "po nagar", "vinpearl nha trang", "cam ranh",
+       "vietnam beach", "vietnam sea", "vietnam boat", "ha long bay", "vietnam island"]
+PQC = ["phu quoc", "phu quoc beach", "phu quoc island", "sao beach", "duong dong",
+       "vietnam beach", "vietnam sea", "vietnam island", "ha long bay", "vietnam sunset"]
+SGN = ["ho chi minh city", "saigon", "saigon river", "ben thanh market", "saigon notre dame", "landmark 81"]
+HAN = ["hanoi", "hanoi old quarter", "hoan kiem lake", "hanoi train street", "temple of literature hanoi",
+       "one pillar pagoda"]
+DAD = ["da nang", "danang", "golden bridge vietnam", "dragon bridge da nang", "marble mountains",
+       "my khe beach", "hoi an"]
+
+# Фото подходит, только если в его тегах есть одно из этих слов — чтобы не попадали чужие места
+[card.photo_tags]
+NHA = ["nha trang", "nhatrang", "cam ranh", "po nagar", "vinpearl", "khanh hoa", "vietnam", "ha long", "halong"]
+PQC = ["phu quoc", "phuquoc", "duong dong", "sao beach", "an thoi", "vietnam", "ha long", "halong"]
+SGN = ["ho chi minh", "saigon", "sài gòn", "ben thanh", "landmark 81"]
+HAN = ["hanoi", "ha noi", "hà nội", "hoan kiem", "hoàn kiếm"]
+DAD = ["da nang", "danang", "đà nẵng", "ba na", "golden bridge", "marble mountain", "my khe", "hoi an", "hội an"]
+
+[links]
+# Партнёрский marker Travelpayouts. Пусто — ссылки без партнёрки.
+marker = "794600"
+# Добавлять к marker метку направления (794600.MOW-DXB) — видно в статистике Travelpayouts
+sub_id_per_route = true
+# Номер проекта в Travelpayouts: ссылки идут через tp.media, и партнёрка считает клики
+trs = 590120
+# Токен маркировки рекламы (erid) из кабинета Travelpayouts
+erid = "2Vtzqx5PLYd"
+# Ссылка на отели (Островок через Travelpayouts) — цитатой под ссылкой на билет.
+# Пусто — не добавлять. У обратных билетов не показывается.
+hotels_url = "https://ostrovok.tpk.lu/RY2oOsiC?erid=2VtzqxcX5Ts"
+hotels_text = "Отели тут"
+# Маркировка рекламы Островка — добавляется, только когда в посте есть ссылка на отели
+hotels_ad_label = "Реклама. ООО «Бронирование гостиниц», ИНН 7703389880. erid: 2VtzqxcX5Ts"
+# Строка о рекламе в конце поста. Пусто — не добавлять.
+ad_label = "Реклама. Go Travel Un Limited, ИНН 9909520797. erid: 2Vtzqx5PLYd"
+
+# Города. Ключ — IATA-код города, значение — название для поста.
+[cities]
+MOW = "Москва"
+LED = "Санкт-Петербург"
+KZN = "Казань"
+SVX = "Екатеринбург"
+OVB = "Новосибирск"
+KRR = "Краснодар"
+AER = "Сочи"
+UFA = "Уфа"
+KUF = "Самара"
+KJA = "Красноярск"
+KGD = "Калининград"
+PEE = "Пермь"
+CEK = "Челябинск"
+MRV = "Минеральные Воды"
+TJM = "Тюмень"
+GOJ = "Нижний Новгород"
+VOG = "Волгоград"
+OMS = "Омск"
+SGC = "Сургут"
+VVO = "Владивосток"
+IKT = "Иркутск"
+KHV = "Хабаровск"
+BAX = "Барнаул"
+KEJ = "Кемерово"
+TOF = "Томск"
+NOZ = "Новокузнецк"
+YKS = "Якутск"
+UUD = "Улан-Удэ"
+ALA = "Алматы"
+NQZ = "Астана"
+CIT = "Шымкент"
+TAS = "Ташкент"
+SKD = "Самарканд"
+MSQ = "Минск"
+EVN = "Ереван"
+BAK = "Баку"
+TBS = "Тбилиси"
+BSZ = "Бишкек"
+OSS = "Ош"
+DYU = "Душанбе"
+NHA = "Нячанг"
+PQC = "Фукуок"
+SGN = "Хошимин"
+HAN = "Ханой"
+DAD = "Дананг"
+
+[routes]
+MOW = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+LED = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+KZN = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+SVX = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+OVB = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+KRR = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+AER = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+UFA = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+KUF = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+KJA = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+KGD = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+PEE = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+CEK = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+MRV = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+TJM = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+GOJ = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+VOG = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+OMS = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+SGC = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+VVO = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+IKT = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+KHV = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+BAX = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+KEJ = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+TOF = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+NOZ = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+YKS = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+UUD = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+ALA = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+NQZ = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+CIT = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+TAS = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+SKD = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+MSQ = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+EVN = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+BAK = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+TBS = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+BSZ = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+OSS = ["NHA", "PQC", "SGN", "HAN", "DAD"]
+DYU = ["NHA", "PQC", "SGN", "HAN", "DAD"]

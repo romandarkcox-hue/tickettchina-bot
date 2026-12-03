@@ -36,6 +36,10 @@ jobs:
             config: config_thai.toml
             state: state_thai.json
             group: post-thai
+          - channel: "@tickettvietnam"
+            config: config_vietnam.toml
+            state: state_vietnam.json
+            group: post-vietnam
     # Та же группа, что у воркфлоу канала: не запускаемся одновременно с обычной публикацией
     concurrency:
       group: ${{ matrix.group }}
@@ -79,6 +83,7 @@ jobs:
           TURKEY_BOT_TOKEN: ${{ secrets.TURKEY_BOT_TOKEN }}
           UAE_BOT_TOKEN: ${{ secrets.UAE_BOT_TOKEN }}
           THAI_BOT_TOKEN: ${{ secrets.THAI_BOT_TOKEN }}
+          VIETNAM_BOT_TOKEN: ${{ secrets.VIETNAM_BOT_TOKEN }}
           ADMIN_CHAT_ID: ${{ secrets.ADMIN_CHAT_ID }}
         run: python bot.py --config ${{ matrix.config }} --next
       - name: Сохранить опубликованные билеты

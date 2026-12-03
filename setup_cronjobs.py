@@ -30,7 +30,7 @@ PREFIX = ("tickettchina", "dobroeytro")  # задания с таким нача
 
 JOBS = [
     # Время по Москве. Китай — в :15 и :45, Турция — в :00 и :30, ОАЭ — в :05 и :35,
-    # Таиланд — в :20 и :50, чтобы не совпадали.
+    # Таиланд — в :20 и :50, Вьетнам — в :10 и :40, чтобы не совпадали.
     {"title": "tickettchina: Китай каждые 30 мин", "workflow": "post.yml",
      "hours": list(range(9, 16)), "minutes": [15, 45]},
     {"title": "tickettchina: Турция каждые 30 мин", "workflow": "post_turkey.yml",
@@ -39,6 +39,8 @@ JOBS = [
      "hours": list(range(9, 16)), "minutes": [5, 35]},
     {"title": "tickettchina: Таиланд каждые 30 мин", "workflow": "post_thai.yml",
      "hours": list(range(9, 16)), "minutes": [20, 50]},
+    {"title": "tickettchina: Вьетнам каждые 30 мин", "workflow": "post_vietnam.yml",
+     "hours": list(range(9, 16)), "minutes": [10, 40]},
     # Канал @dobroeytroru: у каждого поста своё время и свой режим
     {"title": "dobroeytro: Доброе утро 06:30", "workflow": "utro.yml",
      "hours": [6], "minutes": [30], "inputs": {"mode": "morning"}},

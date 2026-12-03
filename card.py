@@ -57,6 +57,18 @@ SKIES = {
                   stars=0, clouds=0, dark=False, accent=(206, 72, 52)),
     "chiangmai": dict(top=(12, 14, 42), bottom=(46, 28, 66), glow=(0.92, 0.92, 0.45, (236, 132, 56)),
                       stars=0, clouds=0, dark=True, accent=(255, 182, 96)),
+    # Вьетнам: Нячанг — лазурная бухта, Фукуок — закат на пляже, Хошимин — ночной город,
+    # Ханой — красные фонарики Старого квартала, Дананг — золотое утро (Золотой мост)
+    "nhatrang": dict(top=(232, 246, 255), bottom=(38, 150, 214), glow=(0.90, 0.05, 0.40, (255, 255, 240)),
+                     stars=0, clouds=0, dark=False, accent=(0, 84, 150)),
+    "phuquoc": dict(top=(70, 30, 96), bottom=(246, 120, 72), glow=(0.90, 1.00, 0.42, (255, 186, 96)),
+                    stars=0, clouds=0, dark=True, accent=(255, 224, 150)),
+    "hochiminh": dict(top=(6, 18, 30), bottom=(14, 68, 82), glow=(0.92, 0.95, 0.45, (40, 190, 180)),
+                      stars=0, clouds=0, dark=True, accent=(130, 236, 214)),
+    "hanoi": dict(top=(52, 8, 14), bottom=(146, 28, 30), glow=(0.92, 0.95, 0.45, (255, 170, 60)),
+                  stars=0, clouds=0, dark=True, accent=(255, 212, 110)),
+    "danang": dict(top=(255, 248, 226), bottom=(240, 178, 86), glow=(0.90, 0.05, 0.40, (255, 255, 236)),
+                   stars=0, clouds=0, dark=False, accent=(150, 66, 10)),
 }
 # Популярные города — вручную, чтобы соседние по популярности не совпадали
 CITY_SKY = {

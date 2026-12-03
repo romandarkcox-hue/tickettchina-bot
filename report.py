@@ -27,6 +27,7 @@ COUNTS = ["clicks_count", "searches_count", "actions_count", "paid_actions_count
 PROFITS = ["paid_profit_rub", "processing_profit_rub"]
 UAE = {"DXB", "AUH", "SHJ", "RKT"}  # города ОАЭ — для разбивки по каналам
 THAI = {"BKK", "HKT", "UTP", "KBV", "USM", "CNX"}  # города Таиланда
+VIETNAM = {"NHA", "PQC", "SGN", "HAN", "DAD"}  # города Вьетнама
 
 
 def tp_request(url, token, body=None):
@@ -82,6 +83,8 @@ def source_of(sub_id, turkey_cities):
         return "ОАЭ"
     if any(code in THAI for code in sub_id.split("-")):
         return "Таиланд"
+    if any(code in VIETNAM for code in sub_id.split("-")):
+        return "Вьетнам"
     if sub_id == "TURK" or any(code in turkey_cities and code not in ("MOW", "LED", "KZN", "SVX", "OVB")
                                for code in sub_id.split("-")):
         return "Турция"
@@ -130,7 +133,8 @@ def build_report(token, cfg, cfg_turkey):
     balance = tp_request(BALANCE_URL, token).get("balance", {}).get("rub", "0")
     cities = {**cfg_turkey["cities"], **cfg["cities"], "DXB": "Дубай", "AUH": "Абу-Даби", "SHJ": "Шарджа",
               "BKK": "Бангкок", "HKT": "Пхукет", "UTP": "Паттайя", "KBV": "Краби", "USM": "Самуи",
-              "CNX": "Чиангмай", "VVO": "Владивосток", "IKT": "Иркутск", "KHV": "Хабаровск", "BAX": "Барнаул"}
+              "CNX": "Чиангмай", "NHA": "Нячанг", "PQC": "Фукуок", "SGN": "Хошимин",
+              "HAN": "Ханой", "DAD": "Дананг", "VVO": "Владивосток", "IKT": "Иркутск", "KHV": "Хабаровск", "BAX": "Барнаул"}
     by_source, routes = breakdown(token, date_from, date_to, cities, cfg_turkey["cities"])
 
     period = f"{datetime.fromisoformat(date_from):%d.%m} – {datetime.fromisoformat(date_to):%d.%m}"
