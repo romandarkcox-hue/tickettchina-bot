@@ -419,27 +419,13 @@
     {
       "id": "LED-AYT-2026-12-07-6852",
       "time": 1796286657.423644
+    },
+    {
+      "id": "MOW-AYT-2026-12-05-4989",
+      "time": 1796288469.9186814
     }
   ],
   "queue": [
-    {
-      "flight_number": "839",
-      "link": "/search/MOW0412AYT1?t=DP17963676001796386200000310VKOAYT_dd3520734becd40785c84db922bc831c_4980&search_date=03122026&expected_price_uuid=01a23a78-7cd1-8030-6f4d-ec8bed5b0edd&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HB8jsrug2Ap1fjvdGFaxkQ&expected_price_source=share&expected_price_currency=rub&expected_price=4975",
-      "origin_airport": "VKO",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-04T07:00:00+03:00",
-      "airline": "DP",
-      "destination": "AYT",
-      "origin": "MOW",
-      "price": 4975,
-      "gate": "Туту",
-      "return_transfers": 0,
-      "duration": 310,
-      "duration_to": 310,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 16.746666666666666
-    },
     {
       "flight_number": "6824",
       "link": "/search/LED0312IST1?t=DP17963343001796386500000870LEDSVOVKOIST_d55aa5036999a68b0f1e20bc3cf0f3e8_7342&search_date=03122026&expected_price_uuid=01a23a6e-58f3-8030-62e4-bbc3a2f992c6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=szeZ-OCULU6c_mRv4WaYsA&expected_price_source=share&expected_price_currency=rub&expected_price=7335",
@@ -888,6 +874,7 @@
     4208789,
     2306307,
     7867540,
-    73889
+    73889,
+    73890
   ]
 }
