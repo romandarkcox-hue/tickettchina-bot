@@ -303,27 +303,13 @@
     {
       "id": "IKT-BKK-2026-12-05-18648",
       "time": 1796286043.4111958
+    },
+    {
+      "id": "OVB-BKK-2026-12-07-27956",
+      "time": 1796287840.5695837
     }
   ],
   "queue": [
-    {
-      "flight_number": "446",
-      "link": "/search/OVB0712BKK1?t=C617966103001796712000001695OVBTASBKK_5e8e8a034cd6b7b392b5849299b5d96a_26466&search_date=03122026&expected_price_uuid=01a23a8a-9da1-8040-613a-f8d0d260c697&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7qgWtT0OH3oHEQOKMEVmAg&expected_price_source=share&expected_price_currency=rub&expected_price=26461",
-      "origin_airport": "OVB",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-07T02:25:00+07:00",
-      "airline": "C6",
-      "destination": "BKK",
-      "origin": "OVB",
-      "price": 26461,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 1695,
-      "duration_to": 600,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 14.266885604816638
-    },
     {
       "flight_number": "3888",
       "link": "/search/MOW0612HKT1?t=3U17965941001796687100001310SVOTFUHKT_f1ce0885d05b2b892fd5a6749709014f_27923&search_date=03122026&expected_price_uuid=01a23a8d-39dc-8031-2f96-af46946f0bcd&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=ynIncHiymBn0LOAcESKPzA&expected_price_source=share&expected_price_currency=rub&expected_price=27918",
