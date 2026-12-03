@@ -303,27 +303,13 @@
     {
       "id": "TAS-HKT-2026-12-07-16923",
       "time": 1796282441.6409836
+    },
+    {
+      "id": "MOW-BKK-2026-12-08-26070",
+      "time": 1796284240.1596253
     }
   ],
   "queue": [
-    {
-      "flight_number": "248",
-      "link": "/search/MOW0812BKK1?t=MU17967483001796818800000935SVOPVGBKK_957b8080346a38f52f1df45f6219c03d_26107&search_date=03122026&expected_price_uuid=01a23a81-9200-8030-a04e-70d7e58dc17e&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1%7CR0%7CTBC1&itinerary_key=rev_acxV5WIiLXSwj-SPWQ&expected_price_source=share&expected_price_currency=rub&expected_price=26102",
-      "origin_airport": "SVO",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-08T16:45:00+03:00",
-      "airline": "MU",
-      "destination": "BKK",
-      "origin": "MOW",
-      "price": 26102,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 935,
-      "duration_to": 835,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.50536398467433
-    },
     {
       "flight_number": "658",
       "link": "/search/IKT0512BKK1?t=SU17964426001796462400000390IKTBKK_eb82d3156249fb99ce9372460387f919_18679&search_date=03122026&expected_price_uuid=01a23a90-921e-8030-28a4-dfbdbecfdac6&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=FIDrmx2hi8QeePirSJNCfg&expected_price_source=share&expected_price_currency=rub&expected_price=18676",
