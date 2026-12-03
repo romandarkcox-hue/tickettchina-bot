@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-BKK-2026-12-14-29847",
-      "time": 1795684841.4607928
-    },
-    {
-      "id": "HKT-MOW-2026-12-24-19619",
-      "time": 1795686641.0565515
-    },
-    {
       "id": "BKK-MOW-2026-12-01-20270",
       "time": 1795688441.3753302
     },
@@ -307,27 +299,13 @@
     {
       "id": "MOW-HKT-2026-12-06-28019",
       "time": 1796289640.5810633
+    },
+    {
+      "id": "SVX-HKT-2026-12-07-29583",
+      "time": 1796291442.0861952
     }
   ],
   "queue": [
-    {
-      "flight_number": "472",
-      "link": "/search/SVX0712HKT1?t=C617966049001796713800001695SVXTASHKT_23c23e68bc90af8df69c43d65e57b475_27963&search_date=03122026&expected_price_uuid=01a23a8d-0e87-8030-2dd1-969869804007&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LqwqLH2_QLqMDtL-SatmDg&expected_price_source=share&expected_price_currency=rub&expected_price=27958",
-      "origin_airport": "SVX",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-07T00:55:00+05:00",
-      "airline": "C6",
-      "destination": "HKT",
-      "origin": "SVX",
-      "price": 27958,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 1695,
-      "duration_to": 545,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 11.436847290640394
-    },
     {
       "flight_number": "3483",
       "link": "/search/LED0412HKT1?t=EO17963553001796405400000595LEDHKT_a0f90679dcedfaa57ee3a447153691ab_28084&search_date=03122026&expected_price_uuid=01a23a8d-ba86-8030-682f-1f424d09634a&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=B3M4VGywTYxVhJnfJm9yIQ&expected_price_source=share&expected_price_currency=rub&expected_price=28079",
