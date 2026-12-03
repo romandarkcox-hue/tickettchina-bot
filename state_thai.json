@@ -303,27 +303,13 @@
     {
       "id": "TAS-BKK-2026-12-07-14306",
       "time": 1796279041.0092666
+    },
+    {
+      "id": "ALA-HKT-2026-12-06-24716",
+      "time": 1796280638.7272441
     }
   ],
   "queue": [
-    {
-      "flight_number": "206",
-      "link": "/search/ALA0612HKT1?t=C617965929001796713800001895ALATASHKT_2e73291ac9d0b996986b34483d07cbe1_24721&search_date=03122026&expected_price_uuid=01a23a73-1cb9-8031-6119-ed884315ffd2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tRU3gSZze-yBcs6iYIoRdA&expected_price_source=share&expected_price_currency=rub&expected_price=24716",
-      "origin_airport": "ALA",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-06T21:35:00+06:00",
-      "airline": "C6",
-      "destination": "HKT",
-      "origin": "ALA",
-      "price": 24716,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 1895,
-      "duration_to": 470,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.046666666666667
-    },
     {
       "flight_number": "529",
       "link": "/search/TAS0712HKT1?t=C617966844001796713800000370TASHKT_5aa8e61f5c7e7b867a76bf233f551a55_17175&search_date=03122026&expected_price_uuid=01a23a7f-2c6b-8030-a9e2-6ec44669b11f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=C8WvjDX_ubJ9aPqSLM6gPQ&expected_price_source=share&expected_price_currency=rub&expected_price=17172",
