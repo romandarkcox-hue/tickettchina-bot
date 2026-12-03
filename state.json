@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "NQZ-URC-2026-11-28-6410",
-      "time": 1795680943.2103617
-    },
-    {
-      "id": "TAS-URC-2026-12-12-12991",
-      "time": 1795682741.1246495
-    },
-    {
       "id": "KHV-BJS-2026-11-30-8198",
       "time": 1795684545.1988413
     },
@@ -367,28 +359,14 @@
     {
       "id": "VVO-HRB-2026-12-18-6750",
       "time": 1796285738.791917
+    },
+    {
+      "id": "VVO-SHA-2026-12-14-12212",
+      "time": 1796287542.43244
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "878",
-      "link": "/search/VVO1412SHA1?t=MU17972820001797326100000855VVOPKXSHA_715d68633f79590582e6a6d6b4d17111_12213&search_date=03122026&expected_price_uuid=01a23a4e-c28f-8030-616b-478c6f6c26d1&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR0%7CTBC1&itinerary_key=re31s6IOecAuV9rCiweWzg&expected_price_source=share&expected_price_currency=rub&expected_price=12213",
-      "origin_airport": "VVO",
-      "destination_airport": "SHA",
-      "departure_at": "2026-12-14T21:00:00+10:00",
-      "airline": "KN",
-      "destination": "SHA",
-      "origin": "VVO",
-      "price": 12213,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 855,
-      "duration_to": 295,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22
-    },
     {
       "flight_number": "875",
       "link": "/search/BQS1012HRB1?t=IO17968677001796868300000070BQSHRB_c136a4fe7414c3b28cb2a411709dfde2_8570&search_date=03122026&expected_price_uuid=01a23a7b-0d66-8031-28dd-c3187002d741&static_fare_key=TY%7CP1%7CH1%7CL1_1_15%7CCH1%7CR1%7CTBC1&itinerary_key=sn4TZzdAP13tJAwAbZ3oDg&expected_price_source=share&expected_price_currency=rub&expected_price=8568",
@@ -778,6 +756,7 @@
     2051448,
     9733930,
     6923724,
-    1189929
+    1189929,
+    7726190
   ]
 }
