@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "ALA-URC-2026-12-01-11839",
-      "time": 1795765547.7178319
-    },
-    {
       "id": "NQZ-URC-2026-12-17-7722",
       "time": 1795767346.353424
     },
@@ -363,28 +359,14 @@
     {
       "id": "KHV-BJS-2026-12-11-6639",
       "time": 1796368542.187063
+    },
+    {
+      "id": "IKT-BJS-2026-12-05-11840",
+      "time": 1796370348.0431964
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "870",
-      "link": "/search/IKT1212BJS1?t=CA17970984001797108900000175IKTPEK_a398f18aa31c92d3df4c754e4192413e_11843&search_date=04122026&expected_price_uuid=01a23f50-f044-8031-6247-dd4d6e860ab5&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=_8hDx0lVdJ10Y29UPmOBQg&expected_price_source=share&expected_price_currency=rub&expected_price=11839",
-      "origin_airport": "IKT",
-      "destination_airport": "PEK",
-      "departure_at": "2026-12-12T18:00:00+08:00",
-      "airline": "CA",
-      "destination": "BJS",
-      "origin": "IKT",
-      "price": 11839,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 175,
-      "duration_to": 175,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22
-    },
     {
       "flight_number": "5472",
       "link": "/search/VVO0912HRB1?t=SU17967810001796778900000085VVOHRB_2606b8221527814320ccb3f009f6b872_6779&search_date=03122026&expected_price_uuid=01a23b99-2d75-8030-6e38-d69aedf22f00&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=PpiBVD1SH4Ye8Q2GNR4W7Q&expected_price_source=share&expected_price_currency=rub&expected_price=6775",
@@ -820,6 +802,7 @@
     4464549,
     3556047,
     8361032,
-    3880104
+    3880104,
+    3478969
   ]
 }
