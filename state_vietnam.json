@@ -7,27 +7,13 @@
     {
       "id": "OVB-PQC-2026-12-10-21351",
       "time": 1796366436.3413498
+    },
+    {
+      "id": "VVO-SGN-2026-12-08-17056",
+      "time": 1796368240.7715013
     }
   ],
   "queue": [
-    {
-      "flight_number": "6241",
-      "link": "/search/VVO0812SGN1?t=VJ17967117001796871900002850VVOPKXSGN_34aa2cd4aa5c6da7ccbe7859a3fc94e4_17051&search_date=03122026&expected_price_uuid=01a23dc0-95d1-8031-6e70-b2c94883d0f7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dbw3RpsoBajwrLFqwH7Kyg&expected_price_source=share&expected_price_currency=rub&expected_price=17056",
-      "origin_airport": "VVO",
-      "destination_airport": "SGN",
-      "departure_at": "2026-12-08T06:35:00+10:00",
-      "airline": "S7",
-      "destination": "SGN",
-      "origin": "VVO",
-      "price": 17056,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 2850,
-      "duration_to": 485,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "5324",
       "link": "/search/ALA0512PQC1?t=DV17965095001796541900000420ALAPQC_315a9b40d4ae1406912a8b8ff9e272b9_22267&search_date=04122026&expected_price_uuid=01a23f85-26ee-8031-6bc3-68ac20c732ec&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=o3WzI-XaHM--I0-gNiTBRQ&expected_price_source=share&expected_price_currency=rub&expected_price=22267",
@@ -216,6 +202,7 @@
   "queue_date": "2026-12-04",
   "used_photos": [
     164753,
-    2996301
+    2996301,
+    3371628
   ]
 }
