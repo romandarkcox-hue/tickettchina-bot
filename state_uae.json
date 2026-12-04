@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-DXB-2026-12-09-10710",
-      "time": 1795768533.513224
-    },
-    {
-      "id": "EVN-DXB-2026-12-03-14358",
-      "time": 1795770333.7218251
-    },
-    {
       "id": "DXB-MOW-2026-11-28-9227",
       "time": 1795772131.0138435
     },
@@ -319,27 +311,13 @@
     {
       "id": "SVX-DXB-2026-12-07-9200",
       "time": 1796373331.060768
+    },
+    {
+      "id": "OVB-DXB-2026-12-07-13070",
+      "time": 1796375136.664087
     }
   ],
   "queue": [
-    {
-      "flight_number": "6526",
-      "link": "/search/OVB0712DXB1?t=DP17966298001796740500002025OVBSVOVKODWC_4d03f2a44ea6d8640772d43c5704761b_13686&search_date=04122026&expected_price_uuid=01a23fa7-c9d3-8031-2762-3425fcfdc80f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=J5XAS6MQw89gqT-zC9Y6uA&expected_price_source=share&expected_price_currency=rub&expected_price=13685",
-      "origin_airport": "OVB",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-07T07:50:00+07:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "OVB",
-      "price": 13685,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 2025,
-      "duration_to": 665,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.183869731800767
-    },
     {
       "flight_number": "6028",
       "link": "/search/EVN1512DXB1?t=A417973591001797394200000585EVNMRVDWC_6c7c8eb91223ac476c3dc561d34c81e7_14293&search_date=03122026&expected_price_uuid=01a23b31-7623-8030-e2be-f4d2557e56ed&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2Td_gIBQVwxk3hsxX8yVtA&expected_price_source=share&expected_price_currency=rub&expected_price=14258",
