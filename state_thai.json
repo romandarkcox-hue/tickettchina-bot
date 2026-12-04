@@ -315,27 +315,13 @@
     {
       "id": "MOW-HKT-2026-12-04-25620",
       "time": 1796376042.9873884
+    },
+    {
+      "id": "OVB-HKT-2026-12-10-31324",
+      "time": 1796377843.0050154
     }
   ],
   "queue": [
-    {
-      "flight_number": "636",
-      "link": "/search/OVB1012HKT1?t=SU17968650001796891700000445OVBHKT_2c11a9cf6d6ee29f729447c9c72109a5_29347&search_date=04122026&expected_price_uuid=01a23fb4-74c9-8031-2088-0010e7a93db3&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=GeaVb_jHUaROF5SaJPEahg&expected_price_source=share&expected_price_currency=rub&expected_price=29344",
-      "origin_airport": "OVB",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-10T01:10:00+07:00",
-      "airline": "SU",
-      "destination": "HKT",
-      "origin": "OVB",
-      "price": 29344,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 445,
-      "duration_to": 445,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 17.970306513409962
-    },
     {
       "flight_number": "3816",
       "link": "/search/LED0412BKK1?t=3U17964228001796515800001310LEDTFUBKK_79c89833d59478ac68effc63205efbe9_32921&search_date=04122026&expected_price_uuid=01a23f67-ad1c-8030-2239-1f26deca991c&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1_0%7CR0%7CTBC1&itinerary_key=GiQCqMXuWrVH9qv-9vov6g&expected_price_source=share&expected_price_currency=rub&expected_price=32921",
