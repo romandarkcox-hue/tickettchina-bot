@@ -35,28 +35,13 @@
     {
       "id": "SVX-NHA-2026-12-06-39987",
       "time": 1796379037.644098
+    },
+    {
+      "id": "PQC-ALA-2026-12-06-10712",
+      "time": 1796380837.2643049
     }
   ],
   "queue": [
-    {
-      "flight_number": "221",
-      "link": "/search/PQC0612ALA1?t=9G17965806001796601300000465PQCALA_cf90d9552edbdcdc6e8bc27d2ae22aa3_12184&search_date=03122026&expected_price_uuid=01a23d0e-08ea-8031-6228-8c3ee43264db&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Y0MM9HMfI4A6nBZD8M-c4A&expected_price_source=share&expected_price_currency=rub&expected_price=12182",
-      "origin_airport": "PQC",
-      "destination_airport": "ALA",
-      "departure_at": "2026-12-06T18:10:00+07:00",
-      "airline": "9G",
-      "destination": "ALA",
-      "origin": "PQC",
-      "price": 12182,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 465,
-      "duration_to": 465,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "5208",
       "link": "/search/NHA0101MOW1?t=VJ17987805001798807200000685CXRSVO_df98bb19583346fd737680c609ec17e3_18887&search_date=04122026&expected_price_uuid=01a23fab-a764-8030-ac2c-585d758d87ae&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=LNpHlR2-eIexOv0j_wleqw&expected_price_source=share&expected_price_currency=rub&expected_price=18885",
@@ -125,6 +110,7 @@
     5709145,
     5008270,
     10581528,
-    4606425
+    4606425,
+    5075902
   ]
 }
