@@ -319,28 +319,13 @@
     {
       "id": "AUH-MOW-2026-12-31-9317",
       "time": 1796382331.2060921
+    },
+    {
+      "id": "AUH-TAS-2026-12-04-12784",
+      "time": 1796384130.4416468
     }
   ],
   "queue": [
-    {
-      "flight_number": "830",
-      "link": "/search/AUH0512TAS1?t=EY17965032001796519400000210AUHTAS_9f879218fdd1ac688f25640723cf1b72_10711&search_date=03122026&expected_price_uuid=01a23c81-e30b-8030-2467-2aef9ef9257c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0Naj7sTp8Egm1CXJEH9ioA&expected_price_source=share&expected_price_currency=rub&expected_price=10711",
-      "origin_airport": "AUH",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-05T20:40:00+04:00",
-      "airline": "EY",
-      "destination": "TAS",
-      "origin": "AUH",
-      "price": 10711,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 210,
-      "duration_to": 210,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "352",
       "link": "/search/DXB0512TAS1?t=C617964732001796493000000270DXBTAS_77560555c12a39959e4ba6135598b314_11395&search_date=04122026&expected_price_uuid=01a23f80-849f-8031-20f8-d874e530be96&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=p_rYp1RxYEvhYmVy5j170Q&expected_price_source=share&expected_price_currency=rub&expected_price=11395",
