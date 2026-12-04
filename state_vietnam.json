@@ -19,27 +19,13 @@
     {
       "id": "VVO-HAN-2026-12-12-17186",
       "time": 1796371837.655848
+    },
+    {
+      "id": "MOW-SGN-2026-12-09-25548",
+      "time": 1796373645.5838416
     }
   ],
   "queue": [
-    {
-      "flight_number": "8372",
-      "link": "/search/MOW0912SGN1?t=CZ17968500001796952300001465SVOSZXSGN_55b7b00df245a12e421d369bd56ca731_25540&search_date=04122026&expected_price_uuid=01a23fa7-08bb-8030-e950-6e4fb7173c8e&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=BMhIT-By2cTPh8eSSIqbCQ&expected_price_source=share&expected_price_currency=rub&expected_price=25538",
-      "origin_airport": "SVO",
-      "destination_airport": "SGN",
-      "departure_at": "2026-12-09T21:00:00+03:00",
-      "airline": "CZ",
-      "destination": "SGN",
-      "origin": "MOW",
-      "price": 25538,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 1465,
-      "duration_to": 810,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "5356",
       "link": "/search/NQZ0812PQC1?t=VSV17966886001796724000000470NQZPQC_c137bf9fa4ab8bf87e86c819cb23800a_26589&search_date=04122026&expected_price_uuid=01a23fa5-23f8-8030-ea0b-73cc0386a475&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=U-HPzEonhYkVu08q8k_93w&expected_price_source=share&expected_price_currency=rub&expected_price=26587",
@@ -177,6 +163,7 @@
     2996301,
     3371628,
     6468930,
-    8612554
+    8612554,
+    5709145
   ]
 }
