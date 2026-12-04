@@ -323,28 +323,12 @@
     {
       "id": "AUH-TAS-2026-12-04-12784",
       "time": 1796384130.4416468
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "352",
-      "link": "/search/DXB0512TAS1?t=C617964732001796493000000270DXBTAS_77560555c12a39959e4ba6135598b314_11395&search_date=04122026&expected_price_uuid=01a23f80-849f-8031-20f8-d874e530be96&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=p_rYp1RxYEvhYmVy5j170Q&expected_price_source=share&expected_price_currency=rub&expected_price=11395",
-      "origin_airport": "DXB",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-05T12:20:00+04:00",
-      "airline": "C6",
-      "destination": "TAS",
-      "origin": "DXB",
-      "price": 11395,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 270,
-      "duration_to": 270,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
+      "id": "DXB-TAS-2026-12-05-11445",
+      "time": 1796385933.661867
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-04"
 }
