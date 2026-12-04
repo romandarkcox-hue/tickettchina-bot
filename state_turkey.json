@@ -419,27 +419,13 @@
     {
       "id": "LED-IST-2026-12-07-7454",
       "time": 1796374870.341209
+    },
+    {
+      "id": "AER-AYT-2026-12-10-5645",
+      "time": 1796376656.2900865
     }
   ],
   "queue": [
-    {
-      "flight_number": "5051",
-      "link": "/search/AER1012AYT1?t=A417968806001796889000000140AERAYT_a9f7ddef2bcacb50e696d66aeec1b3f1_5645&search_date=04122026&expected_price_uuid=01a23f96-f442-8030-ea51-efd1d2318778&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=5004c6TP4_IWVSMxcUU8Cg&expected_price_source=share&expected_price_currency=rub&expected_price=5646",
-      "origin_airport": "AER",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-10T05:30:00+03:00",
-      "airline": "A4",
-      "destination": "AYT",
-      "origin": "AER",
-      "price": 5646,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 140,
-      "duration_to": 140,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 11.775287356321838
-    },
     {
       "flight_number": "742",
       "link": "/search/TAS0712IST1?t=DP17966118001796645700000685TASVKOIST_20240413d404a3d9245a74a3ca4bf961_8778&search_date=04122026&expected_price_uuid=01a23fa0-23e1-8030-2ad1-d267d2089228&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eTOjny-5QOo8WvOKX49LXw&expected_price_source=share&expected_price_currency=rub&expected_price=8780",
@@ -868,6 +854,7 @@
     2912248,
     4664520,
     3855128,
-    4825426
+    4825426,
+    1860755
   ]
 }
