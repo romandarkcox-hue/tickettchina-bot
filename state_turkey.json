@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AYT-MOW-2026-12-16-7977",
-      "time": 1795780872.1715271
-    },
-    {
       "id": "AYT-LED-2026-12-18-11027",
       "time": 1795782659.2624297
     },
@@ -419,28 +415,13 @@
     {
       "id": "IST-BAK-2026-12-12-7835",
       "time": 1796383862.272542
+    },
+    {
+      "id": "AYT-LED-2026-12-09-10193",
+      "time": 1796385674.4431322
     }
   ],
   "queue": [
-    {
-      "flight_number": "3572",
-      "link": "/search/AYT2712LED1?t=U617984049001798455000000835AYTDMELED_47b378a2e7602102fc3c3ff5cf23e86c_11326&search_date=04122026&expected_price_uuid=01a23fa2-090b-8030-e497-b1fcf780e42d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=psVSfBuCo1ZC6eptp0qkRQ&expected_price_source=share&expected_price_currency=rub&expected_price=11329",
-      "origin_airport": "AYT",
-      "destination_airport": "LED",
-      "departure_at": "2026-12-27T20:55:00+03:00",
-      "airline": "U6",
-      "destination": "LED",
-      "origin": "AYT",
-      "price": 11329,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 835,
-      "duration_to": 395,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "304",
       "link": "/search/IST0101TAS1?t=C617988474001798871700000285ISTTAS_83b3213efb02ec99518b6de58200d2d8_13197&search_date=04122026&expected_price_uuid=01a23e9a-2c48-8030-e4d6-913540eeff8c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8gTCLvK552f9KurDxyuFkg&expected_price_source=share&expected_price_currency=rub&expected_price=13196",
@@ -780,6 +761,7 @@
     7029875,
     6649913,
     2399850,
-    4626961
+    4626961,
+    1046381
   ]
 }
