@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "ALA-HKT-2026-11-29-20025",
-      "time": 1795765838.231426
-    },
-    {
       "id": "IKT-HKT-2026-11-28-9237",
       "time": 1795767641.4524443
     },
@@ -315,27 +311,13 @@
     {
       "id": "SKD-BKK-2026-12-06-17132",
       "time": 1796368841.0641284
+    },
+    {
+      "id": "OVB-BKK-2026-12-05-25028",
+      "time": 1796370641.807349
     }
   ],
   "queue": [
-    {
-      "flight_number": "5277",
-      "link": "/search/OVB0512BKK1?t=S717964291001796466300000620OVBIKTBKK_d1e0828b2b79ad7348ed075f077d8f40_25027&search_date=04122026&expected_price_uuid=01a23fb5-a296-8030-ae2d-54e627196773&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=9jv-DOD6q3tCrkdrdLSf-A&expected_price_source=share&expected_price_currency=rub&expected_price=25025",
-      "origin_airport": "OVB",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-05T00:05:00+07:00",
-      "airline": "S7",
-      "destination": "BKK",
-      "origin": "OVB",
-      "price": 25025,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 620,
-      "duration_to": 525,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 14.37624521072797
-    },
     {
       "flight_number": "525",
       "link": "/search/TAS0712KBV1?t=C617966805001796755500001130TASBKKDMKKBV_c07656450fb67cce241142976c0e18b0_19559&search_date=03122026&expected_price_uuid=01a23cc5-84b5-8030-61ab-49cd4bb634b5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DUqyFljG8sycwYYbRku-HA&expected_price_source=share&expected_price_currency=rub&expected_price=19548",
