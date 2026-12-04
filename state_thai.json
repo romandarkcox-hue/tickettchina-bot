@@ -315,27 +315,13 @@
     {
       "id": "TAS-BKK-2026-12-07-15417",
       "time": 1796365454.7441013
+    },
+    {
+      "id": "MOW-BKK-2026-12-04-19887",
+      "time": 1796367041.4092808
     }
   ],
   "queue": [
-    {
-      "flight_number": "3021",
-      "link": "/search/MOW0412BKK1?t=S717963859001796466300001100DMEIKTBKK_db8c908bd56a7755c39feee71f832de2_19894&search_date=04122026&expected_price_uuid=01a23fb3-aa31-8030-a2aa-39a25981ae6a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=UxSCWdYM82YIVFyd6yj0og&expected_price_source=share&expected_price_currency=rub&expected_price=19892",
-      "origin_airport": "DME",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-04T12:05:00+03:00",
-      "airline": "S7",
-      "destination": "BKK",
-      "origin": "MOW",
-      "price": 19892,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 1100,
-      "duration_to": 740,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.510919540229885
-    },
     {
       "flight_number": "30",
       "link": "/search/SKD0612BKK1?t=C617965809001796712000002065SKDTASBKK_91667d518d538024b41796412743ac77_17142&search_date=03122026&expected_price_uuid=01a23cbe-baa3-8030-ad55-5e1a07ce2195&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_cxpbCwemk3uOtnHZAiDdQ&expected_price_source=share&expected_price_currency=rub&expected_price=17132",
