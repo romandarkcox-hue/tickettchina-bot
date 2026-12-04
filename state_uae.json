@@ -315,28 +315,13 @@
     {
       "id": "DYU-DXB-2026-12-08-17658",
       "time": 1796378734.916366
+    },
+    {
+      "id": "DXB-MOW-2026-12-31-7206",
+      "time": 1796380532.9505463
     }
   ],
   "queue": [
-    {
-      "flight_number": "525",
-      "link": "/search/DXB3112MOW1?t=SU17987154001798734600000380DXBSVO_26fbf23fa4f111029573e0be866f63ac_9317&search_date=04122026&expected_price_uuid=01a23fa8-41be-8030-ec71-d6f9b24f90d6&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=3Na-kLVFCodlJOWZkJQe-w&expected_price_source=share&expected_price_currency=rub&expected_price=9316",
-      "origin_airport": "DXB",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-31T11:10:00+04:00",
-      "airline": "SU",
-      "destination": "MOW",
-      "origin": "DXB",
-      "price": 9316,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 380,
-      "duration_to": 380,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "531",
       "link": "/search/AUH3112MOW1?t=SU17987385001798759800000415AUHSVO_6a611bcaccf0e58d9bd2e557deeacc8f_9317&search_date=04122026&expected_price_uuid=01a23f9d-f148-8030-a060-8c960436e0ec&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=0JSH0PCGTfF4basoIjvKIA&expected_price_source=share&expected_price_currency=rub&expected_price=9316",
