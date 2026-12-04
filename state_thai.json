@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-HKT-2026-11-28-19539",
-      "time": 1795762242.5733414
-    },
-    {
-      "id": "VVO-BKK-2026-12-07-17335",
-      "time": 1795764039.737546
-    },
-    {
       "id": "ALA-HKT-2026-11-29-20025",
       "time": 1795765838.231426
     },
@@ -319,27 +311,13 @@
     {
       "id": "MOW-BKK-2026-12-04-19887",
       "time": 1796367041.4092808
+    },
+    {
+      "id": "SKD-BKK-2026-12-06-17132",
+      "time": 1796368841.0641284
     }
   ],
   "queue": [
-    {
-      "flight_number": "30",
-      "link": "/search/SKD0612BKK1?t=C617965809001796712000002065SKDTASBKK_91667d518d538024b41796412743ac77_17142&search_date=03122026&expected_price_uuid=01a23cbe-baa3-8030-ad55-5e1a07ce2195&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_cxpbCwemk3uOtnHZAiDdQ&expected_price_source=share&expected_price_currency=rub&expected_price=17132",
-      "origin_airport": "SKD",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-06T18:15:00+05:00",
-      "airline": "C6",
-      "destination": "BKK",
-      "origin": "SKD",
-      "price": 17132,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 2065,
-      "duration_to": 460,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "5277",
       "link": "/search/OVB0512BKK1?t=S717964291001796466300000620OVBIKTBKK_d1e0828b2b79ad7348ed075f077d8f40_25027&search_date=04122026&expected_price_uuid=01a23fb5-a296-8030-ae2d-54e627196773&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=9jv-DOD6q3tCrkdrdLSf-A&expected_price_source=share&expected_price_currency=rub&expected_price=25025",
