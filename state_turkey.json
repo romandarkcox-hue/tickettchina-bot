@@ -419,29 +419,13 @@
     {
       "id": "AYT-LED-2026-12-09-10193",
       "time": 1796385674.4431322
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "304",
-      "link": "/search/IST0101TAS1?t=C617988474001798871700000285ISTTAS_83b3213efb02ec99518b6de58200d2d8_13197&search_date=04122026&expected_price_uuid=01a23e9a-2c48-8030-e4d6-913540eeff8c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8gTCLvK552f9KurDxyuFkg&expected_price_source=share&expected_price_currency=rub&expected_price=13196",
-      "origin_airport": "IST",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-01T23:50:00+03:00",
-      "airline": "C6",
-      "destination": "TAS",
-      "origin": "IST",
-      "price": 13196,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 285,
-      "duration_to": 285,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
+      "id": "IST-TAS-2026-12-13-13032",
+      "time": 1796387457.3095555
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-04",
   "used_photos": [
     3855080,
@@ -762,6 +746,7 @@
     6649913,
     2399850,
     4626961,
-    1046381
+    1046381,
+    4689094
   ]
 }
