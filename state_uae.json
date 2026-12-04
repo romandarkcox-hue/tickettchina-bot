@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AUH-MOW-2026-11-27-10500",
-      "time": 1795773934.2408917
-    },
-    {
       "id": "DXB-TAS-2026-12-06-11441",
       "time": 1795775734.4435556
     },
@@ -315,27 +311,13 @@
     {
       "id": "EVN-DXB-2026-12-09-14285",
       "time": 1796376933.4778962
+    },
+    {
+      "id": "DYU-DXB-2026-12-08-17658",
+      "time": 1796378734.916366
     }
   ],
   "queue": [
-    {
-      "flight_number": "242",
-      "link": "/search/DYU0712DXB1?t=C617966502001796729700001385DYUTASDXB_8f8266ff0d5447f4770b4cd40b3eaf63_17176&search_date=03122026&expected_price_uuid=01a23db8-d505-8031-2722-dc5c2aad9084&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bXLF3SECaCvNghajWaBUOg&expected_price_source=share&expected_price_currency=rub&expected_price=17181",
-      "origin_airport": "DYU",
-      "destination_airport": "DXB",
-      "departure_at": "2026-12-07T13:30:00+05:00",
-      "airline": "C6",
-      "destination": "DXB",
-      "origin": "DYU",
-      "price": 17181,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 1385,
-      "duration_to": 365,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.142107279693486
-    },
     {
       "flight_number": "525",
       "link": "/search/DXB3112MOW1?t=SU17987154001798734600000380DXBSVO_26fbf23fa4f111029573e0be866f63ac_9317&search_date=04122026&expected_price_uuid=01a23fa8-41be-8030-ec71-d6f9b24f90d6&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=3Na-kLVFCodlJOWZkJQe-w&expected_price_source=share&expected_price_currency=rub&expected_price=9316",
