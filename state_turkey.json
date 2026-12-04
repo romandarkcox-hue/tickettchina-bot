@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-AYT-2026-11-29-3620",
-      "time": 1795759387.393667
-    },
-    {
       "id": "LED-AYT-2026-11-28-5849",
       "time": 1795761064.0465662
     },
@@ -423,27 +419,13 @@
     {
       "id": "TBS-IST-2026-12-08-6847",
       "time": 1796364140.2269962
+    },
+    {
+      "id": "KRR-IST-2026-12-04-4735",
+      "time": 1796365856.31226
     }
   ],
   "queue": [
-    {
-      "flight_number": "3069",
-      "link": "/search/KRR0412IST1?t=A417963982001796406300000135KRRIST_f4e4e5ef01b23855b8e9d1978c707b44_4735&search_date=04122026&expected_price_uuid=01a23fa2-2dd0-8030-e5d4-1181b4f37890&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=BVRSV-_zED8itHpSIBvAEA&expected_price_source=share&expected_price_currency=rub&expected_price=4735",
-      "origin_airport": "KRR",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-04T15:30:00+03:00",
-      "airline": "A4",
-      "destination": "IST",
-      "origin": "KRR",
-      "price": 4735,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 135,
-      "duration_to": 135,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 12.277088122605365
-    },
     {
       "flight_number": "204",
       "link": "/search/LED0712AYT1?t=DP17966736001796746500001215LEDVKOAYT_f8e943917c3a96edae2500e3fcc4562b_7003&search_date=04122026&expected_price_uuid=01a23f99-e6d5-8030-aaac-20c6637fd431&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=3YitY3YBvGgvYSFIQ9g57Q&expected_price_source=share&expected_price_currency=rub&expected_price=7005",
@@ -974,6 +956,7 @@
     4881190,
     3794908,
     196522,
-    3191774
+    3191774,
+    4800944
   ]
 }
