@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BJS-VVO-2026-12-14-6178",
-      "time": 1795778142.6627448
-    },
-    {
       "id": "BJS-MOW-2026-12-17-20521",
       "time": 1795779947.0983155
     },
@@ -367,29 +363,14 @@
     {
       "id": "BJS-VVO-2026-12-21-6318",
       "time": 1796382941.0842388
+    },
+    {
+      "id": "BJS-MOW-2026-12-10-16325",
+      "time": 1796384741.2775
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "5724",
-      "link": "/search/BJS2212MOW1?t=S717979195001798014000001875PKXOVBSVO_99ed8bc04ef1cd68298b2cf69bf27cf7_17125&search_date=04122026&expected_price_uuid=01a23fa7-f058-8031-6a4a-db8e47a81c7f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CsZJvXkRcKxIyYchWtUIxg&expected_price_source=share&expected_price_currency=rub&expected_price=17123",
-      "origin_airport": "PKX",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-22T06:05:00+08:00",
-      "airline": "S7",
-      "destination": "MOW",
-      "origin": "BJS",
-      "price": 17123,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1875,
-      "duration_to": 570,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22,
-      "reverse": true
-    },
     {
       "flight_number": "209",
       "link": "/search/SHA2212MOW1?t=SU17979399001797957900000600PVGSVO_329c9e2b2e0ce5daac25cf8125b45c72_21364&search_date=03122026&expected_price_uuid=01a23e3d-0e31-8030-6320-622b44e0660c&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=jbKBypQ-iKZy2cJJaDK79w&expected_price_source=share&expected_price_currency=rub&expected_price=21373",
@@ -687,6 +668,7 @@
     5189430,
     238469,
     274636,
-    3906559
+    3906559,
+    4966913
   ]
 }
