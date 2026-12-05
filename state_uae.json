@@ -335,28 +335,12 @@
     {
       "id": "DXB-TAS-2026-12-31-12345",
       "time": 1796470533.8303792
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "830",
-      "link": "/search/AUH3112TAS1?t=EY17987514001798767600000210AUHTAS_b7b969e53cc94b222a83494b3e761214_14566&search_date=04122026&expected_price_uuid=01a24176-98d1-8031-61c4-d8f120f55662&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PvPt6Y8VXRtQndFQiQkupA&expected_price_source=share&expected_price_currency=rub&expected_price=14630",
-      "origin_airport": "AUH",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-31T21:10:00+04:00",
-      "airline": "EY",
-      "destination": "TAS",
-      "origin": "AUH",
-      "price": 14630,
-      "gate": "Turna.com",
-      "return_transfers": 0,
-      "duration": 210,
-      "duration_to": 210,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
+      "id": "AUH-TAS-2026-12-31-14630",
+      "time": 1796472334.0819445
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-05"
 }
