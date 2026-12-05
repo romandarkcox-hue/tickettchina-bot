@@ -55,27 +55,13 @@
     {
       "id": "VVO-HAN-2026-12-15-15980",
       "time": 1796451258.7300506
+    },
+    {
+      "id": "OVB-PQC-2026-12-10-21982",
+      "time": 1796452838.410414
     }
   ],
   "queue": [
-    {
-      "flight_number": "7001",
-      "link": "/search/OVB1012PQC1?t=VJ17968971001796987100001500OVBBAXPQC_08222b76dc70620a187ed19511b51b07_21982&search_date=05122026&expected_price_uuid=01a244d2-026f-8030-6281-4619da9c3897&static_fare_key=TY%7CP1%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=Aa6vuOJpoUQGUY30bqA0yw&expected_price_source=share&expected_price_currency=rub&expected_price=21982",
-      "origin_airport": "OVB",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-10T10:05:00+07:00",
-      "airline": "S7",
-      "destination": "PQC",
-      "origin": "OVB",
-      "price": 21982,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1500,
-      "duration_to": 590,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "6849",
       "link": "/search/BAX1112PQC1?t=VJ17969547001796987100000540BAXPQC_34f35022ff7a77a6fff5851711f2e9b9_16633&search_date=05122026&expected_price_uuid=01a244ca-ec16-8030-684a-00feafadebf7&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=_XPvYFA0lWFWT3jF7GFTmw&expected_price_source=share&expected_price_currency=rub&expected_price=16633",
@@ -294,6 +280,7 @@
     1568042,
     3872941,
     2484188,
-    1505039
+    1505039,
+    6576098
   ]
 }
