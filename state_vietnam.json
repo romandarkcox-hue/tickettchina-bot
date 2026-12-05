@@ -99,29 +99,13 @@
     {
       "id": "PQC-MOW-2026-12-26-18448",
       "time": 1796470833.8839133
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "67",
-      "link": "/search/NHA2612OVB1?t=VJ17982855001798332900000790CXRNQZOVB_ecbcacc190ebf0ec8f5b506eb516f581_21161&search_date=05122026&expected_price_uuid=01a244b6-c050-8031-2b56-11598627afce&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ir500LQ_5vl89OfB4BmCrA&expected_price_source=share&expected_price_currency=rub&expected_price=21161",
-      "origin_airport": "CXR",
-      "destination_airport": "OVB",
-      "departure_at": "2026-12-26T11:45:00+07:00",
-      "airline": "VJ",
-      "destination": "OVB",
-      "origin": "NHA",
-      "price": 21161,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 790,
-      "duration_to": 640,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
+      "id": "NHA-OVB-2026-12-26-20815",
+      "time": 1796472638.1425488
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-05",
   "used_photos": [
     164753,
@@ -148,6 +132,7 @@
     6950348,
     4329698,
     3089967,
-    6571901
+    6571901,
+    3576539
   ]
 }
