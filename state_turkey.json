@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-IST-2026-11-30-4947",
-      "time": 1795860063.9171078
-    },
-    {
       "id": "TAS-IST-2026-12-01-9718",
       "time": 1795861859.2698345
     },
@@ -415,27 +411,13 @@
     {
       "id": "LED-IST-2026-12-07-7380",
       "time": 1796463055.3891137
+    },
+    {
+      "id": "KZN-AYT-2026-12-07-6182",
+      "time": 1796464876.3542607
     }
   ],
   "queue": [
-    {
-      "flight_number": "6842",
-      "link": "/search/KZN0712AYT1?t=DP17966787001796746500001130KZNSVOVKOAYT_8a84a81c38deae0801c276580e906c92_6182&search_date=05122026&expected_price_uuid=01a24487-c5f4-8031-2d7b-cec5fa6917be&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=qG2I0F7rv3Qcjbd4n7HHQQ&expected_price_source=share&expected_price_currency=rub&expected_price=6182",
-      "origin_airport": "KZN",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-07T21:25:00+03:00",
-      "airline": "DP",
-      "destination": "AYT",
-      "origin": "KZN",
-      "price": 6182,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1130,
-      "duration_to": 420,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 12.224367816091954
-    },
     {
       "flight_number": "742",
       "link": "/search/TAS0812IST1?t=DP17966982001796732100000685TASVKOIST_99b025b8c1056975180759ee7a8a06e6_9693&search_date=05122026&expected_price_uuid=01a244b6-5b64-8030-a936-6e8f0f724821&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eTOjny-5QOo8WvOKX49LXw&expected_price_source=share&expected_price_currency=rub&expected_price=9693",
@@ -879,6 +861,7 @@
     6326400,
     2872659,
     1349835,
-    4883776
+    4883776,
+    7743712
   ]
 }
