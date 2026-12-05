@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-AYT-2026-11-28-4958",
-      "time": 1795852871.3402772
-    },
-    {
       "id": "LED-IST-2026-11-30-6673",
       "time": 1795854655.1544435
     },
@@ -419,27 +415,13 @@
     {
       "id": "MOW-AYT-2026-12-11-4950",
       "time": 1796457671.276682
+    },
+    {
+      "id": "BAK-IST-2026-12-16-7161",
+      "time": 1796459453.2919362
     }
   ],
   "queue": [
-    {
-      "flight_number": "180",
-      "link": "/search/BAK1612IST1?t=VF17974002001797408300000195GYDSAW_3f76e247b15a0712f6c418d775409196_7161&search_date=05122026&expected_price_uuid=01a243d2-6900-8030-af6c-1b805fb57f24&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=rQysV1SFDQNB9Xxi54tvuw&expected_price_source=share&expected_price_currency=rub&expected_price=7161",
-      "origin_airport": "GYD",
-      "destination_airport": "SAW",
-      "departure_at": "2026-12-16T05:50:00+04:00",
-      "airline": "VF",
-      "destination": "IST",
-      "origin": "BAK",
-      "price": 7161,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 195,
-      "duration_to": 195,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 12.240229885057472
-    },
     {
       "flight_number": "995",
       "link": "/search/MOW0712IST1?t=DP17966268001796645700000315VKOIST_686e5da9558d04b9dcc7bfb45a4514b7_5843&search_date=05122026&expected_price_uuid=01a244b8-894d-8030-ada7-09aba1f7e42f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=koeZvs5OW2AIKijvqz1lqQ&expected_price_source=share&expected_price_currency=rub&expected_price=5843",
@@ -934,6 +916,7 @@
     7276326,
     10180262,
     8145580,
-    6326400
+    6326400,
+    2872659
   ]
 }
