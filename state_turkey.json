@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-IST-2026-11-30-6673",
-      "time": 1795854655.1544435
-    },
-    {
       "id": "MOW-IST-2026-12-01-4908",
       "time": 1795856473.2468727
     },
@@ -419,27 +415,13 @@
     {
       "id": "BAK-IST-2026-12-16-7161",
       "time": 1796459453.2919362
+    },
+    {
+      "id": "MOW-IST-2026-12-07-5833",
+      "time": 1796461264.2592485
     }
   ],
   "queue": [
-    {
-      "flight_number": "995",
-      "link": "/search/MOW0712IST1?t=DP17966268001796645700000315VKOIST_686e5da9558d04b9dcc7bfb45a4514b7_5843&search_date=05122026&expected_price_uuid=01a244b8-894d-8030-ada7-09aba1f7e42f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=koeZvs5OW2AIKijvqz1lqQ&expected_price_source=share&expected_price_currency=rub&expected_price=5843",
-      "origin_airport": "VKO",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-07T07:00:00+03:00",
-      "airline": "DP",
-      "destination": "IST",
-      "origin": "MOW",
-      "price": 5843,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 315,
-      "duration_to": 315,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 23.050268199233717
-    },
     {
       "flight_number": "6824",
       "link": "/search/LED0712IST1?t=DP17966766001796732100000925LEDSVOVKOIST_112d57048eefdd5b91af282b2a2fed3a_7370&search_date=05122026&expected_price_uuid=01a244bf-71d2-8030-6991-1442da0ed801&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=L1y4HMW216gMJUNX9kmGGw&expected_price_source=share&expected_price_currency=rub&expected_price=7370",
@@ -917,6 +899,7 @@
     10180262,
     8145580,
     6326400,
-    2872659
+    2872659,
+    1349835
   ]
 }
