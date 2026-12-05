@@ -359,30 +359,14 @@
     {
       "id": "BJS-MOW-2026-12-10-16705",
       "time": 1796472946.1094227
+    },
+    {
+      "id": "SHA-MOW-2026-12-22-21377",
+      "time": 1796474741.2126527
     }
   ],
   "last_run": "2026-10-27",
-  "queue": [
-    {
-      "flight_number": "209",
-      "link": "/search/SHA2212MOW1?t=SU17979399001797957900000600PVGSVO_329c9e2b2e0ce5daac25cf8125b45c72_21378&search_date=05122026&expected_price_uuid=01a244b3-62db-8030-a738-cf81b8da84bd&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=jbKBypQ-iKZy2cJJaDK79w&expected_price_source=share&expected_price_currency=rub&expected_price=21378",
-      "origin_airport": "PVG",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-22T11:45:00+08:00",
-      "airline": "SU",
-      "destination": "MOW",
-      "origin": "SHA",
-      "price": 21378,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 600,
-      "duration_to": 600,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22,
-      "reverse": true
-    }
-  ],
+  "queue": [],
   "queue_date": "2026-12-05",
   "used_photos": [
     409047,
@@ -674,6 +658,7 @@
     2372461,
     7026501,
     6397001,
-    1248824
+    1248824,
+    1938971
   ]
 }
