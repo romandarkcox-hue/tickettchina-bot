@@ -327,27 +327,13 @@
     {
       "id": "SVX-DXB-2026-12-10-9197",
       "time": 1796459738.1694345
+    },
+    {
+      "id": "OVB-DXB-2026-12-07-12927",
+      "time": 1796461539.3734658
     }
   ],
   "queue": [
-    {
-      "flight_number": "6526",
-      "link": "/search/OVB0712DXB1?t=DP17966298001796740500002025OVBSVOVKODWC_4d03f2a44ea6d8640772d43c5704761b_11839&search_date=05122026&expected_price_uuid=01a244c6-d892-8031-25d8-046673773e45&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=J5XAS6MQw89gqT-zC9Y6uA&expected_price_source=share&expected_price_currency=rub&expected_price=11839",
-      "origin_airport": "OVB",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-07T07:50:00+07:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "OVB",
-      "price": 11839,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 2025,
-      "duration_to": 665,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.212260536398467
-    },
     {
       "flight_number": "3393",
       "link": "/search/EVN1312DXB1?t=A417971512001797291900002345EVNKRRDWC_9b6b9f7e9a2c4e054c8ce79b68499d4c_13688&search_date=04122026&expected_price_uuid=01a2425b-18c9-8031-253d-277ea251bf57&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UUDSo-6vtZB_bVa_gsBjhA&expected_price_source=share&expected_price_currency=rub&expected_price=13687",
