@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BKK-MOW-2026-12-27-18279",
-      "time": 1795859438.3902266
-    },
-    {
       "id": "HKT-MOW-2026-12-26-19939",
       "time": 1795861243.8902874
     },
@@ -327,27 +323,13 @@
     {
       "id": "SVX-BKK-2026-12-14-31603",
       "time": 1796462446.8367987
+    },
+    {
+      "id": "OVB-HKT-2026-12-06-29398",
+      "time": 1796464242.5877688
     }
   ],
   "queue": [
-    {
-      "flight_number": "6526",
-      "link": "/search/OVB0612HKT1?t=SU17965434001796630400001450OVBSVOHKT_395350c15a1e33bbf33c120b5ad82071_29200&search_date=05122026&expected_price_uuid=01a244c4-5b98-8031-622d-c929e1d01e06&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pl861jmPFyD_t6Hyw_QVww&expected_price_source=share&expected_price_currency=rub&expected_price=29200",
-      "origin_airport": "OVB",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-06T07:50:00+07:00",
-      "airline": "DP",
-      "destination": "HKT",
-      "origin": "OVB",
-      "price": 29200,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1450,
-      "duration_to": 840,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 17.98946360153257
-    },
     {
       "flight_number": "446",
       "link": "/search/OVB0712BKK1?t=C617966103001796712000001695OVBTASBKK_5e8e8a034cd6b7b392b5849299b5d96a_29802&search_date=05122026&expected_price_uuid=01a244c8-1d5d-8040-a9b9-fc305b242e43&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7qgWtT0OH3oHEQOKMEVmAg&expected_price_source=share&expected_price_currency=rub&expected_price=29802",
