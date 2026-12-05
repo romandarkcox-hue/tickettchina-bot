@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-AYT-2026-11-28-3600",
-      "time": 1795845763.1674716
-    },
-    {
-      "id": "LED-AYT-2026-11-28-5670",
-      "time": 1795847453.275097
-    },
-    {
       "id": "KRR-IST-2026-12-12-3690",
       "time": 1795849264.8947206
     },
@@ -419,27 +411,13 @@
     {
       "id": "KZN-IST-2026-12-07-4705",
       "time": 1796450535.5834348
+    },
+    {
+      "id": "LED-AYT-2026-12-07-6551",
+      "time": 1796452258.286164
     }
   ],
   "queue": [
-    {
-      "flight_number": "6824",
-      "link": "/search/LED0712AYT1?t=DP17966766001796746500001165LEDSVOVKOAYT_817ffa617901d1d735b47c78d2eabe41_6541&search_date=05122026&expected_price_uuid=01a244c5-22c4-8030-6f75-dd9ef2bb97f0&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Tv5Wnsb_K-dOpHXnGt0MSQ&expected_price_source=share&expected_price_currency=rub&expected_price=6541",
-      "origin_airport": "LED",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-07T20:50:00+03:00",
-      "airline": "DP",
-      "destination": "AYT",
-      "origin": "LED",
-      "price": 6541,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1165,
-      "duration_to": 400,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 8.455862068965518
-    },
     {
       "flight_number": "3069",
       "link": "/search/KRR0512IST1?t=A417964924001796500800000140KRRIST_15ed66eafbb90f8ae5fe046f7b3f4cfc_4735&search_date=05122026&expected_price_uuid=01a244c7-076f-8030-a4f2-6a86465b15f6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Yuzk0RWsQJ6KbevPXgXSHw&expected_price_source=share&expected_price_currency=rub&expected_price=4735",
@@ -1002,6 +980,7 @@
     4626961,
     1046381,
     4689094,
-    2630582
+    2630582,
+    7276326
   ]
 }
