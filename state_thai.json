@@ -331,28 +331,13 @@
     {
       "id": "BKK-MOW-2026-12-25-18454",
       "time": 1796469636.7746036
+    },
+    {
+      "id": "BKK-LED-2026-12-22-19474",
+      "time": 1796471441.0990891
     }
   ],
   "queue": [
-    {
-      "flight_number": "526",
-      "link": "/search/BKK2212LED1?t=C617979267001797978900001110BKKTASLED_c2c738f44dae394f3e0c0fff1a52b500_19474&search_date=05122026&expected_price_uuid=01a243e8-026f-8030-a736-8015046b840f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=l29fX7rQDSUi6fiHIrE-Hg&expected_price_source=share&expected_price_currency=rub&expected_price=19474",
-      "origin_airport": "BKK",
-      "destination_airport": "LED",
-      "departure_at": "2026-12-22T08:05:00+07:00",
-      "airline": "C6",
-      "destination": "LED",
-      "origin": "BKK",
-      "price": 19474,
-      "gate": "Centrum Air",
-      "return_transfers": 0,
-      "duration": 1110,
-      "duration_to": 725,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "530",
       "link": "/search/HKT2912LED1?t=C617985339001798583700001070HKTTASLED_9277bf54dd56cf0ddbfc558769fe6d4a_20069&search_date=05122026&expected_price_uuid=01a244cc-9fe1-8030-6538-3667edafa926&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gSGG7hBEtcy9md-fQUPzMA&expected_price_source=share&expected_price_currency=rub&expected_price=20069",
