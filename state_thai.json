@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-HKT-2026-11-29-19486",
-      "time": 1795852247.233096
-    },
-    {
       "id": "VVO-BKK-2026-12-07-17281",
       "time": 1795854039.9540684
     },
@@ -331,27 +327,13 @@
     {
       "id": "LED-HKT-2026-12-05-22976",
       "time": 1796457044.7024689
+    },
+    {
+      "id": "VVO-BKK-2026-12-07-19584",
+      "time": 1796458839.270472
     }
   ],
   "queue": [
-    {
-      "flight_number": "810",
-      "link": "/search/VVO0712BKK1?t=CA17966619001796688600000625VVOPEKBKK_4ef385cbdb8b4e26292bce3b1e40ccb1_19591&search_date=05122026&expected_price_uuid=01a24458-4c7c-8030-265a-9052e25da727&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=ysJZWsqmr8MWyhh21PBQ3Q&expected_price_source=share&expected_price_currency=rub&expected_price=19591",
-      "origin_airport": "VVO",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-07T16:45:00+10:00",
-      "airline": "CA",
-      "destination": "BKK",
-      "origin": "VVO",
-      "price": 19591,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 625,
-      "duration_to": 460,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.943448275862069
-    },
     {
       "flight_number": "5202",
       "link": "/search/ALA0912HKT1?t=VSV17967762001796810400000450ALAHKT_333e5c44e1335f0bf2f22ac58b5ee2f9_25517&search_date=05122026&expected_price_uuid=01a24470-4a2d-8030-20a0-471239265908&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=HWmQ2YZ9OGEfeerpezeQrw&expected_price_source=share&expected_price_currency=rub&expected_price=25517",
