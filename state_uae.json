@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KRR-DXB-2026-11-28-10973",
-      "time": 1795853133.5630994
-    },
-    {
       "id": "EVN-DXB-2026-12-07-15675",
       "time": 1795854935.484793
     },
@@ -327,27 +323,13 @@
     {
       "id": "LED-DXB-2026-12-07-8110",
       "time": 1796456142.635328
+    },
+    {
+      "id": "KRR-DXB-2026-12-11-6850",
+      "time": 1796457942.4392583
     }
   ],
   "queue": [
-    {
-      "flight_number": "3087",
-      "link": "/search/KRR1112DXB1?t=A417970165001797036300000270KRRDWC_1b30f265b4a04e3a8dc768ae768ea184_6850&search_date=05122026&expected_price_uuid=01a244ba-dca0-8031-2cc3-832231cfa37e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=etgFvaht9B_gsT0K-ThylA&expected_price_source=share&expected_price_currency=rub&expected_price=6850",
-      "origin_airport": "KRR",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-11T19:15:00+03:00",
-      "airline": "A4",
-      "destination": "DXB",
-      "origin": "KRR",
-      "price": 6850,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 270,
-      "duration_to": 270,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 8.572988505747126
-    },
     {
       "flight_number": "340",
       "link": "/search/SVX1012DXB1?t=A417968833001797136200004275SVXAERDWC_152babeb90d155dfc5e8f65eb9788099_9197&search_date=05122026&expected_price_uuid=01a244cb-4b1f-8031-6bf0-fd27f2002596&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=z9Uf1qqZJxIjtz4d-TD0aQ&expected_price_source=share&expected_price_currency=rub&expected_price=9197",
