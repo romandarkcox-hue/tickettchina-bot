@@ -83,27 +83,13 @@
     {
       "id": "OVB-NHA-2026-12-15-29632",
       "time": 1796463644.2861638
+    },
+    {
+      "id": "SVX-NHA-2026-12-06-38953",
+      "time": 1796465444.1108506
     }
   ],
   "queue": [
-    {
-      "flight_number": "6542",
-      "link": "/search/SVX0612NHA1?t=SU17965368001796652600001810SVXSVOCXR_31f77903b349874c69238eac35ffa019_38953&search_date=05122026&expected_price_uuid=01a244aa-3ad1-8030-e5c3-49d9cfe0ebfb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=AIVOIrgpYI9eEW5bD52wOA&expected_price_source=share&expected_price_currency=rub&expected_price=38953",
-      "origin_airport": "SVX",
-      "destination_airport": "CXR",
-      "departure_at": "2026-12-06T06:00:00+05:00",
-      "airline": "DP",
-      "destination": "NHA",
-      "origin": "SVX",
-      "price": 38953,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1810,
-      "duration_to": 795,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.654789272030651
-    },
     {
       "flight_number": "221",
       "link": "/search/PQC0612ALA1?t=9G17965806001796601300000465PQCALA_cf90d9552edbdcdc6e8bc27d2ae22aa3_13320&search_date=04122026&expected_price_uuid=01a2432a-2e7e-8030-6135-bc15d6006b5f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y0MM9HMfI4A6nBZD8M-c4A&expected_price_source=share&expected_price_currency=rub&expected_price=13320",
@@ -203,6 +189,7 @@
     5258079,
     7890229,
     3058782,
-    5015715
+    5015715,
+    6950348
   ]
 }
