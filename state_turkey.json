@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TBS-IST-2026-12-09-5890",
-      "time": 1795851062.1113632
-    },
-    {
       "id": "KZN-AYT-2026-11-28-4958",
       "time": 1795852871.3402772
     },
@@ -419,27 +415,13 @@
     {
       "id": "TBS-IST-2026-12-10-6910",
       "time": 1796455854.2722783
+    },
+    {
+      "id": "MOW-AYT-2026-12-11-4950",
+      "time": 1796457671.276682
     }
   ],
   "queue": [
-    {
-      "flight_number": "839",
-      "link": "/search/MOW0912AYT1?t=DP17968203001796838900000310VKOAYT_0c4f28b5e8ec77f2fd715501cd2b4202_4985&search_date=05122026&expected_price_uuid=01a244c2-edb1-8030-a3be-8a531a2a351c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2XJoIbgzokLe6USGXaQ0pQ&expected_price_source=share&expected_price_currency=rub&expected_price=4985",
-      "origin_airport": "VKO",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-09T12:45:00+03:00",
-      "airline": "DP",
-      "destination": "AYT",
-      "origin": "MOW",
-      "price": 4985,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 310,
-      "duration_to": 310,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 16.763831417624523
-    },
     {
       "flight_number": "180",
       "link": "/search/BAK1612IST1?t=VF17974002001797408300000195GYDSAW_3f76e247b15a0712f6c418d775409196_7161&search_date=05122026&expected_price_uuid=01a243d2-6900-8030-af6c-1b805fb57f24&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=rQysV1SFDQNB9Xxi54tvuw&expected_price_source=share&expected_price_currency=rub&expected_price=7161",
@@ -951,6 +933,7 @@
     2630582,
     7276326,
     10180262,
-    8145580
+    8145580,
+    6326400
   ]
 }
