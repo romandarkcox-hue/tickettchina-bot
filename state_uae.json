@@ -331,28 +331,13 @@
     {
       "id": "AUH-MOW-2026-12-31-9546",
       "time": 1796468742.2891426
+    },
+    {
+      "id": "DXB-TAS-2026-12-31-12345",
+      "time": 1796470533.8303792
     }
   ],
   "queue": [
-    {
-      "flight_number": "352",
-      "link": "/search/DXB0512TAS1?t=C617964732001796493000000270DXBTAS_77560555c12a39959e4ba6135598b314_10803&search_date=05122026&expected_price_uuid=01a244ca-50be-8030-a7b6-ec90cb10c012&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=p_rYp1RxYEvhYmVy5j170Q&expected_price_source=share&expected_price_currency=rub&expected_price=10803",
-      "origin_airport": "DXB",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-05T12:20:00+04:00",
-      "airline": "C6",
-      "destination": "TAS",
-      "origin": "DXB",
-      "price": 10803,
-      "gate": "Centrum Air",
-      "return_transfers": 0,
-      "duration": 270,
-      "duration_to": 270,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "830",
       "link": "/search/AUH3112TAS1?t=EY17987514001798767600000210AUHTAS_b7b969e53cc94b222a83494b3e761214_14566&search_date=04122026&expected_price_uuid=01a24176-98d1-8031-61c4-d8f120f55662&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PvPt6Y8VXRtQndFQiQkupA&expected_price_source=share&expected_price_currency=rub&expected_price=14630",
