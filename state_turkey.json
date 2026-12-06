@@ -415,27 +415,13 @@
     {
       "id": "MOW-AYT-2026-12-13-4950",
       "time": 1796544066.1000314
+    },
+    {
+      "id": "BAK-IST-2026-12-18-7244",
+      "time": 1796545854.7377236
     }
   ],
   "queue": [
-    {
-      "flight_number": "180",
-      "link": "/search/BAK1612IST1?t=VF17974002001797408300000195GYDSAW_3f76e247b15a0712f6c418d775409196_7244&search_date=06122026&expected_price_uuid=01a24947-ef0a-8030-2f62-48d4d5de7448&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rQysV1SFDQNB9Xxi54tvuw&expected_price_source=share&expected_price_currency=rub&expected_price=7244",
-      "origin_airport": "GYD",
-      "destination_airport": "SAW",
-      "departure_at": "2026-12-16T05:50:00+04:00",
-      "airline": "VF",
-      "destination": "IST",
-      "origin": "BAK",
-      "price": 7244,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 195,
-      "duration_to": 195,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 12.239080459770115
-    },
     {
       "flight_number": "995",
       "link": "/search/MOW0612IST1?t=DP17965584001796577000000310VKOIST_7f60047b14da27e3389280d00ae58682_5863&search_date=06122026&expected_price_uuid=01a249eb-f917-8030-e079-014b4ce08b68&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=-gWFN9vcobKRUSPdwph_zg&expected_price_source=share&expected_price_currency=rub&expected_price=5863",
@@ -944,6 +930,7 @@
     3995635,
     523544,
     2311827,
-    8103602
+    8103602,
+    4460883
   ]
 }
