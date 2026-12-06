@@ -119,27 +119,13 @@
     {
       "id": "MOW-HAN-2026-12-07-27308",
       "time": 1796542839.082709
+    },
+    {
+      "id": "CIT-PQC-2026-12-07-17620",
+      "time": 1796544642.4847317
     }
   ],
   "queue": [
-    {
-      "flight_number": "5330",
-      "link": "/search/CIT0712PQC1?t=DV17966223001796654700000420CITPQC_73ece38bb554992ef0a6bd912100fcea_17620&search_date=06122026&expected_price_uuid=01a249ef-5950-8030-eb88-8a6546e9466f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Z55yXVkL3x6hW1jd4kZTGA&expected_price_source=share&expected_price_currency=rub&expected_price=17620",
-      "origin_airport": "CIT",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-07T05:45:00+06:00",
-      "airline": "DV",
-      "destination": "PQC",
-      "origin": "CIT",
-      "price": 17620,
-      "gate": "Charterscanners",
-      "return_transfers": 0,
-      "duration": 420,
-      "duration_to": 420,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 1.0555555555555556
-    },
     {
       "flight_number": "5338",
       "link": "/search/NQZ1312PQC1?t=VSV17971236001797157800000450NQZPQC_1076e2f9d9e28e737b6fcbc8044df5cd_28717&search_date=06122026&expected_price_uuid=01a249d6-effb-8030-2074-db4f937696c4&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=eGafiSF5p6VJvuySEZURhw&expected_price_source=share&expected_price_currency=rub&expected_price=28717",
@@ -320,6 +306,7 @@
     10258355,
     3058771,
     2203445,
-    1888212
+    1888212,
+    2446408
   ]
 }
