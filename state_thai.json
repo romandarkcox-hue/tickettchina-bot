@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "HKT-LED-2026-12-22-21642",
-      "time": 1795949444.5673213
-    },
-    {
       "id": "TAS-HKT-2026-11-30-14602",
       "time": 1796019877.597912
     },
@@ -343,28 +339,13 @@
     {
       "id": "HKT-VVO-2026-12-25-14266",
       "time": 1796554238.8620148
+    },
+    {
+      "id": "HKT-MOW-2026-12-24-20302",
+      "time": 1796556036.7423553
     }
   ],
   "queue": [
-    {
-      "flight_number": "279",
-      "link": "/search/HKT0812MOW1?t=SU17967237001796745300000600HKTSVO_3d7fd46a86f336bab40adbfa27847e94_17183&search_date=06122026&expected_price_uuid=01a24a04-26c6-8031-693a-16b35a0355da&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=2kR8S_J2etQs175JgJmqvw&expected_price_source=share&expected_price_currency=rub&expected_price=17183",
-      "origin_airport": "HKT",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-08T09:55:00+07:00",
-      "airline": "SU",
-      "destination": "MOW",
-      "origin": "HKT",
-      "price": 17183,
-      "gate": "Nebo.Travel",
-      "return_transfers": 0,
-      "duration": 600,
-      "duration_to": 600,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "524",
       "link": "/search/BKK2712MOW1?t=C617983764001798445700001395BKKTASSVO_1c17c18b4d9af37067e6ed7147889e3f_18440&search_date=06122026&expected_price_uuid=01a24a04-fdee-8030-6b3e-65cbcbc8eea9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qm7dSjJ4sdsfGYD4PMRhog&expected_price_source=share&expected_price_currency=rub&expected_price=18440",
