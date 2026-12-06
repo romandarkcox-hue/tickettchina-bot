@@ -111,27 +111,13 @@
     {
       "id": "ALA-PQC-2026-12-07-20236",
       "time": 1796539239.6168694
+    },
+    {
+      "id": "VVO-SGN-2026-12-08-16639",
+      "time": 1796541036.6715908
     }
   ],
   "queue": [
-    {
-      "flight_number": "6241",
-      "link": "/search/VVO0812SGN1?t=VJ17967117001796871900002850VVOPKXSGN_34aa2cd4aa5c6da7ccbe7859a3fc94e4_16639&search_date=06122026&expected_price_uuid=01a24901-65aa-8040-650b-60ca2b9d3aba&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dbw3RpsoBajwrLFqwH7Kyg&expected_price_source=share&expected_price_currency=rub&expected_price=16639",
-      "origin_airport": "VVO",
-      "destination_airport": "SGN",
-      "departure_at": "2026-12-08T06:35:00+10:00",
-      "airline": "S7",
-      "destination": "SGN",
-      "origin": "VVO",
-      "price": 16639,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 2850,
-      "duration_to": 485,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "248",
       "link": "/search/MOW0712HAN1?t=MU17966619001796751900001260SVOPVGHAN_157ac53b605d1c9b6fedebcd2082efce_27308&search_date=06122026&expected_price_uuid=01a249f2-5da2-8031-6811-c173744ff07e&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1%7CR0%7CTBC1&itinerary_key=RT-9YCciOvKNQZQ7SCDaSQ&expected_price_source=share&expected_price_currency=rub&expected_price=27308",
@@ -346,6 +332,7 @@
     6571901,
     3576539,
     10258355,
-    3058771
+    3058771,
+    2203445
   ]
 }
