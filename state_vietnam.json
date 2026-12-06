@@ -127,27 +127,13 @@
     {
       "id": "NQZ-PQC-2026-12-06-23944",
       "time": 1796546439.6523297
+    },
+    {
+      "id": "OVB-SGN-2026-12-15-34909",
+      "time": 1796548236.2360933
     }
   ],
   "queue": [
-    {
-      "flight_number": "5731",
-      "link": "/search/OVB1512SGN1?t=S717973675001797483300001930OVBPVGSGN_0bfcff1f460471b2c50d0b31be8e7b69_34909&search_date=05122026&expected_price_uuid=01a24744-c7d1-8030-2b4a-ea3d80ec810a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xHFUfckRVhanlJMaDmLGyw&expected_price_source=share&expected_price_currency=rub&expected_price=34909",
-      "origin_airport": "OVB",
-      "destination_airport": "SGN",
-      "departure_at": "2026-12-15T20:45:00+07:00",
-      "airline": "S7",
-      "destination": "SGN",
-      "origin": "OVB",
-      "price": 34909,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1930,
-      "duration_to": 615,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "6319",
       "link": "/search/IKT0612NHA1?t=S717965989001796636400000685IKTCANCXR_857736e18695b5da68fbae73013654a7_35805&search_date=06122026&expected_price_uuid=01a249a5-81b1-8030-a0af-fa86a71e274f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2UMIfm17ap0KwmzuPoirXw&expected_price_source=share&expected_price_currency=rub&expected_price=35805",
@@ -294,6 +280,7 @@
     2203445,
     1888212,
     2446408,
-    3057622
+    3057622,
+    7692052
   ]
 }
