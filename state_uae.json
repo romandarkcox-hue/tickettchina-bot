@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-DXB-2026-12-01-8957",
-      "time": 1795934131.4930792
-    },
-    {
       "id": "MRV-DXB-2026-12-06-7459",
       "time": 1795935933.5754197
     },
@@ -343,27 +339,13 @@
     {
       "id": "LED-DXB-2026-12-07-8885",
       "time": 1796538931.2872071
+    },
+    {
+      "id": "KZN-DXB-2026-12-07-7870",
+      "time": 1796540730.2248437
     }
   ],
   "queue": [
-    {
-      "flight_number": "6842",
-      "link": "/search/KZN0712DXB1?t=DP17966787001796751000001145KZNSVOVKODWC_2e718828bde44165725eb475bde0679a_7870&search_date=06122026&expected_price_uuid=01a249e5-486e-8030-626b-016ca291687c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=jj-3ZHeOEYcX24PTqHLsPg&expected_price_source=share&expected_price_currency=rub&expected_price=7870",
-      "origin_airport": "KZN",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-07T21:25:00+03:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "KZN",
-      "price": 7870,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1145,
-      "duration_to": 505,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 9.553869731800766
-    },
     {
       "flight_number": "6542",
       "link": "/search/SVX0712DXB1?t=DP17966691001796751000001425SVXSVOVKODWC_40aef87cdd820c4c2d0955053362fa54_9892&search_date=06122026&expected_price_uuid=01a249cf-7c91-8031-2134-03437a116463&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=hgVn0ukaAeSOyex1L1HRZw&expected_price_source=share&expected_price_currency=rub&expected_price=9892",
