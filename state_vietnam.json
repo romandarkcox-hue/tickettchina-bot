@@ -123,27 +123,13 @@
     {
       "id": "CIT-PQC-2026-12-07-17620",
       "time": 1796544642.4847317
+    },
+    {
+      "id": "NQZ-PQC-2026-12-06-23944",
+      "time": 1796546439.6523297
     }
   ],
   "queue": [
-    {
-      "flight_number": "5338",
-      "link": "/search/NQZ1312PQC1?t=VSV17971236001797157800000450NQZPQC_1076e2f9d9e28e737b6fcbc8044df5cd_28717&search_date=06122026&expected_price_uuid=01a249d6-effb-8030-2074-db4f937696c4&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=eGafiSF5p6VJvuySEZURhw&expected_price_source=share&expected_price_currency=rub&expected_price=28717",
-      "origin_airport": "NQZ",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-13T01:00:00+06:00",
-      "airline": "VSV",
-      "destination": "PQC",
-      "origin": "NQZ",
-      "price": 28717,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 450,
-      "duration_to": 450,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.716781609195403
-    },
     {
       "flight_number": "5731",
       "link": "/search/OVB1512SGN1?t=S717973675001797483300001930OVBPVGSGN_0bfcff1f460471b2c50d0b31be8e7b69_34909&search_date=05122026&expected_price_uuid=01a24744-c7d1-8030-2b4a-ea3d80ec810a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xHFUfckRVhanlJMaDmLGyw&expected_price_source=share&expected_price_currency=rub&expected_price=34909",
@@ -307,6 +293,7 @@
     3058771,
     2203445,
     1888212,
-    2446408
+    2446408,
+    3057622
   ]
 }
