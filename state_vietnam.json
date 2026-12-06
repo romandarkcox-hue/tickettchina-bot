@@ -115,27 +115,13 @@
     {
       "id": "VVO-SGN-2026-12-08-16639",
       "time": 1796541036.6715908
+    },
+    {
+      "id": "MOW-HAN-2026-12-07-27308",
+      "time": 1796542839.082709
     }
   ],
   "queue": [
-    {
-      "flight_number": "248",
-      "link": "/search/MOW0712HAN1?t=MU17966619001796751900001260SVOPVGHAN_157ac53b605d1c9b6fedebcd2082efce_27308&search_date=06122026&expected_price_uuid=01a249f2-5da2-8031-6811-c173744ff07e&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1%7CR0%7CTBC1&itinerary_key=RT-9YCciOvKNQZQ7SCDaSQ&expected_price_source=share&expected_price_currency=rub&expected_price=27308",
-      "origin_airport": "SVO",
-      "destination_airport": "HAN",
-      "departure_at": "2026-12-07T16:45:00+03:00",
-      "airline": "MU",
-      "destination": "HAN",
-      "origin": "MOW",
-      "price": 27308,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1260,
-      "duration_to": 785,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "5330",
       "link": "/search/CIT0712PQC1?t=DV17966223001796654700000420CITPQC_73ece38bb554992ef0a6bd912100fcea_17620&search_date=06122026&expected_price_uuid=01a249ef-5950-8030-eb88-8a6546e9466f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Z55yXVkL3x6hW1jd4kZTGA&expected_price_source=share&expected_price_currency=rub&expected_price=17620",
@@ -333,6 +319,7 @@
     3576539,
     10258355,
     3058771,
-    2203445
+    2203445,
+    1888212
   ]
 }
