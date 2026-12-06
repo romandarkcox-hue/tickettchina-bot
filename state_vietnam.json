@@ -135,27 +135,13 @@
     {
       "id": "IKT-NHA-2026-12-06-35805",
       "time": 1796550036.2303107
+    },
+    {
+      "id": "SVX-NHA-2026-12-08-39768",
+      "time": 1796551839.112615
     }
   ],
   "queue": [
-    {
-      "flight_number": "6542",
-      "link": "/search/SVX0812NHA1?t=VJ17967096001796820600001730SVXSVOCXR_ef589aa3fdbd29bc9f030d403f1c071d_39768&search_date=06122026&expected_price_uuid=01a249a1-9cd1-8040-aa1f-7691795a7b73&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XWihfu7MSywy-yUHldGldA&expected_price_source=share&expected_price_currency=rub&expected_price=39768",
-      "origin_airport": "SVX",
-      "destination_airport": "CXR",
-      "departure_at": "2026-12-08T06:00:00+05:00",
-      "airline": "DP",
-      "destination": "NHA",
-      "origin": "SVX",
-      "price": 39768,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1730,
-      "duration_to": 790,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.649425287356321
-    },
     {
       "flight_number": "5321",
       "link": "/search/PQC1012ALA1?t=VSV17969082001796928600000460PQCALA_0147ab5cb6e71cc87c96cc3100a45382_13718&search_date=06122026&expected_price_uuid=01a248e7-1969-8031-2fff-3195161f9fbd&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=FflzdfopBqzYED6-MoARhw&expected_price_source=share&expected_price_currency=rub&expected_price=13718",
@@ -268,6 +254,7 @@
     2446408,
     3057622,
     7692052,
-    5172534
+    5172534,
+    4567421
   ]
 }
