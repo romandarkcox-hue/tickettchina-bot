@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-DXB-2026-11-30-10219",
-      "time": 1795937735.4535277
-    },
-    {
-      "id": "MOW-SHJ-2026-12-13-8716",
-      "time": 1795939532.6779358
-    },
-    {
       "id": "EVN-DXB-2026-12-05-14358",
       "time": 1795941330.0467138
     },
@@ -343,27 +335,13 @@
     {
       "id": "SVX-DXB-2026-12-07-9892",
       "time": 1796542531.4488351
+    },
+    {
+      "id": "MRV-DXB-2026-12-13-8846",
+      "time": 1796544332.935077
     }
   ],
   "queue": [
-    {
-      "flight_number": "6187",
-      "link": "/search/MRV1312DXB1?t=A417971206001797137700000225MRVDWC_935d7741bac8cc3a3ce80dfeeb44d4c0_8846&search_date=06122026&expected_price_uuid=01a249dc-0111-8031-6929-a58b44c73089&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=0Sq3g4auiGZ9B_jX8veB3Q&expected_price_source=share&expected_price_currency=rub&expected_price=8846",
-      "origin_airport": "MRV",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-13T00:10:00+03:00",
-      "airline": "A4",
-      "destination": "DXB",
-      "origin": "MRV",
-      "price": 8846,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 225,
-      "duration_to": 225,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 12.07088122605364
-    },
     {
       "flight_number": "6942",
       "link": "/search/AER0712DXB1?t=DP17966586001796751000001480AERSVOVKODWC_4b853ef4771b6b9dd7c0a40a5f755505_10468&search_date=06122026&expected_price_uuid=01a249d8-dee5-8030-6ad4-fcc194a8fbba&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=R4Mgbg18VmLd2qD9fAUrVw&expected_price_source=share&expected_price_currency=rub&expected_price=10468",
