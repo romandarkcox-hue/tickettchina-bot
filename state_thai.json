@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-BKK-2026-11-30-17293",
-      "time": 1795940446.5728347
-    },
-    {
-      "id": "LED-HKT-2026-11-30-22325",
-      "time": 1795942239.589179
-    },
-    {
       "id": "OVB-HKT-2026-11-30-27028",
       "time": 1795944041.1017818
     },
@@ -343,27 +335,13 @@
     {
       "id": "MOW-HKT-2026-12-07-19486",
       "time": 1796545237.0918415
+    },
+    {
+      "id": "SVX-HKT-2026-12-07-23607",
+      "time": 1796547041.027955
     }
   ],
   "queue": [
-    {
-      "flight_number": "404",
-      "link": "/search/SVX0712HKT1?t=SU17966262001796716800001390SVXVKOSVOHKT_d0f8968b549d58c3da1a967715ada7c9_23486&search_date=06122026&expected_price_uuid=01a249ff-3fe0-8031-2c9a-093ca1e7de78&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=R5c2Ex0qOporiEklBJ7ukg&expected_price_source=share&expected_price_currency=rub&expected_price=23486",
-      "origin_airport": "SVX",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-07T06:50:00+05:00",
-      "airline": "DP",
-      "destination": "HKT",
-      "origin": "SVX",
-      "price": 23486,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1390,
-      "duration_to": 695,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 11.588965517241379
-    },
     {
       "flight_number": "6526",
       "link": "/search/OVB0712HKT1?t=SU17966298001796716800001450OVBSVOHKT_69bcf51fa88c048394cc94bcd548a76d_26111&search_date=06122026&expected_price_uuid=01a24a01-07e5-8031-6c44-1e6d734b2df7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=SiQlWNRU1V0_oYLa9Oaqzw&expected_price_source=share&expected_price_currency=rub&expected_price=26111",
