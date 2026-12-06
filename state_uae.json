@@ -339,47 +339,13 @@
     {
       "id": "DXB-MOW-2026-12-31-7235",
       "time": 1796553336.964382
+    },
+    {
+      "id": "DXB-TAS-2026-12-31-12101",
+      "time": 1796555136.9323065
     }
   ],
   "queue": [
-    {
-      "flight_number": "531",
-      "link": "/search/AUH3112MOW1?t=SU17987385001798759800000415AUHSVO_6a611bcaccf0e58d9bd2e557deeacc8f_9749&search_date=06122026&expected_price_uuid=01a249e9-fe89-8030-262e-1526bd7b1a82&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=0JSH0PCGTfF4basoIjvKIA&expected_price_source=share&expected_price_currency=rub&expected_price=9749",
-      "origin_airport": "AUH",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-31T17:35:00+04:00",
-      "airline": "SU",
-      "destination": "MOW",
-      "origin": "AUH",
-      "price": 9749,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 415,
-      "duration_to": 415,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
-    {
-      "flight_number": "902",
-      "link": "/search/DXB3112TAS1?t=HH17987382001798756200000240DWCTAS_378bc8fafbea48ac5be0325679240a80_12101&search_date=06122026&expected_price_uuid=01a24926-6066-8031-2fad-d7dceeaf9a8c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=kw1eG6EongYO7h_nrsfJYA&expected_price_source=share&expected_price_currency=rub&expected_price=12101",
-      "origin_airport": "DWC",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-31T17:30:00+04:00",
-      "airline": "HH",
-      "destination": "TAS",
-      "origin": "DXB",
-      "price": 12101,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 240,
-      "duration_to": 240,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "305",
       "link": "/search/SHJ0812BAK1?t=G917967162001796731200000250SHJGYD_6ebc1619fcde7b1f999f3259362cb0bd_15299&search_date=05122026&expected_price_uuid=01a24786-1f93-8030-a00f-068b105a5999&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eNvC298mI7i9ygTg7pxP5w&expected_price_source=share&expected_price_currency=rub&expected_price=15299",
