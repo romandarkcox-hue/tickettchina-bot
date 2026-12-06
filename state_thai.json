@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-BKK-2026-11-30-19503",
-      "time": 1795938650.786431
-    },
-    {
       "id": "VVO-BKK-2026-11-30-17293",
       "time": 1795940446.5728347
     },
@@ -343,27 +339,13 @@
     {
       "id": "LED-HKT-2026-12-07-23097",
       "time": 1796543438.3277304
+    },
+    {
+      "id": "MOW-HKT-2026-12-07-19486",
+      "time": 1796545237.0918415
     }
   ],
   "queue": [
-    {
-      "flight_number": "284",
-      "link": "/search/MOW0712HKT1?t=SU17966760001796725200000580SVOHKT_b993a6bd02b7ed072d2cbf4ceaf0bb0f_19476&search_date=06122026&expected_price_uuid=01a24a00-bd20-8030-6800-d0eb7f0e8b77&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=LDGbuUTYzGgeQpRgp2k32A&expected_price_source=share&expected_price_currency=rub&expected_price=19476",
-      "origin_airport": "SVO",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-07T20:40:00+03:00",
-      "airline": "SU",
-      "destination": "HKT",
-      "origin": "MOW",
-      "price": 19476,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 580,
-      "duration_to": 580,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 24.761877394636016
-    },
     {
       "flight_number": "404",
       "link": "/search/SVX0712HKT1?t=SU17966262001796716800001390SVXVKOSVOHKT_d0f8968b549d58c3da1a967715ada7c9_23486&search_date=06122026&expected_price_uuid=01a249ff-3fe0-8031-2c9a-093ca1e7de78&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=R5c2Ex0qOporiEklBJ7ukg&expected_price_source=share&expected_price_currency=rub&expected_price=23486",
