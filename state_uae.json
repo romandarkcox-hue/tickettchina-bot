@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "DXB-MOW-2026-12-23-11933",
-      "time": 1795944936.20121
-    },
-    {
       "id": "DXB-LED-2026-11-30-14314",
       "time": 1795946733.1541438
     },
@@ -343,27 +339,13 @@
     {
       "id": "EVN-DXB-2026-12-08-14950",
       "time": 1796549733.4061737
+    },
+    {
+      "id": "DYU-DXB-2026-12-08-17954",
+      "time": 1796551533.1390178
     }
   ],
   "queue": [
-    {
-      "flight_number": "105",
-      "link": "/search/DYU0812DXB1?t=SZ17967150001796727600000270DYUDXB_cdf4f8aa0a9840684d705262d631e464_18047&search_date=06122026&expected_price_uuid=01a249c5-89a8-8030-ebd6-ff5650abba00&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1_0%7CR1_0%7CTBC1&itinerary_key=xz_6oHpp92yJr9_j3j2-3Q&expected_price_source=share&expected_price_currency=rub&expected_price=18047",
-      "origin_airport": "DYU",
-      "destination_airport": "DXB",
-      "departure_at": "2026-12-08T07:30:00+05:00",
-      "airline": "SZ",
-      "destination": "DXB",
-      "origin": "DYU",
-      "price": 18047,
-      "gate": "Dushanbe24",
-      "return_transfers": 0,
-      "duration": 270,
-      "duration_to": 270,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 7.163218390804597
-    },
     {
       "flight_number": "992",
       "link": "/search/DXB3112MOW1?t=DP17987307001798750200000385DWCVKO_ba17a4594be25dfc525f4acd8faa4ba2_7202&search_date=06122026&expected_price_uuid=01a249ea-ace2-8030-a738-6e4daaa6554a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xPktT0YTstSxAgTN49HhgQ&expected_price_source=share&expected_price_currency=rub&expected_price=7202",
