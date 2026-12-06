@@ -107,27 +107,13 @@
     {
       "id": "VVO-HAN-2026-12-08-15945",
       "time": 1796537627.4922001
+    },
+    {
+      "id": "ALA-PQC-2026-12-07-20236",
+      "time": 1796539239.6168694
     }
   ],
   "queue": [
-    {
-      "flight_number": "5320",
-      "link": "/search/ALA0712PQC1?t=DV17966046001796637600000430ALAPQC_09076165da1d09f32e810bbebc60e652_20046&search_date=06122026&expected_price_uuid=01a249cb-1e65-8031-690b-62963563ebe8&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=jys2FhAbpMECs__rT_WneA&expected_price_source=share&expected_price_currency=rub&expected_price=20046",
-      "origin_airport": "ALA",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-07T00:50:00+06:00",
-      "airline": "DV",
-      "destination": "PQC",
-      "origin": "ALA",
-      "price": 20046,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 430,
-      "duration_to": 430,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 6.902298850574713
-    },
     {
       "flight_number": "6241",
       "link": "/search/VVO0812SGN1?t=VJ17967117001796871900002850VVOPKXSGN_34aa2cd4aa5c6da7ccbe7859a3fc94e4_16639&search_date=06122026&expected_price_uuid=01a24901-65aa-8040-650b-60ca2b9d3aba&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dbw3RpsoBajwrLFqwH7Kyg&expected_price_source=share&expected_price_currency=rub&expected_price=16639",
@@ -359,6 +345,7 @@
     3089967,
     6571901,
     3576539,
-    10258355
+    10258355,
+    3058771
   ]
 }
