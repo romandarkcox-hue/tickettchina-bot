@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-CAN-2026-12-15-13581",
-      "time": 1795941940.8500354
-    },
-    {
       "id": "KHV-BJS-2026-11-30-8200",
       "time": 1795943751.4352074
     },
@@ -367,28 +363,14 @@
     {
       "id": "TAS-CTU-2026-12-22-17290",
       "time": 1796546738.7796707
+    },
+    {
+      "id": "IKT-HRB-2026-12-11-11235",
+      "time": 1796548539.1126122
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "891",
-      "link": "/search/IKT0712HRB1?t=IO17966814001796691900000175IKTHRB_8ca7d674c73ecdcabd792bd9e05df7dc_11235&search_date=06122026&expected_price_uuid=01a248dd-835c-8031-6041-10c33fe203a5&static_fare_key=TY%7CP1%7CH1%7CL1_1_15%7CCH1%7CR1%7CTBC1&itinerary_key=6V_Px23vL8-AIcjXHjCQ8Q&expected_price_source=share&expected_price_currency=rub&expected_price=11235",
-      "origin_airport": "IKT",
-      "destination_airport": "HRB",
-      "departure_at": "2026-12-07T22:10:00+08:00",
-      "airline": "IO",
-      "destination": "HRB",
-      "origin": "IKT",
-      "price": 11235,
-      "gate": "ИрАэро",
-      "return_transfers": 0,
-      "duration": 175,
-      "duration_to": 175,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 19
-    },
     {
       "flight_number": "1002",
       "link": "/search/MOW1012URC1?t=DV17969022001796968200000800VKOCITURC_2fb330d38833c518063e5168c1fb8925_18441&search_date=06122026&expected_price_uuid=01a249bc-4e75-8030-e292-091f048cb0e6&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=8bJUduzOYwQBYFX4r2Ty4g&expected_price_source=share&expected_price_currency=rub&expected_price=18441",
@@ -799,6 +781,7 @@
     1746875,
     1635387,
     10398079,
-    679127
+    679127,
+    10357205
   ]
 }
