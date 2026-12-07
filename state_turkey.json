@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-AYT-2026-12-01-6916",
-      "time": 1796027453.4493368
-    },
-    {
       "id": "MOW-IST-2026-12-02-5882",
       "time": 1796029268.6992745
     },
@@ -415,27 +411,13 @@
     {
       "id": "MOW-AYT-2026-12-09-4961",
       "time": 1796630468.9960191
+    },
+    {
+      "id": "LED-IST-2026-12-08-7341",
+      "time": 1796632255.146529
     }
   ],
   "queue": [
-    {
-      "flight_number": "6824",
-      "link": "/search/LED0712IST1?t=DP17966862001796732100000765LEDSVOVKOIST_e3bbfbcacd2ebd07d3e067fa6d10cff2_7127&search_date=07122026&expected_price_uuid=01a24ef2-9ef7-8030-e32e-8aeb756867c4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Qxu_pXpKk5y3Ih__UdOpsQ&expected_price_source=share&expected_price_currency=rub&expected_price=7130",
-      "origin_airport": "LED",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-07T23:30:00+03:00",
-      "airline": "DP",
-      "destination": "IST",
-      "origin": "LED",
-      "price": 7130,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 765,
-      "duration_to": 410,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22.549885057471265
-    },
     {
       "flight_number": "5844",
       "link": "/search/KZN0812AYT1?t=DP17967693001796838900001160KZNSVOVKOAYT_98f09d86c46b0beb721bb019e0dba1de_6264&search_date=07122026&expected_price_uuid=01a24ed2-b386-8030-ed37-2c15f4981241&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=T-Hzummcdjl_wDIbgpriWA&expected_price_source=share&expected_price_currency=rub&expected_price=6266",
@@ -959,6 +941,7 @@
     1011468,
     1851032,
     3758815,
-    7882347
+    7882347,
+    4022082
   ]
 }
