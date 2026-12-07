@@ -138,7 +138,8 @@
   2553790,
   3731337,
   6980102,
-  2370456
+  2370456,
+  2038406
  ],
  "wish_order": {
   "morning": [
@@ -209,9 +210,9 @@
  "done_morning": "2026-12-07",
  "done_day": "2026-12-07",
  "done_night": "2026-12-06",
- "done_history": "2026-12-06",
+ "done_history": "2026-12-07",
  "done_vk_morning": "2026-12-07",
  "done_vk_day": "2026-12-07",
  "done_vk_night": "2026-12-06",
- "done_vk_history": "2026-12-06"
+ "done_vk_history": "2026-12-07"
 }
