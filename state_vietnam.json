@@ -167,27 +167,13 @@
     {
       "id": "ALA-PQC-2026-12-10-26638",
       "time": 1796629247.3386414
+    },
+    {
+      "id": "BAX-PQC-2026-12-11-16559",
+      "time": 1796631036.8764052
     }
   ],
   "queue": [
-    {
-      "flight_number": "6849",
-      "link": "/search/BAX1112PQC1?t=VJ17969547001796987100000540BAXPQC_34f35022ff7a77a6fff5851711f2e9b9_16633&search_date=07122026&expected_price_uuid=01a24f15-0502-8030-2378-9867ca83b223&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=_XPvYFA0lWFWT3jF7GFTmw&expected_price_source=share&expected_price_currency=rub&expected_price=16628",
-      "origin_airport": "BAX",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-11T02:05:00+07:00",
-      "airline": "VJ",
-      "destination": "PQC",
-      "origin": "BAX",
-      "price": 16628,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 540,
-      "duration_to": 540,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 0.6133333333333333
-    },
     {
       "flight_number": "3888",
       "link": "/search/MOW0812HAN1?t=3U17967669001796854800001225SVOTFUHAN_adae435fca35fd338aeda87e2eea5a7c_26814&search_date=07122026&expected_price_uuid=01a24f1c-8bce-8031-6845-261e980cb0cc&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=5RyfIu-oFy7mFv_nrfPCMA&expected_price_source=share&expected_price_currency=rub&expected_price=26806",
@@ -380,6 +366,7 @@
     3559137,
     2996299,
     2419454,
-    9246365
+    9246365,
+    1014712
   ]
 }
