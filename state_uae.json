@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "MRV-DXB-2026-12-13-7490",
-      "time": 1796025937.8972802
-    },
-    {
-      "id": "EVN-DXB-2026-12-12-14366",
-      "time": 1796027737.2365403
-    },
-    {
       "id": "DYU-DXB-2026-12-07-15698",
       "time": 1796029538.2976615
     },
@@ -351,27 +343,13 @@
     {
       "id": "LED-DXB-2026-12-08-7691",
       "time": 1796630733.3082654
+    },
+    {
+      "id": "SVX-DXB-2026-12-07-9745",
+      "time": 1796632540.4824922
     }
   ],
   "queue": [
-    {
-      "flight_number": "6542",
-      "link": "/search/SVX0712DXB1?t=DP17966790001796751000001260SVXSVOVKODWC_37624ff58ca1a19d0f50c8b20b5fece4_10517&search_date=07122026&expected_price_uuid=01a24f05-1f96-8030-68b5-6cfe6adfd180&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k8aTa6la2R8SvNm05XlRaw&expected_price_source=share&expected_price_currency=rub&expected_price=10514",
-      "origin_airport": "SVX",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-07T21:30:00+05:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "SVX",
-      "price": 10514,
-      "gate": "Т-Банк",
-      "return_transfers": 0,
-      "duration": 1260,
-      "duration_to": 532,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 10.587586206896551
-    },
     {
       "flight_number": "6912",
       "link": "/search/MRV1012DXB1?t=DP17969295001796999700001110MRVSVOVKODWC_69d5286e00b2c6440e46bbafe4733a03_11063&search_date=07122026&expected_price_uuid=01a24f11-7c5e-8030-2090-ac64be757a92&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=zMgTgFVgR42YOqRbq0gQ5g&expected_price_source=share&expected_price_currency=rub&expected_price=11060",
