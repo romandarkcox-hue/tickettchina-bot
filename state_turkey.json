@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-IST-2026-12-01-7225",
-      "time": 1796031065.7514222
-    },
-    {
-      "id": "KRR-AYT-2026-12-02-5872",
-      "time": 1796032866.7773466
-    },
-    {
       "id": "TAS-IST-2026-12-01-9936",
       "time": 1796034657.5084891
     },
@@ -419,27 +411,13 @@
     {
       "id": "BAK-IST-2026-12-18-7186",
       "time": 1796635857.3223248
+    },
+    {
+      "id": "TBS-AYT-2026-12-31-6333",
+      "time": 1796637668.4734418
     }
   ],
   "queue": [
-    {
-      "flight_number": "303",
-      "link": "/search/TBS3112AYT1?t=XQ17986950001798700100000145TBSAYT_a3b72fcd89a55596b74fac25498bfb58_6328&search_date=06122026&expected_price_uuid=01a24c65-512b-8030-ab84-7bd52e6194d3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZiDXKIIN3PLNAh8JHZKNuQ&expected_price_source=share&expected_price_currency=rub&expected_price=6333",
-      "origin_airport": "TBS",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-31T05:30:00+04:00",
-      "airline": "XQ",
-      "destination": "AYT",
-      "origin": "TBS",
-      "price": 6333,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 145,
-      "duration_to": 145,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 2.609195402298851
-    },
     {
       "flight_number": "742",
       "link": "/search/TAS0812IST1?t=DP17966982001796732100000685TASVKOIST_99b025b8c1056975180759ee7a8a06e6_8716&search_date=07122026&expected_price_uuid=01a24eec-89b9-8030-6652-9a72395c22a5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eTOjny-5QOo8WvOKX49LXw&expected_price_source=share&expected_price_currency=rub&expected_price=8716",
@@ -912,6 +890,7 @@
     7882347,
     4022082,
     73807,
-    1547735
+    1547735,
+    7833985
   ]
 }
