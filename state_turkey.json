@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-IST-2026-12-02-5882",
-      "time": 1796029268.6992745
-    },
-    {
       "id": "LED-IST-2026-12-01-7225",
       "time": 1796031065.7514222
     },
@@ -415,27 +411,13 @@
     {
       "id": "LED-IST-2026-12-08-7341",
       "time": 1796632255.146529
+    },
+    {
+      "id": "KZN-AYT-2026-12-10-6173",
+      "time": 1796634068.8911579
     }
   ],
   "queue": [
-    {
-      "flight_number": "5844",
-      "link": "/search/KZN0812AYT1?t=DP17967693001796838900001160KZNSVOVKOAYT_98f09d86c46b0beb721bb019e0dba1de_6264&search_date=07122026&expected_price_uuid=01a24ed2-b386-8030-ed37-2c15f4981241&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=T-Hzummcdjl_wDIbgpriWA&expected_price_source=share&expected_price_currency=rub&expected_price=6266",
-      "origin_airport": "KZN",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-08T22:35:00+03:00",
-      "airline": "DP",
-      "destination": "AYT",
-      "origin": "KZN",
-      "price": 6266,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1160,
-      "duration_to": 420,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 12.235823754789273
-    },
     {
       "flight_number": "180",
       "link": "/search/BAK1612IST1?t=VF17974002001797408300000195GYDSAW_3f76e247b15a0712f6c418d775409196_7237&search_date=07122026&expected_price_uuid=01a24ee6-2d03-8030-6b01-3a2181d705be&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rQysV1SFDQNB9Xxi54tvuw&expected_price_source=share&expected_price_currency=rub&expected_price=7237",
@@ -942,6 +924,7 @@
     1851032,
     3758815,
     7882347,
-    4022082
+    4022082,
+    73807
   ]
 }
