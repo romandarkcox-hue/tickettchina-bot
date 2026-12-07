@@ -183,27 +183,13 @@
     {
       "id": "NQZ-PQC-2026-12-08-32994",
       "time": 1796636436.5645297
+    },
+    {
+      "id": "SVX-PQC-2026-12-07-38396",
+      "time": 1796638236.5692177
     }
   ],
   "queue": [
-    {
-      "flight_number": "6208",
-      "link": "/search/SVX0712PQC1?t=9G17966850001796741400000820SVXSVOPQC_1500bb1b8dab720f578d92d6f550a3cc_36963&search_date=07122026&expected_price_uuid=01a24f1c-7547-8030-2b64-3e2c7753dabb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yDR07LeIvPJD-LorWypkfQ&expected_price_source=share&expected_price_currency=rub&expected_price=36952",
-      "origin_airport": "SVX",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-07T23:10:00+05:00",
-      "airline": "FV",
-      "destination": "PQC",
-      "origin": "SVX",
-      "price": 36952,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 820,
-      "duration_to": 735,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "2234",
       "link": "/search/PQC0912TAS1?t=HH17968290001796847000000420PQCTAS_645aed16cd9d421edf5ea18d284f2389_14273&search_date=07122026&expected_price_uuid=01a24f0b-8c9b-8031-6576-e17c93939bb5&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=ZVVTAToMZGv5tlp-c5yW8Q&expected_price_source=share&expected_price_currency=rub&expected_price=14269",
@@ -328,6 +314,7 @@
     1014712,
     3371615,
     6562295,
-    2404434
+    2404434,
+    5222626
   ]
 }
