@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-IST-2026-12-01-9936",
-      "time": 1796034657.5084891
-    },
-    {
       "id": "AYT-AER-2026-12-28-5803",
       "time": 1796036468.1963491
     },
@@ -415,27 +411,13 @@
     {
       "id": "TBS-AYT-2026-12-31-6333",
       "time": 1796637668.4734418
+    },
+    {
+      "id": "TAS-IST-2026-12-08-8820",
+      "time": 1796639458.948731
     }
   ],
   "queue": [
-    {
-      "flight_number": "742",
-      "link": "/search/TAS0812IST1?t=DP17966982001796732100000685TASVKOIST_99b025b8c1056975180759ee7a8a06e6_8716&search_date=07122026&expected_price_uuid=01a24eec-89b9-8030-6652-9a72395c22a5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eTOjny-5QOo8WvOKX49LXw&expected_price_source=share&expected_price_currency=rub&expected_price=8716",
-      "origin_airport": "TAS",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-08T02:50:00+05:00",
-      "airline": "DP",
-      "destination": "IST",
-      "origin": "TAS",
-      "price": 8716,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 685,
-      "duration_to": 580,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 23.80277447483155
-    },
     {
       "flight_number": "085",
       "link": "/search/IST2212MOW1?t=2S17979696001797983400000230ISTSVO_e2a9e7749282dd1f1a3401335c6da826_5618&search_date=07122026&expected_price_uuid=01a24f0d-f214-8030-6135-d7b4b00677dc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qQ54ePGZZ_ViIKpGMvrdPA&expected_price_source=share&expected_price_currency=rub&expected_price=5619",
@@ -891,6 +873,7 @@
     4022082,
     73807,
     1547735,
-    7833985
+    7833985,
+    4739076
   ]
 }
