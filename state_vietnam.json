@@ -199,29 +199,13 @@
     {
       "id": "PQC-MOW-2026-12-26-18442",
       "time": 1796643637.420217
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "3940",
-      "link": "/search/NHA3012OVB1?t=S717986545001798788000002225CXRTFUOVB_d35b56c7950a6ea6f80dab1177304752_23455&search_date=07122026&expected_price_uuid=01a24f21-60bf-8030-e963-c0efe3a4ab57&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=dvtkRqd0EEAif2CGoriwsQ&expected_price_source=share&expected_price_currency=rub&expected_price=23448",
-      "origin_airport": "CXR",
-      "destination_airport": "OVB",
-      "departure_at": "2026-12-30T18:15:00+07:00",
-      "airline": "3U",
-      "destination": "OVB",
-      "origin": "NHA",
-      "price": 23448,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 2225,
-      "duration_to": 505,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
+      "id": "NHA-OVB-2026-12-29-21771",
+      "time": 1796645439.7650144
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-07",
   "used_photos": [
     164753,
@@ -273,6 +257,7 @@
     5222626,
     3129330,
     1575456,
-    2391177
+    2391177,
+    5192199
   ]
 }
