@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-HKT-2026-12-10-33514",
-      "time": 1796030453.8812711
-    },
-    {
       "id": "HKT-MOW-2026-12-03-18403",
       "time": 1796032250.7419171
     },
@@ -355,27 +351,13 @@
     {
       "id": "OVB-HKT-2026-12-11-23979",
       "time": 1796635250.9438007
+    },
+    {
+      "id": "OVB-BKK-2026-12-08-18847",
+      "time": 1796637044.8842807
     }
   ],
   "queue": [
-    {
-      "flight_number": "5503",
-      "link": "/search/OVB1412BKK1?t=XJ17972082001797325500001955OVBALADMK_f66a72fc340779159a775bbe21704185_31229&search_date=07122026&expected_price_uuid=01a24f27-50b9-8030-68e6-91b5443e0501&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2ChoXtT3pJFzOaLpnpAVzg&expected_price_source=share&expected_price_currency=rub&expected_price=31220",
-      "origin_airport": "OVB",
-      "destination_airport": "DMK",
-      "departure_at": "2026-12-14T00:30:00+07:00",
-      "airline": "S7",
-      "destination": "BKK",
-      "origin": "OVB",
-      "price": 31220,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1955,
-      "duration_to": 555,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 14.444444444444445
-    },
     {
       "flight_number": "9662",
       "link": "/search/SVX1212BKK1?t=HY17970732001797192600001870SVXTASBKK_ced5ef94966ea70a503e3ce591fe4ad3_32669&search_date=07122026&expected_price_uuid=01a24f11-a1f0-8030-ad67-ee0ab981c276&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XSb06WGnRHUycWCTt_izjA&expected_price_source=share&expected_price_currency=rub&expected_price=32659",
