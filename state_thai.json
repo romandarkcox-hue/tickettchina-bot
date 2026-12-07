@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-HKT-2026-12-01-27213",
-      "time": 1796028650.3167799
-    },
-    {
       "id": "OVB-HKT-2026-12-10-33514",
       "time": 1796030453.8812711
     },
@@ -355,27 +351,13 @@
     {
       "id": "SVX-HKT-2026-12-09-36394",
       "time": 1796633437.3760867
+    },
+    {
+      "id": "OVB-HKT-2026-12-11-23979",
+      "time": 1796635250.9438007
     }
   ],
   "queue": [
-    {
-      "flight_number": "6526",
-      "link": "/search/OVB0812HKT1?t=SU17967162001796803200001450OVBSVOHKT_ee36dec75d45d25ddd7bae08e48596ed_24597&search_date=07122026&expected_price_uuid=01a24f26-3866-8030-2668-0c8f19a1d251&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pl861jmPFyD_t6Hyw_QVww&expected_price_source=share&expected_price_currency=rub&expected_price=24590",
-      "origin_airport": "OVB",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-08T07:50:00+07:00",
-      "airline": "DP",
-      "destination": "HKT",
-      "origin": "OVB",
-      "price": 24590,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1450,
-      "duration_to": 840,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 18.055555555555557
-    },
     {
       "flight_number": "5503",
       "link": "/search/OVB1412BKK1?t=XJ17972082001797325500001955OVBALADMK_f66a72fc340779159a775bbe21704185_31229&search_date=07122026&expected_price_uuid=01a24f27-50b9-8030-68e6-91b5443e0501&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2ChoXtT3pJFzOaLpnpAVzg&expected_price_source=share&expected_price_currency=rub&expected_price=31220",
