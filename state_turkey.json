@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KRR-IST-2026-12-01-3692",
-      "time": 1796018572.3943217
-    },
-    {
       "id": "TBS-IST-2026-12-17-6798",
       "time": 1796020260.7296054
     },
@@ -419,27 +415,13 @@
     {
       "id": "MOW-IST-2026-12-08-4658",
       "time": 1796623330.614294
+    },
+    {
+      "id": "AER-IST-2026-12-11-6368",
+      "time": 1796625051.6384
     }
   ],
   "queue": [
-    {
-      "flight_number": "5069",
-      "link": "/search/AER1112IST1?t=A417970066001797014700000135AERIST_d5d52cff6f4def818dd023f8a0279d92_6370&search_date=07122026&expected_price_uuid=01a24f0a-7d7b-8031-6b79-a4d80a39b015&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Zbp6beeGIP11mwTO3C8ZEg&expected_price_source=share&expected_price_currency=rub&expected_price=6371",
-      "origin_airport": "AER",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-11T16:30:00+03:00",
-      "airline": "A4",
-      "destination": "IST",
-      "origin": "AER",
-      "price": 6371,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 135,
-      "duration_to": 135,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 15.16344827586207
-    },
     {
       "flight_number": "3069",
       "link": "/search/KRR1212IST1?t=A417970972001797105600000140KRRIST_66df4efd9616bca40b06de22a9a2bacd_4735&search_date=07122026&expected_price_uuid=01a24f12-7d2e-8030-e527-d63f11a6278e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Yuzk0RWsQJ6KbevPXgXSHw&expected_price_source=share&expected_price_currency=rub&expected_price=4735",
@@ -1031,6 +1013,7 @@
     3881184,
     2598450,
     3129330,
-    4873198
+    4873198,
+    1011468
   ]
 }
