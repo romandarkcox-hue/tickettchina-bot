@@ -355,28 +355,13 @@
     {
       "id": "BKK-MOW-2026-12-27-18434",
       "time": 1796642438.7768593
+    },
+    {
+      "id": "HKT-LED-2026-12-29-20052",
+      "time": 1796644239.139985
     }
   ],
   "queue": [
-    {
-      "flight_number": "629",
-      "link": "/search/HKT1012LED1?t=SU17969001001796926500000680HKTLED_cd2a03f28ce8e64c0ca246c974ec345e_18752&search_date=07122026&expected_price_uuid=01a24f24-4cdc-8030-e3ae-4261b2f910ba&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=BgyRvziJfdPzD-ydMgDtTw&expected_price_source=share&expected_price_currency=rub&expected_price=18746",
-      "origin_airport": "HKT",
-      "destination_airport": "LED",
-      "departure_at": "2026-12-10T10:55:00+07:00",
-      "airline": "SU",
-      "destination": "LED",
-      "origin": "HKT",
-      "price": 18746,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 680,
-      "duration_to": 680,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "528",
       "link": "/search/HKT3112MOW1?t=C617987238001798841100002195HKTTASSVO_bc9bf5afd09d6f7f1017f20ee99fe637_20709&search_date=07122026&expected_price_uuid=01a24f23-92d9-8031-2f7b-ad8781ec46b6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dLv0khphSM4tNAI6SLJ2JQ&expected_price_source=share&expected_price_currency=rub&expected_price=20703",
