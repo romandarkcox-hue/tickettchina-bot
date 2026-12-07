@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "BAK-IST-2026-12-18-6870",
-      "time": 1796023862.547207
-    },
-    {
-      "id": "KZN-IST-2026-12-07-5269",
-      "time": 1796025666.1847794
-    },
-    {
       "id": "LED-AYT-2026-12-01-6916",
       "time": 1796027453.4493368
     },
@@ -419,27 +411,13 @@
     {
       "id": "LED-AYT-2026-12-08-6552",
       "time": 1796628654.431922
+    },
+    {
+      "id": "MOW-AYT-2026-12-09-4961",
+      "time": 1796630468.9960191
     }
   ],
   "queue": [
-    {
-      "flight_number": "839",
-      "link": "/search/MOW1212AYT1?t=DP17970744001797093000000310VKOAYT_c5c3aa4bd62d8d1fa22ee6b150ba6814_4950&search_date=07122026&expected_price_uuid=01a24f16-02a7-8030-6a9b-6591c3702cc2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WbN6Gc9Z9aXZJ8AgZJ9KGA&expected_price_source=share&expected_price_currency=rub&expected_price=4950",
-      "origin_airport": "VKO",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-12T11:20:00+03:00",
-      "airline": "DP",
-      "destination": "AYT",
-      "origin": "MOW",
-      "price": 4950,
-      "gate": "Туту",
-      "return_transfers": 0,
-      "duration": 310,
-      "duration_to": 310,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 10.477777777777778
-    },
     {
       "flight_number": "6824",
       "link": "/search/LED0712IST1?t=DP17966862001796732100000765LEDSVOVKOIST_e3bbfbcacd2ebd07d3e067fa6d10cff2_7127&search_date=07122026&expected_price_uuid=01a24ef2-9ef7-8030-e32e-8aeb756867c4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Qxu_pXpKk5y3Ih__UdOpsQ&expected_price_source=share&expected_price_currency=rub&expected_price=7130",
@@ -980,6 +958,7 @@
     4873198,
     1011468,
     1851032,
-    3758815
+    3758815,
+    7882347
   ]
 }
