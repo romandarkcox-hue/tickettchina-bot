@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-BKK-2026-12-01-21012",
-      "time": 1796026840.9377406
-    },
-    {
       "id": "MOW-HKT-2026-12-01-27213",
       "time": 1796028650.3167799
     },
@@ -355,27 +351,13 @@
     {
       "id": "ALA-HKT-2026-12-09-20418",
       "time": 1796631638.4851787
+    },
+    {
+      "id": "SVX-HKT-2026-12-09-36394",
+      "time": 1796633437.3760867
     }
   ],
   "queue": [
-    {
-      "flight_number": "1449",
-      "link": "/search/SVX0712HKT1?t=SU17966661001796803200002165SVXSVOHKT_1dfa9b8f53edd6d80f8a9a9dafb30f25_23984&search_date=07122026&expected_price_uuid=01a24f27-3fb2-8030-a3e0-ae6a338a0558&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=G-1i3dH2XpIcoD2tUXneHg&expected_price_source=share&expected_price_currency=rub&expected_price=23977",
-      "origin_airport": "SVX",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-07T17:55:00+05:00",
-      "airline": "SU",
-      "destination": "HKT",
-      "origin": "SVX",
-      "price": 23977,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 2165,
-      "duration_to": 740,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 11.61448275862069
-    },
     {
       "flight_number": "6526",
       "link": "/search/OVB0812HKT1?t=SU17967162001796803200001450OVBSVOHKT_ee36dec75d45d25ddd7bae08e48596ed_24597&search_date=07122026&expected_price_uuid=01a24f26-3866-8030-2668-0c8f19a1d251&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pl861jmPFyD_t6Hyw_QVww&expected_price_source=share&expected_price_currency=rub&expected_price=24590",
