@@ -179,27 +179,13 @@
     {
       "id": "OVB-NHA-2026-12-15-29631",
       "time": 1796634639.7846334
+    },
+    {
+      "id": "NQZ-PQC-2026-12-08-32994",
+      "time": 1796636436.5645297
     }
   ],
   "queue": [
-    {
-      "flight_number": "7054",
-      "link": "/search/NQZ0812PQC1?t=DV17967135001796799900001320NQZALAPQC_d3abe0f6c8294cda33c1876faae40e29_32853&search_date=07122026&expected_price_uuid=01a24f07-1ea2-8031-6bd1-c7f3ad5bae07&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mGW4aFL0fqMvWrasTQLoRA&expected_price_source=share&expected_price_currency=rub&expected_price=32843",
-      "origin_airport": "NQZ",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-08T07:05:00+06:00",
-      "airline": "FS",
-      "destination": "PQC",
-      "origin": "NQZ",
-      "price": 32843,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1320,
-      "duration_to": 540,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 5.741609195402299
-    },
     {
       "flight_number": "6208",
       "link": "/search/SVX0712PQC1?t=9G17966850001796741400000820SVXSVOPQC_1500bb1b8dab720f578d92d6f550a3cc_36963&search_date=07122026&expected_price_uuid=01a24f1c-7547-8030-2b64-3e2c7753dabb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yDR07LeIvPJD-LorWypkfQ&expected_price_source=share&expected_price_currency=rub&expected_price=36952",
@@ -341,6 +327,7 @@
     9246365,
     1014712,
     3371615,
-    6562295
+    6562295,
+    2404434
   ]
 }
