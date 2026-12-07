@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-BKK-2026-12-07-19471",
-      "time": 1796023250.1007624
-    },
-    {
       "id": "ALA-HKT-2026-12-01-20572",
       "time": 1796025042.3361487
     },
@@ -355,27 +351,13 @@
     {
       "id": "MOW-HKT-2026-12-09-27797",
       "time": 1796628037.8111098
+    },
+    {
+      "id": "LED-HKT-2026-12-07-23173",
+      "time": 1796629839.573648
     }
   ],
   "queue": [
-    {
-      "flight_number": "6826",
-      "link": "/search/LED0812HKT1?t=SU17967513001796811600000765LEDSVOHKT_fbee71328017087826c85adb6ea8db8f_22331&search_date=07122026&expected_price_uuid=01a24f1a-cbea-8030-e074-29eb3319570e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xXmVlEbO7pDE5G3-JyZVmw&expected_price_source=share&expected_price_currency=rub&expected_price=22324",
-      "origin_airport": "LED",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-08T17:35:00+03:00",
-      "airline": "DP",
-      "destination": "HKT",
-      "origin": "LED",
-      "price": 22324,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 765,
-      "duration_to": 670,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 17.733026819923374
-    },
     {
       "flight_number": "5202",
       "link": "/search/ALA0912HKT1?t=VSV17967762001796810400000450ALAHKT_333e5c44e1335f0bf2f22ac58b5ee2f9_20418&search_date=07122026&expected_price_uuid=01a24f25-a7b8-8030-eb02-1f7e91806273&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=HWmQ2YZ9OGEfeerpezeQrw&expected_price_source=share&expected_price_currency=rub&expected_price=20412",
