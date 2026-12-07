@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-BKK-2026-12-01-21976",
-      "time": 1796021449.8191705
-    },
-    {
       "id": "TAS-BKK-2026-12-07-19471",
       "time": 1796023250.1007624
     },
@@ -355,27 +351,13 @@
     {
       "id": "KZN-HKT-2026-12-07-21827",
       "time": 1796626238.5381002
+    },
+    {
+      "id": "MOW-HKT-2026-12-09-27797",
+      "time": 1796628037.8111098
     }
   ],
   "queue": [
-    {
-      "flight_number": "278",
-      "link": "/search/MOW0812HKT1?t=SU17967546001796803200000570SVOHKT_ee88d90e937e5c5d0a693442155dd971_19436&search_date=07122026&expected_price_uuid=01a24f27-9a92-8030-ad82-f11c4242e041&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Lc8Lg-qVRMZ9Ypmt7gctIw&expected_price_source=share&expected_price_currency=rub&expected_price=19430",
-      "origin_airport": "SVO",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-08T18:30:00+03:00",
-      "airline": "SU",
-      "destination": "HKT",
-      "origin": "MOW",
-      "price": 19430,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 570,
-      "duration_to": 570,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 24.762605363984672
-    },
     {
       "flight_number": "6826",
       "link": "/search/LED0812HKT1?t=SU17967513001796811600000765LEDSVOHKT_fbee71328017087826c85adb6ea8db8f_22331&search_date=07122026&expected_price_uuid=01a24f1a-cbea-8030-e074-29eb3319570e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xXmVlEbO7pDE5G3-JyZVmw&expected_price_source=share&expected_price_currency=rub&expected_price=22324",
