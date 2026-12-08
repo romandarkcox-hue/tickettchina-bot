@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "ALA-BKK-2026-12-02-16951",
-      "time": 1796109644.4068046
-    },
-    {
-      "id": "MOW-HKT-2026-12-04-27960",
-      "time": 1796111440.1668806
-    },
-    {
       "id": "TAS-HKT-2026-12-04-18166",
       "time": 1796113240.7880204
     },
@@ -367,27 +359,13 @@
     {
       "id": "MOW-HKT-2026-12-09-19582",
       "time": 1796714441.571546
+    },
+    {
+      "id": "KZN-HKT-2026-12-08-21427",
+      "time": 1796716243.9603026
     }
   ],
   "queue": [
-    {
-      "flight_number": "5844",
-      "link": "/search/KZN0812HKT1?t=SU17967711001796889600001735KZNSVOHKT_357fdf5824b5cf0bbe870c7b53cdb771_21428&search_date=08122026&expected_price_uuid=01a25441-e209-8030-2852-14be00fd8811&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=c9NNPFj3GfCJj_FQQE_3TQ&expected_price_source=share&expected_price_currency=rub&expected_price=21429",
-      "origin_airport": "KZN",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-08T23:05:00+03:00",
-      "airline": "DP",
-      "destination": "HKT",
-      "origin": "KZN",
-      "price": 21429,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1735,
-      "duration_to": 680,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.6098850574712635
-    },
     {
       "flight_number": "529",
       "link": "/search/TAS1012HKT1?t=C617969421001796972700000390TASHKT_c16fe110040c88f98a083dce91d0ffe3_19587&search_date=08122026&expected_price_uuid=01a253f4-e6c4-8030-240a-f47f61d1a49b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CQi4CY1-JPD07MV7Pnyxxg&expected_price_source=share&expected_price_currency=rub&expected_price=19587",
