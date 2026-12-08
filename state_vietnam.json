@@ -207,27 +207,13 @@
     {
       "id": "VVO-HAN-2026-12-13-15765",
       "time": 1796710612.5741477
+    },
+    {
+      "id": "NQZ-PQC-2026-12-08-21818",
+      "time": 1796712037.9945564
     }
   ],
   "queue": [
-    {
-      "flight_number": "173",
-      "link": "/search/NQZ0812PQC1?t=KC17967657001796802300000490NQZPQC_f9a250074c1eefdd58fb3cef8655c805_21817&search_date=08122026&expected_price_uuid=01a2543c-777c-8030-22b4-89ceebe6291e&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=0sMAhBbNrz6JRZ2nr0_2PA&expected_price_source=share&expected_price_currency=rub&expected_price=21818",
-      "origin_airport": "NQZ",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-08T21:35:00+06:00",
-      "airline": "KC",
-      "destination": "PQC",
-      "origin": "NQZ",
-      "price": 21818,
-      "gate": "AviaOperator",
-      "return_transfers": 0,
-      "duration": 490,
-      "duration_to": 490,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.4942528735632195
-    },
     {
       "flight_number": "6241",
       "link": "/search/VVO1412SGN1?t=VJ17972301001797390300002850VVOPKXSGN_21647c9c3624723743401eba5aca4ebc_16292&search_date=08122026&expected_price_uuid=01a253ff-acb7-8030-a274-e91fb280e671&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=dbw3RpsoBajwrLFqwH7Kyg&expected_price_source=share&expected_price_currency=rub&expected_price=16292",
@@ -484,6 +470,7 @@
     1575456,
     2391177,
     5192199,
-    3609871
+    3609871,
+    5036503
   ]
 }
