@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-HKT-2026-12-04-18166",
-      "time": 1796113240.7880204
-    },
-    {
       "id": "OVB-BKK-2026-12-07-26111",
       "time": 1796115056.0912204
     },
@@ -363,27 +359,13 @@
     {
       "id": "KZN-HKT-2026-12-08-21427",
       "time": 1796716243.9603026
+    },
+    {
+      "id": "TAS-HKT-2026-12-10-19429",
+      "time": 1796718042.1348314
     }
   ],
   "queue": [
-    {
-      "flight_number": "529",
-      "link": "/search/TAS1012HKT1?t=C617969421001796972700000390TASHKT_c16fe110040c88f98a083dce91d0ffe3_19587&search_date=08122026&expected_price_uuid=01a253f4-e6c4-8030-240a-f47f61d1a49b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CQi4CY1-JPD07MV7Pnyxxg&expected_price_source=share&expected_price_currency=rub&expected_price=19587",
-      "origin_airport": "TAS",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-10T22:35:00+05:00",
-      "airline": "C6",
-      "destination": "HKT",
-      "origin": "TAS",
-      "price": 19587,
-      "gate": "Centrum Air",
-      "return_transfers": 0,
-      "duration": 390,
-      "duration_to": 390,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 0
-    },
     {
       "flight_number": "204",
       "link": "/search/LED0912HKT1?t=SU17968311001796905500001000LEDVKOSVOHKT_04b1893c01f8aff11d9683a2466ce06b_22309&search_date=08122026&expected_price_uuid=01a2544f-8ba8-8031-6c58-7c0b07e78c3e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=aOGexb-B3FZu528SOlFw0A&expected_price_source=share&expected_price_currency=rub&expected_price=22310",
