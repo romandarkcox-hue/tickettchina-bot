@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "BKK-MOW-2026-12-27-18245",
-      "time": 1796124047.9905596
-    },
-    {
-      "id": "HKT-LED-2026-12-22-18903",
-      "time": 1796125840.497612
-    },
-    {
       "id": "BKK-LED-2026-12-29-19898",
       "time": 1796127651.1637206
     },
@@ -367,28 +359,13 @@
     {
       "id": "BKK-LED-2026-12-22-19458",
       "time": 1796728841.7140188
+    },
+    {
+      "id": "HKT-MOW-2026-12-24-19591",
+      "time": 1796730647.211189
     }
   ],
   "queue": [
-    {
-      "flight_number": "528",
-      "link": "/search/HKT2412MOW1?t=C617981190001798170000001090HKTTASZIA_51fed022fd06998f519cdd8bb0482302_20019&search_date=08122026&expected_price_uuid=01a25444-d3ef-8030-aa4d-49a36c72bf8c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=S-4En7YtpX3VSVet-G6KXA&expected_price_source=share&expected_price_currency=rub&expected_price=20020",
-      "origin_airport": "HKT",
-      "destination_airport": "ZIA",
-      "departure_at": "2026-12-24T13:30:00+07:00",
-      "airline": "C6",
-      "destination": "MOW",
-      "origin": "HKT",
-      "price": 20020,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1090,
-      "duration_to": 680,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "530",
       "link": "/search/HKT2912LED1?t=C617985339001798583700001070HKTTASLED_9277bf54dd56cf0ddbfc558769fe6d4a_20058&search_date=08122026&expected_price_uuid=01a2544e-fde5-8030-efeb-ee55b6fb819e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gSGG7hBEtcy9md-fQUPzMA&expected_price_source=share&expected_price_currency=rub&expected_price=20059",
