@@ -415,28 +415,13 @@
     {
       "id": "IST-BAK-2026-12-15-8691",
       "time": 1796731267.425897
+    },
+    {
+      "id": "AYT-LED-2026-12-09-8508",
+      "time": 1796733057.7019157
     }
   ],
   "queue": [
-    {
-      "flight_number": "840",
-      "link": "/search/AYT0812LED1?t=DP17967522001796805000000880AYTVKOSVOLED_581f987f4054f21a40d10cd6dd843123_10000&search_date=08122026&expected_price_uuid=01a253f2-d8dc-8031-6179-68ab6ab717a9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=njfyvh_rPBe6qfSAVKOptQ&expected_price_source=share&expected_price_currency=rub&expected_price=10000",
-      "origin_airport": "AYT",
-      "destination_airport": "LED",
-      "departure_at": "2026-12-08T17:50:00+03:00",
-      "airline": "DP",
-      "destination": "LED",
-      "origin": "AYT",
-      "price": 10000,
-      "gate": "Т-Банк",
-      "return_transfers": 0,
-      "duration": 880,
-      "duration_to": 385,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "3000",
       "link": "/search/IST3112TAS1?t=VF17986959001798866600002725SAWESBTAS_246f6945cb254a8450c4a3d069b61c27_13483&search_date=08122026&expected_price_uuid=01a25408-4ad5-8030-6c09-4758a88452ed&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=o-zyHRLxShlwoBAJCGGzOQ&expected_price_source=share&expected_price_currency=rub&expected_price=13483",
@@ -835,6 +820,7 @@
     1349807,
     1575456,
     1483524,
-    1997161
+    1997161,
+    3714297
   ]
 }
