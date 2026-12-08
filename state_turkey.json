@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KRR-AYT-2026-12-09-5886",
-      "time": 1796115668.6382995
-    },
-    {
       "id": "BAK-IST-2026-12-16-7149",
       "time": 1796117462.4937766
     },
@@ -419,27 +415,13 @@
     {
       "id": "MOW-AYT-2026-12-13-4956",
       "time": 1796720468.2665164
+    },
+    {
+      "id": "TBS-IST-2026-12-15-6829",
+      "time": 1796722254.4273114
     }
   ],
   "queue": [
-    {
-      "flight_number": "228",
-      "link": "/search/TBS1712IST1?t=VF17974875001797493500000160TBSSAW_9ee13075dcff9bfe416e7877f3e7e82a_7025&search_date=07122026&expected_price_uuid=01a25272-3e5c-8030-6b43-7cbaffeb1524&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=afRty9eSVKI1E-GlOWjosA&expected_price_source=share&expected_price_currency=rub&expected_price=7025",
-      "origin_airport": "TBS",
-      "destination_airport": "SAW",
-      "departure_at": "2026-12-17T06:05:00+04:00",
-      "airline": "VF",
-      "destination": "IST",
-      "origin": "TBS",
-      "price": 7025,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 160,
-      "duration_to": 160,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 7.14375478927203
-    },
     {
       "flight_number": "5844",
       "link": "/search/KZN0812AYT1?t=DP17967711001796838900001130KZNSVOVKOAYT_5ce8f809f778acc91afc36b3d60643b9_6244&search_date=08122026&expected_price_uuid=01a25431-12d7-8030-eb2f-825d5887022b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=-nXV7-35tx_GzhLMULUknA&expected_price_source=share&expected_price_currency=rub&expected_price=6244",
@@ -944,6 +926,7 @@
     1641539,
     6403827,
     775137,
-    7478674
+    7478674,
+    4802345
   ]
 }
