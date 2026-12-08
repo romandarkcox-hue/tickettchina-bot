@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IST-BAK-2026-12-09-7359",
-      "time": 1796126467.1237063
-    },
-    {
       "id": "AYT-LED-2026-12-08-11792",
       "time": 1796128263.8704128
     },
@@ -415,28 +411,13 @@
     {
       "id": "AYT-MOW-2026-12-27-5696",
       "time": 1796729455.8122993
+    },
+    {
+      "id": "IST-BAK-2026-12-15-8691",
+      "time": 1796731267.425897
     }
   ],
   "queue": [
-    {
-      "flight_number": "8106",
-      "link": "/search/IST3112BAK1?t=J217987379001798751700000170SAWGYD_42c2334bdc9e97818274a9cf16b8a108_8994&search_date=08122026&expected_price_uuid=01a25411-4b32-8031-6a10-763c54dbb63b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6Ke4B-qox8f7aFfDy0gUwA&expected_price_source=share&expected_price_currency=rub&expected_price=8994",
-      "origin_airport": "SAW",
-      "destination_airport": "GYD",
-      "departure_at": "2026-12-31T17:25:00+03:00",
-      "airline": "J2",
-      "destination": "BAK",
-      "origin": "IST",
-      "price": 8994,
-      "gate": "SuperKassa",
-      "return_transfers": 0,
-      "duration": 170,
-      "duration_to": 170,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "840",
       "link": "/search/AYT0812LED1?t=DP17967522001796805000000880AYTVKOSVOLED_581f987f4054f21a40d10cd6dd843123_10000&search_date=08122026&expected_price_uuid=01a253f2-d8dc-8031-6179-68ab6ab717a9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=njfyvh_rPBe6qfSAVKOptQ&expected_price_source=share&expected_price_currency=rub&expected_price=10000",
@@ -853,6 +834,7 @@
     7042660,
     1349807,
     1575456,
-    1483524
+    1483524,
+    1997161
   ]
 }
