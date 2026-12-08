@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-BKK-2026-12-07-26111",
-      "time": 1796115056.0912204
-    },
-    {
       "id": "OVB-HKT-2026-12-10-29453",
       "time": 1796116851.3437593
     },
@@ -367,27 +363,13 @@
     {
       "id": "LED-HKT-2026-12-08-21827",
       "time": 1796719841.1602733
+    },
+    {
+      "id": "SVX-HKT-2026-12-09-23981",
+      "time": 1796721642.2147827
     }
   ],
   "queue": [
-    {
-      "flight_number": "6212",
-      "link": "/search/SVX0912HKT1?t=SU17967771001796889600001755SVXSVOHKT_ebceb4cdbea383afd75aeabf4917a6bc_24098&search_date=08122026&expected_price_uuid=01a25450-3216-8030-62dd-358cb4222bb4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=mt3b3BmP_sHEw5j0wFoNZw&expected_price_source=share&expected_price_currency=rub&expected_price=24099",
-      "origin_airport": "SVX",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-09T00:45:00+05:00",
-      "airline": "FV",
-      "destination": "HKT",
-      "origin": "SVX",
-      "price": 24099,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1755,
-      "duration_to": 730,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 11.878620689655172
-    },
     {
       "flight_number": "6526",
       "link": "/search/OVB0912HKT1?t=SU17968026001796889600001450OVBSVOHKT_a82bd076a303c68ae10e4bd46d6abfc6_26406&search_date=08122026&expected_price_uuid=01a2544d-753c-8031-2fcb-108d95b6fe81&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pl861jmPFyD_t6Hyw_QVww&expected_price_source=share&expected_price_currency=rub&expected_price=26407",
