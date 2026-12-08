@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SHA-MOW-2026-12-20-21308",
-      "time": 1796125538.679509
-    },
-    {
       "id": "BJS-MOW-2026-12-15-18394",
       "time": 1796127339.5762253
     },
@@ -363,30 +359,14 @@
     {
       "id": "SHA-VVO-2026-12-28-7209",
       "time": 1796728545.0503953
+    },
+    {
+      "id": "BJS-MOW-2026-12-12-16380",
+      "time": 1796730341.31751
     }
   ],
   "last_run": "2026-10-27",
-  "queue": [
-    {
-      "flight_number": "5724",
-      "link": "/search/BJS2312MOW1?t=S717980059001798105500001960PKXOVBSVO_b907010d758633c03f7f4f4cc5666bbf_16008&search_date=08122026&expected_price_uuid=01a25448-add3-8031-2382-480a3767a6c8&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=lA5Tp4OFkVLQb8HUtZIyoQ&expected_price_source=share&expected_price_currency=rub&expected_price=16009",
-      "origin_airport": "PKX",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-23T06:05:00+08:00",
-      "airline": "S7",
-      "destination": "MOW",
-      "origin": "BJS",
-      "price": 16009,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1960,
-      "duration_to": 575,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22,
-      "reverse": true
-    }
-  ],
+  "queue": [],
   "queue_date": "2026-12-08",
   "used_photos": [
     409047,
@@ -716,6 +696,7 @@
     1626051,
     375434,
     3051610,
-    10433966
+    10433966,
+    4911168
   ]
 }
