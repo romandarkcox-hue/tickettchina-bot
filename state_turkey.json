@@ -415,27 +415,13 @@
     {
       "id": "AER-IST-2026-12-09-6370",
       "time": 1796711456.8820453
+    },
+    {
+      "id": "KZN-IST-2026-12-09-4758",
+      "time": 1796713279.7455342
     }
   ],
   "queue": [
-    {
-      "flight_number": "973",
-      "link": "/search/KZN0912IST1?t=DP17968110001796829300000305KZNIST_8df474558de2e0194e50f9e53e13971d_4758&search_date=08122026&expected_price_uuid=01a25439-88b9-8030-2486-afbcd340cdcb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=LBfPZHIY_SzzKtAdbayuVg&expected_price_source=share&expected_price_currency=rub&expected_price=4758",
-      "origin_airport": "KZN",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-09T10:10:00+03:00",
-      "airline": "DP",
-      "destination": "IST",
-      "origin": "KZN",
-      "price": 4758,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 305,
-      "duration_to": 305,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 12.206743295019159
-    },
     {
       "flight_number": "6824",
       "link": "/search/LED1012IST1?t=DP17969391001796991300000870LEDSVOVKOIST_9e432fe50ed50aa2c8520401b9eec162_6405&search_date=08122026&expected_price_uuid=01a2543b-da56-8030-e92f-bc43059124b7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=szeZ-OCULU6c_mRv4WaYsA&expected_price_source=share&expected_price_currency=rub&expected_price=6405",
@@ -1025,6 +1011,7 @@
     2930124,
     4761903,
     1932558,
-    3663817
+    3663817,
+    2986721
   ]
 }
