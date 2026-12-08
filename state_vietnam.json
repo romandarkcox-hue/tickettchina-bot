@@ -227,27 +227,13 @@
     {
       "id": "ALA-PQC-2026-12-14-24475",
       "time": 1796719240.46802
+    },
+    {
+      "id": "MOW-PQC-2026-12-12-31112",
+      "time": 1796721039.3192067
     }
   ],
   "queue": [
-    {
-      "flight_number": "1430",
-      "link": "/search/MOW1012PQC1?t=VJ17968632001796987100001825SVOBAXPQC_7df07c0890fad100c839343f925768b4_28279&search_date=08122026&expected_price_uuid=01a2543a-2c73-8031-24fb-1654f707f484&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PuNnbGkSi37cQvu0FkEFhw&expected_price_source=share&expected_price_currency=rub&expected_price=28280",
-      "origin_airport": "SVO",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-10T00:40:00+03:00",
-      "airline": "SU",
-      "destination": "PQC",
-      "origin": "MOW",
-      "price": 28280,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1825,
-      "duration_to": 785,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "7001",
       "link": "/search/OVB1512NHA1?t=VJ17973291001797408900001330OVBBAXCXR_620f6921c68e7154f6527b35089837e1_29592&search_date=08122026&expected_price_uuid=01a25438-278f-8030-682d-2acf700338eb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=r4FVW69gAgG_L0RRf4EKHA&expected_price_source=share&expected_price_currency=rub&expected_price=29593",
@@ -419,6 +405,7 @@
     5258042,
     3051652,
     3058751,
-    3058775
+    3058775,
+    4646615
   ]
 }
