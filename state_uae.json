@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-DXB-2026-12-11-8493",
-      "time": 1796112333.932752
-    },
-    {
       "id": "SVX-DXB-2026-12-06-9343",
       "time": 1796114131.15272
     },
@@ -359,27 +355,13 @@
     {
       "id": "AER-DXB-2026-12-09-7893",
       "time": 1796715333.43426
+    },
+    {
+      "id": "KZN-DXB-2026-12-10-6463",
+      "time": 1796717134.1939535
     }
   ],
   "queue": [
-    {
-      "flight_number": "5844",
-      "link": "/search/KZN0812DXB1?t=UT17967711001796828400000895KZNSVOVKODWC_2eed963fec2c333b450da8136346c19c_7467&search_date=08122026&expected_price_uuid=01a2543f-bc0e-8030-6770-d47561d06652&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=5_VLWHKBwcwpqji2hGMrXg&expected_price_source=share&expected_price_currency=rub&expected_price=7467",
-      "origin_airport": "KZN",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-08T23:05:00+03:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "KZN",
-      "price": 7467,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 895,
-      "duration_to": 490,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 9.55095785440613
-    },
     {
       "flight_number": "404",
       "link": "/search/SVX1012DXB1?t=DP17968854001796924100000705SVXVKODWC_34bf089a5760b046bff272fbdb1c5129_9927&search_date=08122026&expected_price_uuid=01a25433-26b3-8030-e8f0-6c0527a131d1&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=mk939I5gx52HuRcqOkCvXw&expected_price_source=share&expected_price_currency=rub&expected_price=9927",
