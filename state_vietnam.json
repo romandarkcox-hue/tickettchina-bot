@@ -247,28 +247,13 @@
     {
       "id": "NHA-MOW-2026-12-27-13979",
       "time": 1796730045.593372
+    },
+    {
+      "id": "PQC-MOW-2026-12-29-21102",
+      "time": 1796731838.784616
     }
   ],
   "queue": [
-    {
-      "flight_number": "225",
-      "link": "/search/PQC2612MOW1?t=9G17983032001798411800002050PQCNQZZIA_4f7b5cf6bb3b55b990136bd7210c01a4_18476&search_date=08122026&expected_price_uuid=01a2542c-09d2-8031-6381-c13bc808940e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=g9gzDyZUzp7kRpjxgjucwQ&expected_price_source=share&expected_price_currency=rub&expected_price=18477",
-      "origin_airport": "PQC",
-      "destination_airport": "ZIA",
-      "departure_at": "2026-12-26T16:40:00+07:00",
-      "airline": "9G",
-      "destination": "MOW",
-      "origin": "PQC",
-      "price": 18477,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 2050,
-      "duration_to": 725,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "67",
       "link": "/search/NHA2912OVB1?t=VJ17985474001798592100000745CXRNQZOVB_e047408588ce7dec4e246accb2164923_21814&search_date=08122026&expected_price_uuid=01a2543f-9209-8031-65cf-64fe57dced04&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2MXumALEispCSqzWfyn9vw&expected_price_source=share&expected_price_currency=rub&expected_price=21815",
@@ -352,6 +337,7 @@
     4066150,
     7038455,
     4895879,
-    4998149
+    4998149,
+    4833906
   ]
 }
