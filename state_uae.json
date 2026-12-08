@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-DXB-2026-12-06-9343",
-      "time": 1796114131.15272
-    },
-    {
       "id": "EVN-DXB-2026-12-10-14272",
       "time": 1796115938.5191975
     },
@@ -359,27 +355,13 @@
     {
       "id": "KZN-DXB-2026-12-10-6463",
       "time": 1796717134.1939535
+    },
+    {
+      "id": "SVX-DXB-2026-12-12-8589",
+      "time": 1796718933.1034002
     }
   ],
   "queue": [
-    {
-      "flight_number": "404",
-      "link": "/search/SVX1012DXB1?t=DP17968854001796924100000705SVXVKODWC_34bf089a5760b046bff272fbdb1c5129_9927&search_date=08122026&expected_price_uuid=01a25433-26b3-8030-e8f0-6c0527a131d1&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=mk939I5gx52HuRcqOkCvXw&expected_price_source=share&expected_price_currency=rub&expected_price=9927",
-      "origin_airport": "SVX",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-10T06:50:00+05:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "SVX",
-      "price": 9927,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 705,
-      "duration_to": 555,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 10.572298850574713
-    },
     {
       "flight_number": "6526",
       "link": "/search/OVB1012DXB1?t=DP17968890001796999700002025OVBSVOVKODWC_8a63898c2a81b6c2bf834fd50ed1cfb0_11120&search_date=08122026&expected_price_uuid=01a25436-4b99-8030-e182-ab1a3f1fb830&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=J5XAS6MQw89gqT-zC9Y6uA&expected_price_source=share&expected_price_currency=rub&expected_price=11120",
