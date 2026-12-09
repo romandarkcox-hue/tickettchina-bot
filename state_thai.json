@@ -363,27 +363,13 @@
     {
       "id": "CIT-BKK-2026-12-14-18795",
       "time": 1796797710.7267785
+    },
+    {
+      "id": "MOW-BKK-2026-12-15-28214",
+      "time": 1796799040.6474304
     }
   ],
   "queue": [
-    {
-      "flight_number": "1004",
-      "link": "/search/MOW1112BKK1?t=DV17970120001797141000001910VKOCITBKK_f8e97e5093d813a8c48c8b286f2e47d1_28109&search_date=09122026&expected_price_uuid=01a25975-d6d6-8030-6d8d-6e76bab20049&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6ynLu4Xs0PvaCyqS4ixUUg&expected_price_source=share&expected_price_currency=rub&expected_price=28110",
-      "origin_airport": "VKO",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-11T18:00:00+03:00",
-      "airline": "DV",
-      "destination": "BKK",
-      "origin": "MOW",
-      "price": 28110,
-      "gate": "Туту",
-      "return_transfers": 0,
-      "duration": 1910,
-      "duration_to": 600,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.522030651340995
-    },
     {
       "flight_number": "810",
       "link": "/search/VVO1312BKK1?t=CA17971803001797207000000625VVOPEKBKK_67dc939faf5fbd5ae36f535cc1d37937_19450&search_date=09122026&expected_price_uuid=01a25952-7987-8031-2614-6eabbf218ce0&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=ysJZWsqmr8MWyhh21PBQ3Q&expected_price_source=share&expected_price_currency=rub&expected_price=19451",
