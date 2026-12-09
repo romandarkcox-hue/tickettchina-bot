@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-HKT-2026-12-04-18160",
-      "time": 1796199642.009821
-    },
-    {
       "id": "SVX-BKK-2026-12-07-28445",
       "time": 1796201442.240233
     },
@@ -363,27 +359,13 @@
     {
       "id": "OVB-BKK-2026-12-14-28410",
       "time": 1796802648.4486773
+    },
+    {
+      "id": "ALA-BKK-2026-12-15-19547",
+      "time": 1796804445.4204102
     }
   ],
   "queue": [
-    {
-      "flight_number": "865",
-      "link": "/search/ALA1512BKK1?t=XJ17972940001797325500000405ALADMK_70f44b4c77605cc3923f5cb8f500359e_19547&search_date=09122026&expected_price_uuid=01a25959-0542-8030-eadd-9dd89094eac5&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=-wrJLJk0Vpw6i7QVq93KUw&expected_price_source=share&expected_price_currency=rub&expected_price=19548",
-      "origin_airport": "ALA",
-      "destination_airport": "DMK",
-      "departure_at": "2026-12-15T00:20:00+06:00",
-      "airline": "XJ",
-      "destination": "BKK",
-      "origin": "ALA",
-      "price": 19548,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 405,
-      "duration_to": 405,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.097011494252874
-    },
     {
       "flight_number": "3515",
       "link": "/search/OVB1512HKT1?t=9Z17973207001797347700000450OVBHKT_c0002ef499683e7385f6a6e680a87925_28936&search_date=09122026&expected_price_uuid=01a25974-9f91-8030-ad8c-f076a91594e9&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=OzHMfpZiJkhLSIrcwBNGoQ&expected_price_source=share&expected_price_currency=rub&expected_price=28937",
