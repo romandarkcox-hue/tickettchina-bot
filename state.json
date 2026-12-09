@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "KHV-HRB-2026-12-14-9315",
-      "time": 1796202943.4083998
-    },
-    {
-      "id": "MOW-HRB-2026-12-07-18132",
-      "time": 1796204741.659902
-    },
-    {
       "id": "KJA-HRB-2026-12-03-11017",
       "time": 1796206552.4780042
     },
@@ -359,28 +351,14 @@
     {
       "id": "VVO-SZX-2026-12-23-13429",
       "time": 1796807741.1123893
+    },
+    {
+      "id": "NQZ-URC-2026-12-21-7397",
+      "time": 1796809542.8074439
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "3423",
-      "link": "/search/NQZ1612URC1?t=DV17974602001797573000001700NQZCITURC_6ee4135769568255196acfe37526367c_8142&search_date=07122026&expected_price_uuid=01a2507e-92b8-8030-6c6a-1434c4b3a34f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Zeb5QL-_VPs0W_GjgHhBcw&expected_price_source=share&expected_price_currency=rub&expected_price=8155",
-      "origin_airport": "NQZ",
-      "destination_airport": "URC",
-      "departure_at": "2026-12-16T22:30:00+06:00",
-      "airline": "DV",
-      "destination": "URC",
-      "origin": "NQZ",
-      "price": 8155,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1700,
-      "duration_to": 260,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22
-    },
     {
       "flight_number": "204",
       "link": "/search/MOW1112BJS1?t=SU17970231001797069000000465SVOPKX_b04b1b2abf9c10b6b07cb3233f813c4b_16494&search_date=09122026&expected_price_uuid=01a2596a-daf6-8030-690f-4a02b78e8eb7&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Q38e61rrvjCxotW0wilk3A&expected_price_source=share&expected_price_currency=rub&expected_price=16495",
@@ -827,6 +805,7 @@
     316716,
     4931786,
     2301040,
-    2995987
+    2995987,
+    925944
   ]
 }
