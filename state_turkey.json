@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-AYT-2026-12-04-5031",
-      "time": 1796198467.0275433
-    },
-    {
       "id": "BAK-IST-2026-12-16-7222",
       "time": 1796200255.2447386
     },
@@ -415,27 +411,13 @@
     {
       "id": "TBS-IST-2026-12-17-7065",
       "time": 1796801516.7314274
+    },
+    {
+      "id": "MOW-IST-2026-12-10-4656",
+      "time": 1796803292.9640853
     }
   ],
   "queue": [
-    {
-      "flight_number": "995",
-      "link": "/search/MOW0912IST1?t=DP17968137001796832600000315VKOIST_58539ce3694a29b3f6ce149961e9b4d0_5001&search_date=09122026&expected_price_uuid=01a25964-04b0-8030-ab9f-d1a21622e07b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=OMXZR0ylaTA4GMha0r2m-g&expected_price_source=share&expected_price_currency=rub&expected_price=5001",
-      "origin_airport": "VKO",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-09T10:55:00+03:00",
-      "airline": "DP",
-      "destination": "IST",
-      "origin": "MOW",
-      "price": 5001,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 315,
-      "duration_to": 315,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 23.075555555555557
-    },
     {
       "flight_number": "6824",
       "link": "/search/LED0912IST1?t=DP17968527001796904900000870LEDSVOVKOIST_05753f7fd5582f0f351ec8e1b441c950_7347&search_date=09122026&expected_price_uuid=01a2595d-9fdd-8030-6ac4-b64b7fca9246&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=cA4bmfL5GJ-QcRKa52GEKw&expected_price_source=share&expected_price_currency=rub&expected_price=7347",
@@ -1004,6 +986,7 @@
     3714297,
     196501,
     3788918,
-    7200563
+    7200563,
+    1986373
   ]
 }
