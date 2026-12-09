@@ -271,27 +271,13 @@
     {
       "id": "BAX-PQC-2026-12-11-16718",
       "time": 1796805692.1167598
+    },
+    {
+      "id": "IKT-NHA-2026-12-21-28347",
+      "time": 1796807441.0012434
     }
   ],
   "queue": [
-    {
-      "flight_number": "840",
-      "link": "/search/IKT2312NHA1?t=SU17980065001798027800000415IKTCXR_5a6ddefa0b54514dde2bcbcf4ba8d588_28333&search_date=09122026&expected_price_uuid=01a25936-3f5d-8030-2625-841714373500&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Q13e2HV3HHCAlnNUr28mHA&expected_price_source=share&expected_price_currency=rub&expected_price=28333",
-      "origin_airport": "IKT",
-      "destination_airport": "CXR",
-      "departure_at": "2026-12-23T06:15:00+08:00",
-      "airline": "SU",
-      "destination": "NHA",
-      "origin": "IKT",
-      "price": 28333,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 415,
-      "duration_to": 415,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 7.91
-    },
     {
       "flight_number": "496",
       "link": "/search/MOW0701SGN1?t=JD17993526001799457900001515SVOTAOSGN_000e450ee9c291393d6a713a427e2392_28367&search_date=09122026&expected_price_uuid=01a2595b-2453-8030-eb14-db7aa808f69e&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=IMZ3KfzMfB0uxnfgGp6y2A&expected_price_source=share&expected_price_currency=rub&expected_price=28368",
@@ -490,6 +476,7 @@
     4833906,
     5036506,
     4595692,
-    7334589
+    7334589,
+    1979375
   ]
 }
