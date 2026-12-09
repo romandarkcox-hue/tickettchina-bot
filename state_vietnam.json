@@ -283,27 +283,13 @@
     {
       "id": "OVB-NHA-2026-12-15-31280",
       "time": 1796811038.6764178
+    },
+    {
+      "id": "SVX-PQC-2026-12-09-30929",
+      "time": 1796812840.1594293
     }
   ],
   "queue": [
-    {
-      "flight_number": "452",
-      "link": "/search/SVX0912PQC1?t=DV17968563001796902800000655SVXDMBPQC_1e597c4d92f3f9da85504a3937fcec4e_30966&search_date=09122026&expected_price_uuid=01a25966-f68e-8030-e4da-57a8c5446c66&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=M-3u6T7fprOy-yCTRpm7tQ&expected_price_source=share&expected_price_currency=rub&expected_price=30967",
-      "origin_airport": "SVX",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-09T22:45:00+05:00",
-      "airline": "DV",
-      "destination": "PQC",
-      "origin": "SVX",
-      "price": 30967,
-      "gate": "AviaOperator",
-      "return_transfers": 0,
-      "duration": 655,
-      "duration_to": 535,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "5321",
       "link": "/search/PQC1012ALA1?t=DV17969082001796928600000460PQCALA_0147ab5cb6e71cc87c96cc3100a45382_9744&search_date=09122026&expected_price_uuid=01a258e2-c2ea-8031-2dd4-a24bfe70ac00&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=548eFzlXi0DyMeZAgfJI6Q&expected_price_source=share&expected_price_currency=rub&expected_price=9744",
@@ -451,6 +437,7 @@
     7334589,
     1979375,
     995795,
-    3664800
+    3664800,
+    3553145
   ]
 }
