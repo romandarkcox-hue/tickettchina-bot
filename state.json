@@ -355,28 +355,14 @@
     {
       "id": "NQZ-URC-2026-12-21-7397",
       "time": 1796809542.8074439
+    },
+    {
+      "id": "MOW-BJS-2026-12-11-16934",
+      "time": 1796811343.3171518
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "204",
-      "link": "/search/MOW1112BJS1?t=SU17970231001797069000000465SVOPKX_b04b1b2abf9c10b6b07cb3233f813c4b_16494&search_date=09122026&expected_price_uuid=01a2596a-daf6-8030-690f-4a02b78e8eb7&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Q38e61rrvjCxotW0wilk3A&expected_price_source=share&expected_price_currency=rub&expected_price=16495",
-      "origin_airport": "SVO",
-      "destination_airport": "PKX",
-      "departure_at": "2026-12-11T21:05:00+03:00",
-      "airline": "SU",
-      "destination": "BJS",
-      "origin": "MOW",
-      "price": 16495,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 465,
-      "duration_to": 465,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22
-    },
     {
       "flight_number": "6311",
       "link": "/search/IKT1112BJS1?t=S717969529001796963700000180IKTPKX_32d6570eecf2b7557825d3b62f7c215f_8305&search_date=09122026&expected_price_uuid=01a25940-5b35-8030-2d10-7f1cb8605e87&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=WqKKa6om9fg6lkSbeseDXQ&expected_price_source=share&expected_price_currency=rub&expected_price=8305",
@@ -806,6 +792,7 @@
     4931786,
     2301040,
     2995987,
-    925944
+    925944,
+    6387462
   ]
 }
