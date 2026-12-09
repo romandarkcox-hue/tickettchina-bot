@@ -363,27 +363,13 @@
     {
       "id": "ALA-BKK-2026-12-15-19547",
       "time": 1796804445.4204102
+    },
+    {
+      "id": "OVB-HKT-2026-12-15-28936",
+      "time": 1796806240.867406
     }
   ],
   "queue": [
-    {
-      "flight_number": "3515",
-      "link": "/search/OVB1512HKT1?t=9Z17973207001797347700000450OVBHKT_c0002ef499683e7385f6a6e680a87925_28936&search_date=09122026&expected_price_uuid=01a25974-9f91-8030-ad8c-f076a91594e9&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=OzHMfpZiJkhLSIrcwBNGoQ&expected_price_source=share&expected_price_currency=rub&expected_price=28937",
-      "origin_airport": "OVB",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-15T07:45:00+07:00",
-      "airline": "9Z",
-      "destination": "HKT",
-      "origin": "OVB",
-      "price": 28937,
-      "gate": "Nebo.Travel",
-      "return_transfers": 0,
-      "duration": 450,
-      "duration_to": 450,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 18.590996168582375
-    },
     {
       "flight_number": "9662",
       "link": "/search/SVX1212BKK1?t=HY17970732001797192600001870SVXTASBKK_ced5ef94966ea70a503e3ce591fe4ad3_32669&search_date=09122026&expected_price_uuid=01a2595d-fcc4-8031-2f1f-9b0e20ea539f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XSb06WGnRHUycWCTt_izjA&expected_price_source=share&expected_price_currency=rub&expected_price=32670",
