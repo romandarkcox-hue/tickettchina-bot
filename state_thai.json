@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-BKK-2026-12-07-28445",
-      "time": 1796201442.240233
-    },
-    {
-      "id": "ALA-HKT-2026-12-04-25834",
-      "time": 1796203240.1321487
-    },
-    {
       "id": "OVB-BKK-2026-12-07-26774",
       "time": 1796205039.0352876
     },
@@ -367,27 +359,13 @@
     {
       "id": "OVB-HKT-2026-12-15-28936",
       "time": 1796806240.867406
+    },
+    {
+      "id": "SVX-BKK-2026-12-12-32729",
+      "time": 1796808064.619807
     }
   ],
   "queue": [
-    {
-      "flight_number": "9662",
-      "link": "/search/SVX1212BKK1?t=HY17970732001797192600001870SVXTASBKK_ced5ef94966ea70a503e3ce591fe4ad3_32669&search_date=09122026&expected_price_uuid=01a2595d-fcc4-8031-2f1f-9b0e20ea539f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XSb06WGnRHUycWCTt_izjA&expected_price_source=share&expected_price_currency=rub&expected_price=32670",
-      "origin_airport": "SVX",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-12T11:00:00+05:00",
-      "airline": "HY",
-      "destination": "BKK",
-      "origin": "SVX",
-      "price": 32670,
-      "gate": "Uzbekistan airways",
-      "return_transfers": 0,
-      "duration": 1870,
-      "duration_to": 540,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.225862068965517
-    },
     {
       "flight_number": "1018",
       "link": "/search/LED1112BKK1?t=DV17970174001797141000001820LEDCITBKK_2edf0f3959ee3e82abc6d6694ee89ace_33993&search_date=09122026&expected_price_uuid=01a2595b-d509-8030-e146-765e9d4639ac&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=4Wd-uvtBAOIEpfJw5usAXA&expected_price_source=share&expected_price_currency=rub&expected_price=33994",
