@@ -275,27 +275,13 @@
     {
       "id": "IKT-NHA-2026-12-21-28347",
       "time": 1796807441.0012434
+    },
+    {
+      "id": "MOW-SGN-2027-01-07-28251",
+      "time": 1796809237.1519938
     }
   ],
   "queue": [
-    {
-      "flight_number": "496",
-      "link": "/search/MOW0701SGN1?t=JD17993526001799457900001515SVOTAOSGN_000e450ee9c291393d6a713a427e2392_28367&search_date=09122026&expected_price_uuid=01a2595b-2453-8030-eb14-db7aa808f69e&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=IMZ3KfzMfB0uxnfgGp6y2A&expected_price_source=share&expected_price_currency=rub&expected_price=28368",
-      "origin_airport": "SVO",
-      "destination_airport": "SGN",
-      "departure_at": "2027-01-07T20:10:00+03:00",
-      "airline": "JD",
-      "destination": "SGN",
-      "origin": "MOW",
-      "price": 28368,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 1515,
-      "duration_to": 840,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "5562",
       "link": "/search/OVB1412NHA1?t=VJ17972775001797341400001065OVBPQCCXR_c59aa725a3a076ce63611700b17435d1_29116&search_date=09122026&expected_price_uuid=01a25969-7d3f-8030-acdd-85fa55405796&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=e1rcjDyXCWXDkqQ0LaSZTA&expected_price_source=share&expected_price_currency=rub&expected_price=29117",
@@ -477,6 +463,7 @@
     5036506,
     4595692,
     7334589,
-    1979375
+    1979375,
+    995795
   ]
 }
