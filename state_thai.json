@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-BKK-2026-12-08-17433",
-      "time": 1796196044.0901308
-    },
-    {
-      "id": "LED-BKK-2026-12-02-21628",
-      "time": 1796197840.3640049
-    },
-    {
       "id": "TAS-HKT-2026-12-04-18160",
       "time": 1796199642.009821
     },
@@ -367,27 +359,13 @@
     {
       "id": "VVO-BKK-2026-12-19-19450",
       "time": 1796800842.339921
+    },
+    {
+      "id": "OVB-BKK-2026-12-14-28410",
+      "time": 1796802648.4486773
     }
   ],
   "queue": [
-    {
-      "flight_number": "1026",
-      "link": "/search/OVB1412BKK1?t=DV17972115001797313800001705OVBCITBKK_7b0c7d23780c9bcb243a4313f0990878_28462&search_date=09122026&expected_price_uuid=01a2596a-1fb5-8030-a585-a4f5fa1af580&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=4_oHkD1TYXhtFzmdlRjUCw&expected_price_source=share&expected_price_currency=rub&expected_price=28463",
-      "origin_airport": "OVB",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-14T01:25:00+07:00",
-      "airline": "DV",
-      "destination": "BKK",
-      "origin": "OVB",
-      "price": 28463,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1705,
-      "duration_to": 560,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 15.616436781609195
-    },
     {
       "flight_number": "865",
       "link": "/search/ALA1512BKK1?t=XJ17972940001797325500000405ALADMK_70f44b4c77605cc3923f5cb8f500359e_19547&search_date=09122026&expected_price_uuid=01a25959-0542-8030-eadd-9dd89094eac5&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=-wrJLJk0Vpw6i7QVq93KUw&expected_price_source=share&expected_price_currency=rub&expected_price=19548",
