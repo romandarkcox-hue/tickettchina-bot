@@ -323,27 +323,13 @@
     {
       "id": "VVO-SGN-2026-12-13-17436",
       "time": 1796890241.7896187
+    },
+    {
+      "id": "NQZ-PQC-2026-12-16-26212",
+      "time": 1796892036.2929382
     }
   ],
   "queue": [
-    {
-      "flight_number": "5338",
-      "link": "/search/NQZ1312PQC1?t=VSV17971236001797157800000450NQZPQC_1076e2f9d9e28e737b6fcbc8044df5cd_25661&search_date=10122026&expected_price_uuid=01a25e46-0998-8030-6a16-3e1b885c84a9&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=eGafiSF5p6VJvuySEZURhw&expected_price_source=share&expected_price_currency=rub&expected_price=25661",
-      "origin_airport": "NQZ",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-13T01:00:00+06:00",
-      "airline": "DV",
-      "destination": "PQC",
-      "origin": "NQZ",
-      "price": 25661,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 450,
-      "duration_to": 450,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.52183908045977
-    },
     {
       "flight_number": "496",
       "link": "/search/MOW0701SGN1?t=JD17993526001799457900001515SVOTAOSGN_000e450ee9c291393d6a713a427e2392_28059&search_date=10122026&expected_price_uuid=01a25e91-6aa7-8030-2106-e0de1dce6b63&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=IMZ3KfzMfB0uxnfgGp6y2A&expected_price_source=share&expected_price_currency=rub&expected_price=28059",
@@ -555,6 +541,7 @@
     7334592,
     9025183,
     3062023,
-    7665687
+    7665687,
+    2672163
   ]
 }
