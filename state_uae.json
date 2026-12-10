@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "DXB-TAS-2026-12-05-11394",
-      "time": 1796297738.319861
-    },
-    {
-      "id": "SHJ-BAK-2026-12-08-15636",
-      "time": 1796299534.24867
-    },
-    {
       "id": "AER-DXB-2026-12-05-6304",
       "time": 1796364425.9979436
     },
@@ -363,28 +355,12 @@
     {
       "id": "DXB-TAS-2026-12-22-12164",
       "time": 1796902536.9396894
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "270",
-      "link": "/search/SHJ2612TAS1?t=G917983206001798338600000240SHJTAS_07ebc13c45408b6cb47d89f7698c069a_16630&search_date=07122026&expected_price_uuid=01a2513e-1321-8030-ea3a-98eec2ef1aab&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=8ZmMaGQMb5xKgWq0ScKk4A&expected_price_source=share&expected_price_currency=rub&expected_price=16650",
-      "origin_airport": "SHJ",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-26T21:30:00+04:00",
-      "airline": "G9",
-      "destination": "TAS",
-      "origin": "SHJ",
-      "price": 16650,
-      "gate": "Farera",
-      "return_transfers": 0,
-      "duration": 240,
-      "duration_to": 240,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 25,
-      "reverse": true
+      "id": "SHJ-TAS-2026-12-26-16650",
+      "time": 1796904340.3557622
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-10"
 }
