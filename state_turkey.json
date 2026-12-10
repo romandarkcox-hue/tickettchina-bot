@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-IST-2026-12-03-7424",
-      "time": 1796290265.6242557
-    },
-    {
-      "id": "EVN-IST-2026-12-28-6464",
-      "time": 1796292068.6011
-    },
-    {
       "id": "TAS-IST-2026-12-07-9665",
       "time": 1796293857.985537
     },
@@ -415,27 +407,13 @@
     {
       "id": "MOW-IST-2026-12-12-5901",
       "time": 1796895060.4353616
+    },
+    {
+      "id": "LED-IST-2026-12-11-7623",
+      "time": 1796896872.0695329
     }
   ],
   "queue": [
-    {
-      "flight_number": "6824",
-      "link": "/search/LED1112IST1?t=DP17970255001797077700000870LEDSVOVKOIST_e3df783240610b82bcc3562aae8217e5_8207&search_date=10122026&expected_price_uuid=01a25e78-9280-8040-ac18-fc7cc78c7c8e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=cA4bmfL5GJ-QcRKa52GEKw&expected_price_source=share&expected_price_currency=rub&expected_price=8207",
-      "origin_airport": "LED",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-11T21:45:00+03:00",
-      "airline": "DP",
-      "destination": "IST",
-      "origin": "LED",
-      "price": 8207,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 870,
-      "duration_to": 410,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 21.61295019157088
-    },
     {
       "flight_number": "5069",
       "link": "/search/AER1812IST1?t=A417976114001797619500000135AERIST_16bddd06de9eb155b0a9db8d154382ab_6370&search_date=10122026&expected_price_uuid=01a25e88-739b-8030-e1e5-bbc968a28680&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Zbp6beeGIP11mwTO3C8ZEg&expected_price_source=share&expected_price_currency=rub&expected_price=6370",
@@ -968,6 +946,7 @@
     4196132,
     4023160,
     7252178,
-    106641
+    106641,
+    2378551
   ]
 }
