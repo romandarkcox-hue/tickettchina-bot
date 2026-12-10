@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "IKT-BKK-2026-12-05-18648",
-      "time": 1796286043.4111958
-    },
-    {
-      "id": "OVB-BKK-2026-12-07-27956",
-      "time": 1796287840.5695837
-    },
-    {
       "id": "MOW-HKT-2026-12-06-28019",
       "time": 1796289640.5810633
     },
@@ -367,27 +359,13 @@
     {
       "id": "NQZ-HKT-2026-12-12-19467",
       "time": 1796890840.1664865
+    },
+    {
+      "id": "MOW-HKT-2026-12-11-31905",
+      "time": 1796892642.879698
     }
   ],
   "queue": [
-    {
-      "flight_number": "1946",
-      "link": "/search/MOW1012HKT1?t=DV17969139001796984700000940SVOALAHKT_22b29550f673d03b28fb7516041ca040_29481&search_date=10122026&expected_price_uuid=01a25e9a-fe18-8030-e7dc-cbe038c4c81e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_ETL_NZtqn1NI2Ed4dwP5Q&expected_price_source=share&expected_price_currency=rub&expected_price=29481",
-      "origin_airport": "SVO",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-10T14:45:00+03:00",
-      "airline": "SU",
-      "destination": "HKT",
-      "origin": "MOW",
-      "price": 29481,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 940,
-      "duration_to": 725,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 26.08888888888889
-    },
     {
       "flight_number": "1097",
       "link": "/search/SVX1112HKT1?t=DV17970048001797077100001085SVXNQZHKT_f12a8bf752c46349727b77bf96bd11be_33169&search_date=10122026&expected_price_uuid=01a25e96-cb4a-8031-2a31-bb3914ec0106&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZRJntFoTninOh7Z9wpdDHA&expected_price_source=share&expected_price_currency=rub&expected_price=33169",
