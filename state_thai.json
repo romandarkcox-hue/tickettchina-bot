@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-HKT-2026-12-07-29583",
-      "time": 1796291442.0861952
-    },
-    {
       "id": "LED-HKT-2026-12-04-28083",
       "time": 1796293251.2381682
     },
@@ -363,27 +359,13 @@
     {
       "id": "SVX-HKT-2026-12-11-30989",
       "time": 1796894444.0255914
+    },
+    {
+      "id": "LED-BKK-2026-12-11-34107",
+      "time": 1796896243.720566
     }
   ],
   "queue": [
-    {
-      "flight_number": "1018",
-      "link": "/search/LED0801BKK1?t=DV17994366001799560200001820LEDCITBKK_228d8163ae53eed1c956a346fa5c5dfb_34095&search_date=10122026&expected_price_uuid=01a25e64-c3b4-8031-2b32-f3e80ff35297&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=4Wd-uvtBAOIEpfJw5usAXA&expected_price_source=share&expected_price_currency=rub&expected_price=34095",
-      "origin_airport": "LED",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-08T19:30:00+03:00",
-      "airline": "DV",
-      "destination": "BKK",
-      "origin": "LED",
-      "price": 34095,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1820,
-      "duration_to": 675,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 2.2127203065134102
-    },
     {
       "flight_number": "854",
       "link": "/search/LED1712HKT1?t=EY17975064001797575400000910LEDAUHHKT_abd92e2200ea777797248ab594558928_36593&search_date=10122026&expected_price_uuid=01a25e8a-d2eb-8031-6bcb-0d6e6838c5ec&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MU5HH34HRUC8tw2zy7Vq5Q&expected_price_source=share&expected_price_currency=rub&expected_price=36593",
