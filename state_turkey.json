@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-IST-2026-12-07-4662",
-      "time": 1796279454.022708
-    },
-    {
       "id": "KZN-IST-2026-12-09-4727",
       "time": 1796281273.8572662
     },
@@ -415,27 +411,13 @@
     {
       "id": "KRR-IST-2026-12-11-4735",
       "time": 1796882571.9955773
+    },
+    {
+      "id": "TBS-IST-2026-12-17-6827",
+      "time": 1796884266.6608093
     }
   ],
   "queue": [
-    {
-      "flight_number": "228",
-      "link": "/search/TBS1712IST1?t=VF17974875001797493500000160TBSSAW_9ee13075dcff9bfe416e7877f3e7e82a_6827&search_date=09122026&expected_price_uuid=01a25c7b-7fec-8030-6cd8-5a236dedee1e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=afRty9eSVKI1E-GlOWjosA&expected_price_source=share&expected_price_currency=rub&expected_price=6827",
-      "origin_airport": "TBS",
-      "destination_airport": "SAW",
-      "departure_at": "2026-12-17T06:05:00+04:00",
-      "airline": "VF",
-      "destination": "IST",
-      "origin": "TBS",
-      "price": 6827,
-      "gate": "Kiwi.com",
-      "return_transfers": 0,
-      "duration": 160,
-      "duration_to": 160,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 7.155555555555556
-    },
     {
       "flight_number": "3739",
       "link": "/search/MOW1112AYT1?t=U617969832001797001800000310DMEAYT_2f9af2f0059c929f2e1492609d6af858_5032&search_date=10122026&expected_price_uuid=01a25e7f-ab41-8030-e7b5-518e96c69a40&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=f6g9-77foQRa-MzPdWc1mg&expected_price_source=share&expected_price_currency=rub&expected_price=5032",
@@ -1070,6 +1052,7 @@
     3714288,
     1997162,
     4761901,
-    3880281
+    3880281,
+    9939688
   ]
 }
