@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "MRV-DXB-2026-12-15-7391",
-      "time": 1796281541.3270807
-    },
-    {
-      "id": "SVX-DXB-2026-12-06-10290",
-      "time": 1796283334.7863266
-    },
-    {
       "id": "MOW-DXB-2026-12-09-7585",
       "time": 1796285133.4492352
     },
@@ -363,27 +355,13 @@
     {
       "id": "KZN-DXB-2026-12-10-7692",
       "time": 1796886333.9207058
+    },
+    {
+      "id": "MRV-DXB-2026-12-16-8798",
+      "time": 1796888140.289195
     }
   ],
   "queue": [
-    {
-      "flight_number": "6011",
-      "link": "/search/MRV1512DXB1?t=DP17973648001797540000002860MRVMCXDWC_f26bf4aa72aa5a8a5df31e086b00631b_8826&search_date=10122026&expected_price_uuid=01a25e88-5751-8030-6c0c-ecab00a8ce47&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=wie07hDBKnCvnaetwYQ8dA&expected_price_source=share&expected_price_currency=rub&expected_price=8826",
-      "origin_airport": "MRV",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-15T20:00:00+03:00",
-      "airline": "A4",
-      "destination": "DXB",
-      "origin": "MRV",
-      "price": 8826,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 2860,
-      "duration_to": 340,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 12.130268199233718
-    },
     {
       "flight_number": "434",
       "link": "/search/PEE1112DXB1?t=DP17969682001797010500000765PEEVKODWC_ba1f778bd43f43e51e8150af59574502_8520&search_date=09122026&expected_price_uuid=01a25c30-6dd7-8030-aabd-1a7bfa95c14b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eB44LmOyq8I2Erg880yGgA&expected_price_source=share&expected_price_currency=rub&expected_price=8520",
