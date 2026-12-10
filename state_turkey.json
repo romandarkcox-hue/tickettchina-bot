@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-IST-2026-12-09-4727",
-      "time": 1796281273.8572662
-    },
-    {
       "id": "BAK-IST-2026-12-17-7323",
       "time": 1796283056.4106963
     },
@@ -415,27 +411,13 @@
     {
       "id": "TBS-IST-2026-12-17-6827",
       "time": 1796884266.6608093
+    },
+    {
+      "id": "MOW-AYT-2026-12-11-5032",
+      "time": 1796886074.460347
     }
   ],
   "queue": [
-    {
-      "flight_number": "3739",
-      "link": "/search/MOW1112AYT1?t=U617969832001797001800000310DMEAYT_2f9af2f0059c929f2e1492609d6af858_5032&search_date=10122026&expected_price_uuid=01a25e7f-ab41-8030-e7b5-518e96c69a40&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=f6g9-77foQRa-MzPdWc1mg&expected_price_source=share&expected_price_currency=rub&expected_price=5032",
-      "origin_airport": "DME",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-11T10:00:00+03:00",
-      "airline": "U6",
-      "destination": "AYT",
-      "origin": "MOW",
-      "price": 5032,
-      "gate": "Fun&Sun",
-      "return_transfers": 0,
-      "duration": 310,
-      "duration_to": 310,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.2444444444444445
-    },
     {
       "flight_number": "180",
       "link": "/search/BAK1812IST1?t=VF17975730001797581100000195GYDSAW_e515af90a9ee82545682c25f670dff71_7239&search_date=10122026&expected_price_uuid=01a25e7a-7eb5-8031-2ee7-e7c666d8470d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=rQysV1SFDQNB9Xxi54tvuw&expected_price_source=share&expected_price_currency=rub&expected_price=7239",
@@ -1053,6 +1035,7 @@
     1997162,
     4761901,
     3880281,
-    9939688
+    9939688,
+    7458996
   ]
 }
