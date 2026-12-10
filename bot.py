@@ -15,6 +15,10 @@
     python bot.py --chat ID  — отправить посты в указанный чат вместо канала
     python bot.py --force    — опубликовать, даже если сегодня уже публиковали
     python bot.py --card     — приложить к постам картинку (card.py), даже если в настройках выключено
+    python bot.py --vk-test  — тест ВК: один пост отложенной записью на завтра (видна только админам)
+
+ВКонтакте: если в файле канала есть раздел [vk] и заданы VK_TOKEN и номер сообщества,
+часть постов дня (posts_per_day, равномерно) дублируется в сообщество — см. vk_post.py.
 """
 
 import argparse
@@ -30,6 +34,8 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from itertools import zip_longest
 from pathlib import Path
+
+import vk_post
 
 ROOT = Path(__file__).parent
 
@@ -211,7 +217,7 @@ def format_price(price, currency):
     return f"{price:,}".replace(",", " ") + f" {sign}"
 
 
-def format_post(ticket, cfg):
+def format_post(ticket, cfg, sub_id=None):
     cities = cfg["cities"]
     origin = cities.get(ticket["origin"], ticket["origin"])
     destination = cities.get(ticket["destination"], ticket["destination"])
@@ -231,7 +237,7 @@ def format_post(ticket, cfg):
     lines += [
         f"🛫 {airline}, {flight_type}",
         "",
-        f'👉 <a href="{build_link(ticket, cfg["links"])}">Смотреть билет</a>',
+        f'👉 <a href="{build_link(ticket, cfg["links"], sub_id)}">Смотреть билет</a>',
         "",
         "<i>Цена и наличие актуальны на момент публикации.</i>",
         "",
@@ -449,6 +455,8 @@ def main():
     parser.add_argument("--force", action="store_true", help="публиковать, даже если сегодня уже публиковали")
     parser.add_argument("--card", action="store_true",
                         help="прикладывать картинку к посту, даже если в настройках [card] выключено (тест)")
+    parser.add_argument("--vk-test", action="store_true",
+                        help="тест ВК: один пост отложенной записью на завтра, Telegram не трогаем")
     parser.add_argument("--next", action="store_true",
                         help="опубликовать один следующий пост из очереди на сегодня (запуск каждые 30 минут)")
     args = parser.parse_args()
@@ -473,7 +481,29 @@ def main():
     skip_days = cfg["posting"]["skip_same_ticket_days"]
     skip = recently_posted(state, skip_days) if skip_days else set()
 
-    def publish(ticket):
+    def vk_text(ticket):
+        # Отдельная метка vk_, чтобы продажи из ВК были видны в Travelpayouts отдельно
+        return format_post(ticket, cfg, sub_id=f"vk_{ticket['origin']}-{ticket['destination']}")
+
+    def maybe_vk(ticket, img, index):
+        """Часть постов дня — в сообщество ВК, равномерно по очереди. Сбой ВК не мешает Telegram."""
+        if index is None or not is_real_run or not vk_post.ready(cfg):
+            return
+        per_day = cfg["vk"]["posts_per_day"]
+        if state.get("vk_date") != today:
+            state["vk_date"], state["vk_done"] = today, 0
+        step = max(1, state.get("queue_total", per_day) // per_day)
+        if index % step or state["vk_done"] >= per_day:
+            return
+        try:
+            url = vk_post.post(cfg, vk_text(ticket), img)
+            state["vk_done"] += 1
+            print(f"ВК: {url}")
+        except Exception as e:
+            print(f"ВК: не опубликовано ({e})", file=sys.stderr)
+            report(f"⚠️ {channel}: пост в ВК не опубликован — {e}")
+
+    def publish(ticket, index=None):
         text = format_post(ticket, cfg)
         print(f"\n--- {ticket['origin']}-{ticket['destination']}: {ticket['price']} ---\n{text}\n")
         with_card = args.card or cfg.get("card", {}).get("enabled", False)
@@ -495,12 +525,24 @@ def main():
             send_telegram(text, chat_id or channel, bot_token)
         state["posted"].append({"id": ticket_id(ticket), "time": time.time()})
         skip.add(ticket_id(ticket))
+        maybe_vk(ticket, img, index)
         if is_real_run:
             save_state(state, state_path)  # чтобы при сбое посередине не повторить уже отправленное
 
     def report(text):
         if is_real_run and admin_chat:
             send_telegram(text, admin_chat, bot_token)
+
+    if args.vk_test:
+        if not vk_post.ready(cfg):
+            sys.exit("Для --vk-test нужны раздел [vk] в настройках, VK_TOKEN и номер сообщества")
+        top, _ = pick_tickets(cfg, skip, tp_token)
+        if not top:
+            sys.exit("Нет билетов для теста")
+        ticket = top[0]
+        img = make_ticket_card(ticket, cfg, state) if cfg.get("card", {}).get("enabled") else None
+        print("ВК, отложенная запись на завтра:", vk_post.post(cfg, vk_text(ticket), img, delayed=True))
+        return
 
     if args.next:
         # Режим очереди: первый запуск дня составляет очередь, каждый запуск публикует один пост
@@ -511,6 +553,7 @@ def main():
         if state.get("queue_date") != today:
             queue, checked = pick_tickets(cfg, skip, tp_token)
             state["queue"], state["queue_date"] = queue, today
+            state["queue_total"] = len(queue)
             if is_real_run:
                 save_state(state, state_path)
             if queue:
@@ -519,9 +562,10 @@ def main():
             else:
                 report(f"⚠️ {channel}: сегодня публиковать нечего, подходящих билетов не найдено.")
         while state["queue"]:
+            index = state.get("queue_total", 0) - len(state["queue"])  # номер поста дня, с 0
             ticket = refresh(state["queue"].pop(0), cfg, skip, tp_token)
             if ticket:
-                publish(ticket)
+                publish(ticket, index)
                 break
             print("Билета по маршруту больше нет — беру следующий из очереди.")
         else:

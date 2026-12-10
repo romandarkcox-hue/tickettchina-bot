@@ -110,3 +110,12 @@ NQZ = ["BJS", "SHA", "CAN", "CTU", "SIA", "SYX", "URC", "CKG"]
 TAS = ["BJS", "SHA", "CAN", "SZX", "CTU", "SIA", "HGH", "SYX", "URC", "CKG"]
 BSZ = ["BJS", "SHA", "CAN", "SYX"]
 MSQ = ["BJS", "SHA", "CAN", "SYX", "URC"]
+
+[vk]
+# Сообщество ВКонтакте, куда дублируется часть постов (vk_post.py). Номер сообщества и его ключ —
+# в секретах GitHub с этими именами. Фото грузится ключом пользователя-админа VK_TOKEN.
+group_id_env = "VK_CHINA_GROUP_ID"
+group_token_env = "VK_CHINA_GROUP_TOKEN"
+# Сколько постов в день отправлять в ВК — равномерно из очереди Telegram.
+# Больше 5–8 в день ВК считает спамом и урезает показы.
+posts_per_day = 5

@@ -10,6 +10,10 @@ on:
         description: "Опубликовать следующий пост, даже если сейчас не время публикаций"
         type: boolean
         default: false
+      vk_test:
+        description: "Тест ВК: один пост отложенной записью на завтра (видна только админам), без Telegram"
+        type: boolean
+        default: false
       test_chat:
         description: "Тест: отправить все посты дня сразу в этот чат вместо канала"
         type: string
@@ -41,7 +45,10 @@ jobs:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ADMIN_CHAT_ID: ${{ secrets.ADMIN_CHAT_ID }}
-        run: python bot.py ${{ inputs.test_chat && format('--chat {0}', inputs.test_chat) || '--next' }} ${{ inputs.force && '--force' || '' }}
+          VK_TOKEN: ${{ secrets.VK_TOKEN }}
+          VK_CHINA_GROUP_ID: ${{ secrets.VK_CHINA_GROUP_ID }}
+          VK_CHINA_GROUP_TOKEN: ${{ secrets.VK_CHINA_GROUP_TOKEN }}
+        run: python bot.py ${{ inputs.vk_test && '--vk-test' || (inputs.test_chat && format('--chat {0}', inputs.test_chat) || '--next') }} ${{ inputs.force && '--force' || '' }}
       - name: Сохранить опубликованные билеты
         if: always()
         run: |
