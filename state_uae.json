@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-DXB-2026-12-09-7585",
-      "time": 1796285133.4492352
-    },
-    {
       "id": "LED-DXB-2026-12-07-9881",
       "time": 1796286931.8138127
     },
@@ -359,27 +355,13 @@
     {
       "id": "MRV-DXB-2026-12-16-8798",
       "time": 1796888140.289195
+    },
+    {
+      "id": "PEE-DXB-2026-12-15-8640",
+      "time": 1796889938.0781896
     }
   ],
   "queue": [
-    {
-      "flight_number": "434",
-      "link": "/search/PEE1112DXB1?t=DP17969682001797010500000765PEEVKODWC_ba1f778bd43f43e51e8150af59574502_8520&search_date=09122026&expected_price_uuid=01a25c30-6dd7-8030-aabd-1a7bfa95c14b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eB44LmOyq8I2Erg880yGgA&expected_price_source=share&expected_price_currency=rub&expected_price=8520",
-      "origin_airport": "PEE",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-11T05:50:00+05:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "PEE",
-      "price": 8520,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 765,
-      "duration_to": 535,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0.22666666666666668
-    },
     {
       "flight_number": "6542",
       "link": "/search/SVX1212DXB1?t=DP17971011001797169500001200SVXSVOVKODWC_e0e333c1cc7892c33d2f6d6405054137_9637&search_date=10122026&expected_price_uuid=01a25e8c-fdd4-8030-ebcf-4af1ca76b591&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=9SGN3gdY5vDjYVzWu8fL2Q&expected_price_source=share&expected_price_currency=rub&expected_price=9637",
