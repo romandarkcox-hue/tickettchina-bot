@@ -32,6 +32,8 @@ BASE_URL = "https://romandarkcox-hue.github.io/aviabilety"
 INDEXNOW_KEY = "5b0f3c2a9e7d4f61a8c3b2d1e0f9a7c6"
 # Сколько дней вперёд показывать цены
 DAYS_AHEAD = 60
+# Полезные статьи о странах: один файл — одна статья (шапка «поле: значение», строка ---, текст в HTML)
+ARTICLES_DIR = Path(__file__).parent / "articles"
 
 SECTIONS = [
     {
@@ -198,6 +200,70 @@ def breadcrumbs(items):
     }
 
 
+def load_articles():
+    articles = []
+    for path in sorted(ARTICLES_DIR.glob("*.html")):
+        head, body = path.read_text(encoding="utf-8").split("\n---\n", 1)
+        art = {"faq": [], "body": body}
+        for line in head.splitlines():
+            key, value = line.split(":", 1)
+            if key == "faq":
+                q, a = value.split("|", 1)
+                art["faq"].append((q.strip(), a.strip()))
+            else:
+                art[key.strip()] = value.strip()
+        articles.append(art)
+    return articles
+
+
+def long_date(iso):
+    d = datetime.fromisoformat(iso)
+    return f"{d.day} {MONTHS[d.month - 1]} {d.year}"
+
+
+def articles_block(articles, section_slug):
+    items = [a for a in articles if a["section"] == section_slug]
+    if not items:
+        return ""
+    lis = "".join(f'<li><a href="{BASE_URL}/{a["section"]}/{a["slug"]}/">{esc(a["h1"])}</a></li>' for a in items)
+    return f'<h2>Полезное перед поездкой</h2><ul class="articles">{lis}</ul>'
+
+
+def article_page(art, section, routes, cfg):
+    canonical = f"{BASE_URL}/{section['slug']}/{art['slug']}/"
+    currency = cfg["search"]["currency"]
+    top = sorted(routes, key=lambda r: r["min_price"])[:8]
+    lis = "".join(f'<li><a href="{BASE_URL}/{section["slug"]}/{r["slug"]}/">{esc(r["origin_name"])} — '
+                  f'{esc(r["dest_name"])}</a> от {format_price(r["min_price"], currency)}</li>' for r in top)
+    faq_html = "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in art["faq"])
+    body = f"""<p class="crumbs"><a href="{BASE_URL}/">Главная</a> › <a href="{BASE_URL}/{section['slug']}/">Билеты в {section['country']}</a></p>
+<h1>{esc(art['h1'])}</h1>
+<p class="meta">Обновлено {long_date(art['updated'])}</p>
+{art['body']}
+{channel_box(section)}
+{'<h2>Частые вопросы</h2>' + faq_html if faq_html else ''}
+<h2>Дешёвые билеты в {section['country']}</h2>
+<ul class="related">{lis}</ul>
+<p><a href="{BASE_URL}/{section['slug']}/">Все направления в {section['country']} →</a></p>
+"""
+    schema = [
+        breadcrumbs([("Главная", f"{BASE_URL}/"),
+                     (f"Билеты в {section['country']}", f"{BASE_URL}/{section['slug']}/"),
+                     (art["h1"], canonical)]),
+        {"@context": "https://schema.org", "@type": "Article", "headline": art["h1"],
+         "description": art["description"], "datePublished": art["published"],
+         "dateModified": art["updated"], "inLanguage": "ru", "mainEntityOfPage": canonical,
+         "author": {"@type": "Organization", "name": "Дешёвые авиабилеты", "url": f"{BASE_URL}/"},
+         "publisher": {"@type": "Organization", "name": "Дешёвые авиабилеты", "url": f"{BASE_URL}/"}},
+    ]
+    if art["faq"]:
+        schema.append({"@context": "https://schema.org", "@type": "FAQPage",
+                       "mainEntity": [{"@type": "Question", "name": q,
+                                       "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                      for q, a in art["faq"]]})
+    return page(art["title"], art["description"], canonical, body, schema)
+
+
 def route_page(route, section, siblings, cfg, updated):
     o, d, days = route["origin_name"], route["dest_name"], route["days"]
     links = cfg["links"]
@@ -282,7 +348,7 @@ def route_page(route, section, siblings, cfg, updated):
     return page(title, description, canonical, body, schema)
 
 
-def section_page(section, routes, cfg, updated):
+def section_page(section, routes, cfg, updated, articles):
     currency = cfg["search"]["currency"]
     canonical = f"{BASE_URL}/{section['slug']}/"
     cheapest = min(r["min_price"] for r in routes)
@@ -302,13 +368,14 @@ def section_page(section, routes, cfg, updated):
 <p class="lead">Минимальные цены в одну сторону по {len(routes)} маршрутам на ближайшие {DAYS_AHEAD} дней.
 Обновлено {updated}.</p>
 {channel_box(section)}
+{articles_block(articles, section['slug'])}
 {''.join(groups)}
 """
     schema = breadcrumbs([("Главная", f"{BASE_URL}/"), (f"Билеты в {section['country']}", canonical)])
     return page(title, description, canonical, body, schema)
 
 
-def home_page(built, updated):
+def home_page(built, updated, articles):
     blocks = []
     for section, routes, cfg in built:
         top = sorted(routes, key=lambda r: r["min_price"])[:8]
@@ -318,6 +385,7 @@ def home_page(built, updated):
         blocks.append(f"""<h2><a href="{BASE_URL}/{section['slug']}/">Билеты в {section['country']}</a></h2>
 <ul class="related">{lis}</ul>
 <p><a href="{BASE_URL}/{section['slug']}/">Все направления в {section['country']} →</a></p>
+{articles_block(articles, section['slug'])}
 {channel_box(section)}""")
     title = "Дешёвые авиабилеты в Турцию, Китай и ОАЭ — цены на каждый день"
     description = ("Самые дешёвые билеты в Анталью, Стамбул, Пекин, Шанхай, Дубай и другие города из России и СНГ. "
@@ -348,13 +416,15 @@ def build(out, limit, token):
                            "days": days, "min_price": min(t["price"] for t in days)})
         built.append((section, routes, cfg))
 
+    articles = load_articles()
     if out.exists():
         shutil.rmtree(out)
     urls = [f"{BASE_URL}/"]
+    lastmods = {}
     for section, routes, cfg in built:
         sec_dir = out / section["slug"]
         sec_dir.mkdir(parents=True)
-        (sec_dir / "index.html").write_text(section_page(section, routes, cfg, updated_text), encoding="utf-8")
+        (sec_dir / "index.html").write_text(section_page(section, routes, cfg, updated_text, articles), encoding="utf-8")
         urls.append(f"{BASE_URL}/{section['slug']}/")
         for r in routes:
             # Похожие: тот же город назначения из других городов и из того же города в другие
@@ -366,13 +436,20 @@ def build(out, limit, token):
             (route_dir / "index.html").write_text(
                 route_page(r, section, siblings, cfg, updated_text), encoding="utf-8")
             urls.append(f"{BASE_URL}/{section['slug']}/{r['slug']}/")
+        for art in (a for a in articles if a["section"] == section["slug"]):
+            art_dir = sec_dir / art["slug"]
+            art_dir.mkdir()
+            (art_dir / "index.html").write_text(article_page(art, section, routes, cfg), encoding="utf-8")
+            url = f"{BASE_URL}/{section['slug']}/{art['slug']}/"
+            urls.append(url)
+            lastmods[url] = art["updated"]
 
-    (out / "index.html").write_text(home_page(built, updated_text), encoding="utf-8")
+    (out / "index.html").write_text(home_page(built, updated_text, articles), encoding="utf-8")
     shutil.copy(Path(__file__).parent / "style.css", out / "style.css")
     lastmod = updated.date().isoformat()
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"<url><loc>{u}</loc><lastmod>{lastmod}</lastmod></url>\n" for u in urls)
+        + "".join(f"<url><loc>{u}</loc><lastmod>{lastmods.get(u, lastmod)}</lastmod></url>\n" for u in urls)
         + "</urlset>\n", encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}/sitemap.xml\n",
                                     encoding="utf-8")
