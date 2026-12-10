@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BAK-DXB-2026-12-09-18013",
-      "time": 1796292337.1891465
-    },
-    {
       "id": "DXB-MOW-2026-12-31-9340",
       "time": 1796294131.9201517
     },
@@ -359,27 +355,13 @@
     {
       "id": "EVN-DXB-2026-12-12-14483",
       "time": 1796895335.7306383
+    },
+    {
+      "id": "BAK-DXB-2026-12-18-15308",
+      "time": 1796897142.1829255
     }
   ],
   "queue": [
-    {
-      "flight_number": "7549",
-      "link": "/search/BAK1112DXB1?t=FS17970027001797076500001230GYDSCODXB_a778ce71527801353bad465677e9426c_17972&search_date=09122026&expected_price_uuid=01a25d3c-ca9b-8040-68ad-27cc7bcae2a2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ovVWBGVkv2rwTrgsc3rniw&expected_price_source=share&expected_price_currency=rub&expected_price=17974",
-      "origin_airport": "GYD",
-      "destination_airport": "DXB",
-      "departure_at": "2026-12-11T15:25:00+04:00",
-      "airline": "FS",
-      "destination": "DXB",
-      "origin": "BAK",
-      "price": 17974,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1230,
-      "duration_to": 395,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 8.337675606641124
-    },
     {
       "flight_number": "992",
       "link": "/search/DXB2812MOW1?t=DP17984664001798485900000385DWCVKO_6f15f3ba4c809cefd31d7571b463cffb_7156&search_date=10122026&expected_price_uuid=01a25e8c-0cb3-8031-6121-5844dbc43a66&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EyII0Aj5ugGFAopQHVCgcw&expected_price_source=share&expected_price_currency=rub&expected_price=7156",
