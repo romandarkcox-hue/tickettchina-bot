@@ -1,6 +1,7 @@
 """Сайт с дешёвыми билетами для продвижения каналов в Яндексе и Google.
 
-Для каждого маршрута из config.toml (Китай), config_turkey.toml (Турция) и config_uae.toml (ОАЭ) — своя
+Для каждого маршрута из config.toml (Китай), config_turkey.toml (Турция), config_uae.toml (ОАЭ),
+config_thai.toml (Таиланд) и config_vietnam.toml (Вьетнам) — своя
 страница с ценами на ближайшие дни. Цены те же, что у бота (Travelpayouts Data API).
 Сайт публикуется в открытый репозиторий romandarkcox-hue/aviabilety (GitHub Pages).
 
@@ -60,6 +61,22 @@ SECTIONS = [
         "channel": "bilety_dubai",
         "channel_pitch": "каждый день самые дешёвые билеты в Дубай, Абу-Даби и Шарджу из России и СНГ",
     },
+    {
+        "config": "config_thai.toml",
+        "slug": "tailand",
+        "country": "Таиланд",
+        "country_nom": "Таиланд",
+        "channel": "ticketthailand",
+        "channel_pitch": "каждый день самые дешёвые билеты в Бангкок, на Пхукет, в Паттайю и на Самуи из России и СНГ",
+    },
+    {
+        "config": "config_vietnam.toml",
+        "slug": "vetnam",
+        "country": "Вьетнам",
+        "country_nom": "Вьетнам",
+        "channel": "tickettvietnam",
+        "channel_pitch": "каждый день самые дешёвые билеты в Нячанг, на Фукуок, в Дананг, Ханой и Хошимин из России и СНГ",
+    },
 ]
 
 TRANSLIT = dict(zip(
@@ -80,11 +97,29 @@ FROM_CASE = {
     "Минск": "Минска", "Ереван": "Еревана", "Баку": "Баку", "Тбилиси": "Тбилиси",
     "Бишкек": "Бишкека", "Ош": "Оша", "Душанбе": "Душанбе", "Иркутск": "Иркутска",
     "Владивосток": "Владивостока", "Хабаровск": "Хабаровска", "Благовещенск": "Благовещенска",
-    "Чита": "Читы", "Якутск": "Якутска",
+    "Чита": "Читы", "Якутск": "Якутска", "Барнаул": "Барнаула", "Кемерово": "Кемерово",
+    "Новокузнецк": "Новокузнецка", "Томск": "Томска", "Улан-Удэ": "Улан-Удэ",
 }
-TO_CASE = {"Анталья": "Анталью", "Санья": "Санью", "Шарджа": "Шарджу"}
+TO_CASE = {"Анталья": "Анталью", "Санья": "Санью", "Шарджа": "Шарджу", "Паттайя": "Паттайю"}
 # «Отели в Анталье», «в Стамбуле»
-IN_CASE = {"Анталья": "Анталье", "Стамбул": "Стамбуле", "Дубай": "Дубае", "Шарджа": "Шардже"}
+IN_CASE = {"Анталья": "Анталье", "Стамбул": "Стамбуле", "Дубай": "Дубае", "Шарджа": "Шардже",
+           "Пекин": "Пекине", "Шанхай": "Шанхае", "Далянь": "Даляне", "Санья": "Санье", "Сиань": "Сиане",
+           "Хайлар": "Хайларе", "Харбин": "Харбине", "Чунцин": "Чунцине", "Шэньчжэнь": "Шэньчжэне",
+           "Бангкок": "Бангкоке", "Паттайя": "Паттайе", "Пхукет": "Пхукете", "Чиангмай": "Чиангмае",
+           "Дананг": "Дананге", "Нячанг": "Нячанге", "Фукуок": "Фукуоке", "Ханой": "Ханое",
+           "Хошимин": "Хошимине"}
+# Острова: «на Пхукет», «на Пхукете»
+ISLANDS = {"Пхукет", "Самуи", "Фукуок"}
+
+
+def to_place(city):
+    """«в Анталью», «на Пхукет»."""
+    return ("на " if city in ISLANDS else "в ") + TO_CASE.get(city, city)
+
+
+def in_place(city):
+    """«в Анталье», «на Пхукете»."""
+    return ("на " if city in ISLANDS else "в ") + IN_CASE.get(city, city)
 MONTH_NOM = ["январь", "февраль", "март", "апрель", "май", "июнь", "июль",
              "август", "сентябрь", "октябрь", "ноябрь", "декабрь"]
 
@@ -167,7 +202,7 @@ def page(title, description, canonical, body, schema=None):
 </head>
 <body>
 <header class="top"><a href="{BASE_URL}/">✈️ Дешёвые авиабилеты</a>
-<nav><a href="{BASE_URL}/turciya/">Турция</a><a href="{BASE_URL}/kitaj/">Китай</a><a href="{BASE_URL}/oae/">ОАЭ</a></nav></header>
+<nav>{"".join(f'<a href="{BASE_URL}/{s["slug"]}/">{s["country_nom"]}</a>' for s in SECTIONS)}</nav></header>
 <main>
 {body}
 </main>
@@ -274,7 +309,7 @@ def route_page(route, section, siblings, cfg, updated):
     airlines = sorted({AIRLINES.get(t.get("airline"), t.get("airline", "")) for t in days} - {""})
     currency = cfg["search"]["currency"]
     price = format_price(cheapest["price"], currency)
-    from_o, to_d = FROM_CASE.get(o, o), TO_CASE.get(d, d)
+    from_o, to_d = FROM_CASE.get(o, o), to_place(d)
     # Месяцы в порядке вылетов (декабрь раньше января); в конце месяца текущий уже не пишем
     months = list(dict.fromkeys(datetime.fromisoformat(t["departure_at"]).month for t in days))
     today = datetime.now(MSK)
@@ -283,7 +318,7 @@ def route_page(route, section, siblings, cfg, updated):
     period = "–".join(MONTH_NOM[m - 1] for m in months[:2])
 
     title = f"Авиабилеты {o} — {d} от {price}: дешёвые билеты на {period}"
-    description = (f"Самые дешёвые билеты из {from_o} в {to_d} на каждый день: от {price} в одну сторону. "
+    description = (f"Самые дешёвые билеты из {from_o} {to_d} на каждый день: от {price} в одну сторону. "
                    f"{'Есть прямые рейсы. ' if direct else ''}Цены обновляются ежедневно.")
     canonical = f"{BASE_URL}/{section['slug']}/{route['slug']}/"
 
@@ -299,13 +334,13 @@ def route_page(route, section, siblings, cfg, updated):
 
     hotels = links.get("hotels_url")
     hotels_block = (f'<p class="hotels">🏨 <a href="{esc(hotels)}" rel="sponsored nofollow">'
-                    f'Отели в {esc(IN_CASE.get(d, d))}</a></p>') if hotels else ""
+                    f'Отели {esc(in_place(d))}</a></p>') if hotels else ""
 
     faq = [
         (f"Сколько стоит билет {o} — {d}?",
          f"Самый дешёвый билет в одну сторону сейчас стоит {price} — вылет {short_date(cheapest_date)}. "
          f"Обычная цена на ближайшие {DAYS_AHEAD} дней — около {format_price(median, currency)}."),
-        (f"Есть ли прямые рейсы из {from_o} в {to_d}?",
+        (f"Есть ли прямые рейсы из {from_o} {to_d}?",
          (f"Да: в ближайшие {DAYS_AHEAD} дней прямые рейсы есть в {days_word(len(direct))}, "
           f"самый дешёвый прямой — {format_price(min(t['price'] for t in direct), currency)}.")
          if direct else
@@ -321,7 +356,7 @@ def route_page(route, section, siblings, cfg, updated):
 
     body = f"""<p class="crumbs"><a href="{BASE_URL}/">Главная</a> › <a href="{BASE_URL}/{section['slug']}/">Билеты в {section['country']}</a></p>
 <h1>Дешёвые авиабилеты {esc(o)} — {esc(d)}</h1>
-<p class="lead">Самый дешёвый билет из {esc(from_o)} в {esc(to_d)} — <b>{price}</b> в одну сторону,
+<p class="lead">Самый дешёвый билет из {esc(from_o)} {esc(to_d)} — <b>{price}</b> в одну сторону,
 вылет {short_date(cheapest_date)}, {esc(AIRLINES.get(cheapest.get('airline'), cheapest.get('airline', '')))}.
 Ниже — минимальная цена на каждый день вылета. Обновлено {updated}.</p>
 {channel_box(section)}
@@ -359,7 +394,7 @@ def section_page(section, routes, cfg, updated, articles):
     for dest, items in by_dest.items():
         lis = "".join(f'<li><a href="{canonical}{r["slug"]}/">{esc(r["origin_name"])} — {esc(dest)}</a> '
                       f'от {format_price(r["min_price"], currency)}</li>' for r in items)
-        groups.append(f"<h2>Билеты в {esc(TO_CASE.get(dest, dest))}</h2><ul class='related'>{lis}</ul>")
+        groups.append(f"<h2>Билеты {esc(to_place(dest))}</h2><ul class='related'>{lis}</ul>")
     title = f"Дешёвые авиабилеты в {section['country']} от {format_price(cheapest, currency)} — все направления"
     description = (f"Самые дешёвые билеты в {section['country']} из России и СНГ: цены на каждый день "
                    f"по {len(routes)} маршрутам, обновляются ежедневно.")
@@ -387,10 +422,11 @@ def home_page(built, updated, articles):
 <p><a href="{BASE_URL}/{section['slug']}/">Все направления в {section['country']} →</a></p>
 {articles_block(articles, section['slug'])}
 {channel_box(section)}""")
-    title = "Дешёвые авиабилеты в Турцию, Китай и ОАЭ — цены на каждый день"
-    description = ("Самые дешёвые билеты в Анталью, Стамбул, Пекин, Шанхай, Дубай и другие города из России и СНГ. "
+    title = "Дешёвые авиабилеты в Турцию, Китай, ОАЭ, Таиланд и Вьетнам — цены на каждый день"
+    description = ("Самые дешёвые билеты в Анталью, Стамбул, Пекин, Дубай, Бангкок, Нячанг и другие города "
+                   "из России и СНГ. "
                    "Цены обновляются каждый день.")
-    body = f"""<h1>Дешёвые авиабилеты в Турцию, Китай и ОАЭ</h1>
+    body = f"""<h1>Дешёвые авиабилеты в Турцию, Китай, ОАЭ, Таиланд и Вьетнам</h1>
 <p class="lead">Каждый день собираем самые дешёвые билеты в одну сторону из России и стран СНГ.
 Обновлено {updated}.</p>
 {''.join(blocks)}
