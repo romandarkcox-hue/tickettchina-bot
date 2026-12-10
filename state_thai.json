@@ -363,27 +363,13 @@
     {
       "id": "LED-BKK-2026-12-11-34107",
       "time": 1796896243.720566
+    },
+    {
+      "id": "LED-HKT-2026-12-11-33998",
+      "time": 1796898044.9555943
     }
   ],
   "queue": [
-    {
-      "flight_number": "854",
-      "link": "/search/LED1712HKT1?t=EY17975064001797575400000910LEDAUHHKT_abd92e2200ea777797248ab594558928_36593&search_date=10122026&expected_price_uuid=01a25e8a-d2eb-8031-6bcb-0d6e6838c5ec&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MU5HH34HRUC8tw2zy7Vq5Q&expected_price_source=share&expected_price_currency=rub&expected_price=36593",
-      "origin_airport": "LED",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-17T11:20:00+03:00",
-      "airline": "EY",
-      "destination": "HKT",
-      "origin": "LED",
-      "price": 36593,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 910,
-      "duration_to": 805,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 17.701762452107282
-    },
     {
       "flight_number": "526",
       "link": "/search/BKK2212MOW1?t=C617979267001797976800001075BKKTASSVO_7ab604750e35268b3f90a11a648f6243_19213&search_date=10122026&expected_price_uuid=01a25e8a-97f0-8030-acaf-4ce4b80da0bd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TsubbVZPnHs2-tGm_QatkQ&expected_price_source=share&expected_price_currency=rub&expected_price=19213",
