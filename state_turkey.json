@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AYT-MOW-2026-12-31-6424",
-      "time": 1796297457.5785367
-    },
-    {
       "id": "IST-BAK-2026-12-12-7883",
       "time": 1796299272.6736
     },
@@ -411,28 +407,13 @@
     {
       "id": "TAS-IST-2026-12-12-9837",
       "time": 1796900474.7672472
+    },
+    {
+      "id": "IST-MOW-2026-12-21-5704",
+      "time": 1796902262.6801732
     }
   ],
   "queue": [
-    {
-      "flight_number": "1085",
-      "link": "/search/IST2612MOW1?t=2S17983197001798333500000230ISTSVO_b18e3c2c7e167b20973716f80cc79519_5569&search_date=10122026&expected_price_uuid=01a25e87-9359-8030-e25b-e64a182c4574&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9o_mGXkv--KvVKKppNNz8Q&expected_price_source=share&expected_price_currency=rub&expected_price=5569",
-      "origin_airport": "IST",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-26T21:15:00+03:00",
-      "airline": "2S",
-      "destination": "MOW",
-      "origin": "IST",
-      "price": 5569,
-      "gate": "Southwind",
-      "return_transfers": 0,
-      "duration": 230,
-      "duration_to": 230,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "3572",
       "link": "/search/AYT2712MOW1?t=U617984049001798422300000290AYTDME_a7b30c682bf91bd8738a050688b34e8e_5693&search_date=10122026&expected_price_uuid=01a25e89-d16c-8031-6f40-ebfa4b70b397&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=bcZJ97WZT5SOwGSCCCfABw&expected_price_source=share&expected_price_currency=rub&expected_price=5693",
@@ -913,6 +894,7 @@
     106641,
     2378551,
     6913274,
-    2872913
+    2872913,
+    200411
   ]
 }
