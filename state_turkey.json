@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IST-BAK-2026-12-12-7883",
-      "time": 1796299272.6736
-    },
-    {
       "id": "AYT-LED-2026-12-13-10872",
       "time": 1796301057.9557083
     },
@@ -411,28 +407,13 @@
     {
       "id": "IST-MOW-2026-12-21-5704",
       "time": 1796902262.6801732
+    },
+    {
+      "id": "AYT-MOW-2026-12-31-5044",
+      "time": 1796904075.1813478
     }
   ],
   "queue": [
-    {
-      "flight_number": "3572",
-      "link": "/search/AYT2712MOW1?t=U617984049001798422300000290AYTDME_a7b30c682bf91bd8738a050688b34e8e_5693&search_date=10122026&expected_price_uuid=01a25e89-d16c-8031-6f40-ebfa4b70b397&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=bcZJ97WZT5SOwGSCCCfABw&expected_price_source=share&expected_price_currency=rub&expected_price=5693",
-      "origin_airport": "AYT",
-      "destination_airport": "DME",
-      "departure_at": "2026-12-27T20:55:00+03:00",
-      "airline": "U6",
-      "destination": "MOW",
-      "origin": "AYT",
-      "price": 5693,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 290,
-      "duration_to": 290,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "840",
       "link": "/search/AYT1212LED1?t=DP17970954001797150900000925AYTVKOLED_0a44f6dd1952e835d35e61d84866d717_8476&search_date=10122026&expected_price_uuid=01a25e8a-da89-8030-ac20-a80eec755e12&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=VnTolPvRrN7ZJoVRqkBnAQ&expected_price_source=share&expected_price_currency=rub&expected_price=8476",
@@ -895,6 +876,7 @@
     2378551,
     6913274,
     2872913,
-    200411
+    200411,
+    179284
   ]
 }
