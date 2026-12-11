@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-BKK-2026-12-04-19887",
-      "time": 1796367041.4092808
-    },
-    {
       "id": "SKD-BKK-2026-12-06-17132",
       "time": 1796368841.0641284
     },
@@ -363,27 +359,13 @@
     {
       "id": "TAS-BKK-2027-01-10-18800",
       "time": 1796970328.2808468
+    },
+    {
+      "id": "MOW-BKK-2026-12-11-28244",
+      "time": 1796971850.5135171
     }
   ],
   "queue": [
-    {
-      "flight_number": "1004",
-      "link": "/search/MOW1112BKK1?t=DV17970120001797141000001910VKOCITBKK_f8e97e5093d813a8c48c8b286f2e47d1_28064&search_date=11122026&expected_price_uuid=01a263bf-7f65-8031-6026-93076b0fff8c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6ynLu4Xs0PvaCyqS4ixUUg&expected_price_source=share&expected_price_currency=rub&expected_price=28067",
-      "origin_airport": "VKO",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-11T18:00:00+03:00",
-      "airline": "DV",
-      "destination": "BKK",
-      "origin": "MOW",
-      "price": 28067,
-      "gate": "Туту",
-      "return_transfers": 0,
-      "duration": 1910,
-      "duration_to": 600,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 9.437931034482759
-    },
     {
       "flight_number": "812",
       "link": "/search/VVO1812BKK1?t=CA17976180001797639000000530VVOPEKBKK_abda256e120d48c2f8f6c981f76ebeeb_19445&search_date=11122026&expected_price_uuid=01a2639a-7d97-8030-64ff-b5bb87b2c7ba&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=hIBbZQtwJ4PDb5Uo1coZGg&expected_price_source=share&expected_price_currency=rub&expected_price=19447",
