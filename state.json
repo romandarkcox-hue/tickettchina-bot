@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BJS-MOW-2026-12-10-16325",
-      "time": 1796384741.2775
-    },
-    {
       "id": "SHA-MOW-2026-12-22-21364",
       "time": 1796386547.3853939
     },
@@ -355,30 +351,14 @@
     {
       "id": "BJS-MOW-2026-12-16-13397",
       "time": 1796987747.0596344
+    },
+    {
+      "id": "SHA-MOW-2026-12-21-21160",
+      "time": 1796989545.081103
     }
   ],
   "last_run": "2026-10-27",
-  "queue": [
-    {
-      "flight_number": "6374",
-      "link": "/search/SHA2412MOW1?t=GS17981163001798206900001810PVGCKGSVO_ba2853c26dfad034901bc5d7cc17794f_21046&search_date=11122026&expected_price_uuid=01a263ad-cff3-8030-2b16-5cf08a74e477&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=011Vq-QmGIZHrRocOcye8g&expected_price_source=share&expected_price_currency=rub&expected_price=21048",
-      "origin_airport": "PVG",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-24T12:45:00+08:00",
-      "airline": "PN",
-      "destination": "MOW",
-      "origin": "SHA",
-      "price": 21048,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 1810,
-      "duration_to": 705,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22,
-      "reverse": true
-    }
-  ],
+  "queue": [],
   "queue_date": "2026-12-11",
   "used_photos": [
     409047,
@@ -743,6 +723,7 @@
     290859,
     3478977,
     1757593,
-    8330900
+    8330900,
+    4448583
   ]
 }
