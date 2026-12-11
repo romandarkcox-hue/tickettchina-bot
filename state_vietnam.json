@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-HAN-2026-12-12-17186",
-      "time": 1796371837.655848
-    },
-    {
       "id": "MOW-SGN-2026-12-09-25548",
       "time": 1796373645.5838416
     },
@@ -355,27 +351,13 @@
     {
       "id": "OVB-PQC-2026-12-12-22592",
       "time": 1796974842.3776534
+    },
+    {
+      "id": "BAX-PQC-2026-12-13-17455",
+      "time": 1796976638.7417438
     }
   ],
   "queue": [
-    {
-      "flight_number": "6849",
-      "link": "/search/BAX1312PQC1?t=VJ17971275001797159900000540BAXPQC_94ecc0b5a51708dfa2fbc782bd676def_17456&search_date=11122026&expected_price_uuid=01a263b7-09e7-8030-6cb6-31f227f50954&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=_XPvYFA0lWFWT3jF7GFTmw&expected_price_source=share&expected_price_currency=rub&expected_price=17458",
-      "origin_airport": "BAX",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-13T02:05:00+07:00",
-      "airline": "VJ",
-      "destination": "PQC",
-      "origin": "BAX",
-      "price": 17458,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 540,
-      "duration_to": 540,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 0.8088888888888889
-    },
     {
       "flight_number": "5338",
       "link": "/search/NQZ1612PQC1?t=VSV17973810001797415200000450NQZPQC_3926223c670be979dcdca3590c285b8f_25740&search_date=11122026&expected_price_uuid=01a2636e-5b0f-8030-e93c-cf85e7f8e151&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=UyIwzC-MRUAt9YdBho6K4g&expected_price_source=share&expected_price_currency=rub&expected_price=25740",
@@ -617,6 +599,7 @@
     995796,
     2998294,
     7863627,
-    6398256
+    6398256,
+    7492672
   ]
 }
