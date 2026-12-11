@@ -355,27 +355,13 @@
     {
       "id": "MOW-SGN-2027-01-08-29914",
       "time": 1796980241.7420347
+    },
+    {
+      "id": "OVB-NHA-2026-12-14-28739",
+      "time": 1796982034.5348575
     }
   ],
   "queue": [
-    {
-      "flight_number": "830",
-      "link": "/search/OVB2312NHA1?t=SU17980701001798097700000460OVBCXR_cfa89e2fcc02fdb91bb3570ea28544a1_40094&search_date=11122026&expected_price_uuid=01a263b8-18e4-8030-22ad-0510b5172fd5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iDjNo3g2fNqoPZJBzt0V7w&expected_price_source=share&expected_price_currency=rub&expected_price=40098",
-      "origin_airport": "OVB",
-      "destination_airport": "CXR",
-      "departure_at": "2026-12-23T23:55:00+07:00",
-      "airline": "SU",
-      "destination": "NHA",
-      "origin": "OVB",
-      "price": 40098,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 460,
-      "duration_to": 460,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 16.607892720306513
-    },
     {
       "flight_number": "406",
       "link": "/search/SVX2012NHA1?t=SU17977458001797855900001715SVXVKOSVOCXR_b73ad104a8c65856387b8a2624cc31b0_49717&search_date=11122026&expected_price_uuid=01a262f2-332b-8030-a2c0-9df7763da319&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=o3zRVwzST57OQI8pZ8mrTA&expected_price_source=share&expected_price_currency=rub&expected_price=49722",
@@ -566,6 +552,7 @@
     6398256,
     7492672,
     7334596,
-    4593234
+    4593234,
+    3004961
   ]
 }
