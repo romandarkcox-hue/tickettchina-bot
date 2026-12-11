@@ -415,27 +415,13 @@
     {
       "id": "MOW-IST-2026-12-13-4908",
       "time": 1796972478.1106813
+    },
+    {
+      "id": "TBS-IST-2026-12-16-7084",
+      "time": 1796974259.4229178
     }
   ],
   "queue": [
-    {
-      "flight_number": "228",
-      "link": "/search/TBS1612IST1?t=VF17974011001797407100000160TBSSAW_ef7d889d6163ca8e6c1725a578a8db4b_7082&search_date=10122026&expected_price_uuid=01a25f45-e4fe-8030-2202-f7c15147b2eb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=afRty9eSVKI1E-GlOWjosA&expected_price_source=share&expected_price_currency=rub&expected_price=7084",
-      "origin_airport": "TBS",
-      "destination_airport": "SAW",
-      "departure_at": "2026-12-16T06:05:00+04:00",
-      "airline": "VF",
-      "destination": "IST",
-      "origin": "TBS",
-      "price": 7084,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 160,
-      "duration_to": 160,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 6.967816091954023
-    },
     {
       "flight_number": "839",
       "link": "/search/MOW1312AYT1?t=DP17971452001797163800000310VKOAYT_e28f5c2df3de7f235a8f87ca4729b36d_5024&search_date=11122026&expected_price_uuid=01a263a4-913d-8030-e0cc-e8d442780f51&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=HB8jsrug2Ap1fjvdGFaxkQ&expected_price_source=share&expected_price_currency=rub&expected_price=5024",
@@ -1051,6 +1037,7 @@
     4580844,
     6835457,
     5202424,
-    782316
+    782316,
+    2378549
   ]
 }
