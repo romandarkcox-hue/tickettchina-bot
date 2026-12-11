@@ -359,28 +359,12 @@
     {
       "id": "DXB-TAS-2026-12-31-12109",
       "time": 1796988931.764543
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "1035",
-      "link": "/search/SHJ3112BAK1?t=QR17987613001798808700000790SHJDOHGYD_9be7f0876fd419178a04bb14729eaddb_18837&search_date=09122026&expected_price_uuid=01a25cbf-349c-8031-2643-ba88619bac69&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=qFCA0u3663g8orpwqptxJQ&expected_price_source=share&expected_price_currency=rub&expected_price=18837",
-      "origin_airport": "SHJ",
-      "destination_airport": "GYD",
-      "departure_at": "2026-12-31T23:55:00+04:00",
-      "airline": "QR",
-      "destination": "BAK",
-      "origin": "SHJ",
-      "price": 18837,
-      "gate": "Farera",
-      "return_transfers": 0,
-      "duration": 790,
-      "duration_to": 335,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 23,
-      "reverse": true
+      "id": "SHJ-BAK-2026-12-31-18837",
+      "time": 1796990733.0932355
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-11"
 }
