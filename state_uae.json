@@ -359,27 +359,13 @@
     {
       "id": "AER-DXB-2026-12-15-8771",
       "time": 1796970938.9142926
+    },
+    {
+      "id": "KZN-DXB-2026-12-15-7583",
+      "time": 1796972734.4996243
     }
   ],
   "queue": [
-    {
-      "flight_number": "5844",
-      "link": "/search/KZN1512DXB1?t=DP17973741001797431700000900KZNSVOVKODWC_95d92ca37846cbcc39ab6cb40a08406d_7573&search_date=11122026&expected_price_uuid=01a263b2-182e-8030-60f9-220e3c3e74d2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=PrHZR-4LB9aoORX-FDvCmg&expected_price_source=share&expected_price_currency=rub&expected_price=7574",
-      "origin_airport": "KZN",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-15T22:35:00+03:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "KZN",
-      "price": 7574,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 900,
-      "duration_to": 505,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 9.605191570881226
-    },
     {
       "flight_number": "6542",
       "link": "/search/SVX1412DXB1?t=DP17972739001797345300001250SVXSVOVKODWC_2787e4432670d4712bc8d91389002c4d_10102&search_date=11122026&expected_price_uuid=01a2639e-26ac-8030-a807-87db319a04a9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1hzt9q_4N1r4GKol-nWGfA&expected_price_source=share&expected_price_currency=rub&expected_price=10103",
