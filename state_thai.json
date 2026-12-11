@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-BKK-2026-12-05-25028",
-      "time": 1796370641.807349
-    },
-    {
       "id": "TAS-KBV-2026-12-07-20652",
       "time": 1796372444.010665
     },
@@ -363,27 +359,13 @@
     {
       "id": "VVO-BKK-2026-12-18-19445",
       "time": 1796973643.0866866
+    },
+    {
+      "id": "OVB-HKT-2026-12-13-23892",
+      "time": 1796975444.7501566
     }
   ],
   "queue": [
-    {
-      "flight_number": "3515",
-      "link": "/search/OVB1312HKT1?t=9Z17971308001797156600000430OVBHKT_d1ab888a9a7177ffd356eb4e9137cbd8_28875&search_date=11122026&expected_price_uuid=01a263c1-c333-8030-691f-97a12e67f42a&static_fare_key=TY%7CP0%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=yMsuafyOdAGLUhy7IE8Hhw&expected_price_source=share&expected_price_currency=rub&expected_price=28878",
-      "origin_airport": "OVB",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-13T03:00:00+07:00",
-      "airline": "9Z",
-      "destination": "HKT",
-      "origin": "OVB",
-      "price": 28878,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 430,
-      "duration_to": 430,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 18.60249042145594
-    },
     {
       "flight_number": "865",
       "link": "/search/ALA1512BKK1?t=XJ17972940001797325500000405ALADMK_70f44b4c77605cc3923f5cb8f500359e_19771&search_date=11122026&expected_price_uuid=01a263a4-1362-8030-a0a9-aef2c0f5e422&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-wrJLJk0Vpw6i7QVq93KUw&expected_price_source=share&expected_price_currency=rub&expected_price=19773",
