@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-HKT-2026-12-10-31324",
-      "time": 1796377843.0050154
-    },
-    {
       "id": "LED-BKK-2026-12-14-33512",
       "time": 1796379641.111545
     },
@@ -363,27 +359,13 @@
     {
       "id": "MOW-HKT-2027-01-09-32047",
       "time": 1796980845.665926
+    },
+    {
+      "id": "LED-BKK-2027-01-09-34257",
+      "time": 1796982645.4538317
     }
   ],
   "queue": [
-    {
-      "flight_number": "422",
-      "link": "/search/LED0901BKK1?t=C617995092001799579100000925LEDTASBKK_3026652381dc3042c59b6a852dd5edc4_33424&search_date=11122026&expected_price_uuid=01a263a2-d6a0-8030-aedb-f67f04b3270b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BYp0dS4kVs7QcL0GxViZBg&expected_price_source=share&expected_price_currency=rub&expected_price=33427",
-      "origin_airport": "LED",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-09T15:40:00+03:00",
-      "airline": "C6",
-      "destination": "BKK",
-      "origin": "LED",
-      "price": 33427,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 925,
-      "duration_to": 670,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 3.2120689655172416
-    },
     {
       "flight_number": "1022",
       "link": "/search/LED1112HKT1?t=DV17969955001797077100001120LEDNQZHKT_19fdc6497bf07a3e710f08c23dd9b7e1_33844&search_date=11122026&expected_price_uuid=01a263bd-3659-8030-abf2-0f22255531a3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fzUnLQ-XbOghAgeH-LcWgw&expected_price_source=share&expected_price_currency=rub&expected_price=33847",
