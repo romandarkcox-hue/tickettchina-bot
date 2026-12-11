@@ -363,27 +363,13 @@
     {
       "id": "OVB-HKT-2026-12-13-23892",
       "time": 1796975444.7501566
+    },
+    {
+      "id": "ALA-BKK-2026-12-15-19820",
+      "time": 1796977243.3021262
     }
   ],
   "queue": [
-    {
-      "flight_number": "865",
-      "link": "/search/ALA1512BKK1?t=XJ17972940001797325500000405ALADMK_70f44b4c77605cc3923f5cb8f500359e_19771&search_date=11122026&expected_price_uuid=01a263a4-1362-8030-a0a9-aef2c0f5e422&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-wrJLJk0Vpw6i7QVq93KUw&expected_price_source=share&expected_price_currency=rub&expected_price=19773",
-      "origin_airport": "ALA",
-      "destination_airport": "DMK",
-      "departure_at": "2026-12-15T00:20:00+06:00",
-      "airline": "XJ",
-      "destination": "BKK",
-      "origin": "ALA",
-      "price": 19773,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 405,
-      "duration_to": 405,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 4.9655172413793105
-    },
     {
       "flight_number": "1097",
       "link": "/search/SVX1112HKT1?t=DV17970048001797077100001085SVXNQZHKT_f12a8bf752c46349727b77bf96bd11be_30914&search_date=11122026&expected_price_uuid=01a263bb-7682-8030-e340-eefc4ca77631&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZRJntFoTninOh7Z9wpdDHA&expected_price_source=share&expected_price_currency=rub&expected_price=30917",
