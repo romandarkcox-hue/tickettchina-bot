@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-SGN-2026-12-09-25548",
-      "time": 1796373645.5838416
-    },
-    {
-      "id": "NQZ-PQC-2026-12-04-21426",
-      "time": 1796375439.5987947
-    },
-    {
       "id": "OVB-NHA-2026-12-15-29315",
       "time": 1796377244.6779952
     },
@@ -359,27 +351,13 @@
     {
       "id": "NQZ-PQC-2026-12-16-26400",
       "time": 1796978436.3751173
+    },
+    {
+      "id": "MOW-SGN-2027-01-08-29914",
+      "time": 1796980241.7420347
     }
   ],
   "queue": [
-    {
-      "flight_number": "496",
-      "link": "/search/MOW0701SGN1?t=JD17993526001799457900001515SVOTAOSGN_000e450ee9c291393d6a713a427e2392_27974&search_date=11122026&expected_price_uuid=01a2639d-502d-8030-2c81-093a31417746&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=IMZ3KfzMfB0uxnfgGp6y2A&expected_price_source=share&expected_price_currency=rub&expected_price=27977",
-      "origin_airport": "SVO",
-      "destination_airport": "SGN",
-      "departure_at": "2027-01-07T20:10:00+03:00",
-      "airline": "JD",
-      "destination": "SGN",
-      "origin": "MOW",
-      "price": 27977,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 1515,
-      "duration_to": 840,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "830",
       "link": "/search/OVB2312NHA1?t=SU17980701001798097700000460OVBCXR_cfa89e2fcc02fdb91bb3570ea28544a1_40094&search_date=11122026&expected_price_uuid=01a263b8-18e4-8030-22ad-0510b5172fd5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iDjNo3g2fNqoPZJBzt0V7w&expected_price_source=share&expected_price_currency=rub&expected_price=40098",
@@ -587,6 +565,7 @@
     7863627,
     6398256,
     7492672,
-    7334596
+    7334596,
+    4593234
   ]
 }
