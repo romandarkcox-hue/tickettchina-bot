@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-KBV-2026-12-07-20652",
-      "time": 1796372444.010665
-    },
-    {
-      "id": "SVX-BKK-2026-12-07-27748",
-      "time": 1796374242.0289068
-    },
-    {
       "id": "MOW-HKT-2026-12-04-25620",
       "time": 1796376042.9873884
     },
@@ -367,27 +359,13 @@
     {
       "id": "ALA-BKK-2026-12-15-19820",
       "time": 1796977243.3021262
+    },
+    {
+      "id": "SVX-HKT-2026-12-14-34589",
+      "time": 1796979044.6090324
     }
   ],
   "queue": [
-    {
-      "flight_number": "1097",
-      "link": "/search/SVX1112HKT1?t=DV17970048001797077100001085SVXNQZHKT_f12a8bf752c46349727b77bf96bd11be_30914&search_date=11122026&expected_price_uuid=01a263bb-7682-8030-e340-eefc4ca77631&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZRJntFoTninOh7Z9wpdDHA&expected_price_source=share&expected_price_currency=rub&expected_price=30917",
-      "origin_airport": "SVX",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-11T16:00:00+05:00",
-      "airline": "WZ",
-      "destination": "HKT",
-      "origin": "SVX",
-      "price": 30917,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1085,
-      "duration_to": 590,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 11.453793103448275
-    },
     {
       "flight_number": "1010",
       "link": "/search/MOW1112HKT1?t=DV17969925001797077100001170VKONQZHKT_e55afd84c2273d3507de496dee14ee1b_31825&search_date=11122026&expected_price_uuid=01a263c0-be06-8031-6bd8-826b737e12f0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tiXzuSymKTGjes3naRP2jw&expected_price_source=share&expected_price_currency=rub&expected_price=31828",
