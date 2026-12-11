@@ -154,7 +154,8 @@
   2102605,
   1975269,
   3336579,
-  9288822
+  9288822,
+  894787
  ],
  "wish_order": {
   "morning": [
@@ -217,9 +218,9 @@
  "done_morning": "2026-12-11",
  "done_day": "2026-12-11",
  "done_night": "2026-12-10",
- "done_history": "2026-12-10",
+ "done_history": "2026-12-11",
  "done_vk_morning": "2026-12-11",
  "done_vk_day": "2026-12-11",
  "done_vk_night": "2026-12-10",
- "done_vk_history": "2026-12-10"
+ "done_vk_history": "2026-12-11"
 }
