@@ -355,28 +355,13 @@
     {
       "id": "PQC-ALA-2026-12-13-9316",
       "time": 1797072047.9256003
+    },
+    {
+      "id": "NHA-MOW-2026-12-27-13419",
+      "time": 1797073833.1809065
     }
   ],
   "queue": [
-    {
-      "flight_number": "3548",
-      "link": "/search/NHA2712MOW1?t=N417983701001798396800000685CXRSVO_47abfafe822a311d0cd2f5f862e7a49e_13419&search_date=12122026&expected_price_uuid=01a268e1-967e-8031-6439-d3a8de25bb87&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=0nFodxtvUyI6uEChSSXG_Q&expected_price_source=share&expected_price_currency=rub&expected_price=13419",
-      "origin_airport": "CXR",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-27T11:15:00+07:00",
-      "airline": "N4",
-      "destination": "MOW",
-      "origin": "NHA",
-      "price": 13419,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 685,
-      "duration_to": 685,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "5331",
       "link": "/search/PQC1312MOW1?t=DV17971632001797243600001580PQCCITVKO_712cc2e0d19ee91a28adad456cc6bfdd_16752&search_date=12122026&expected_price_uuid=01a268dd-8a68-8031-21ad-1b60ddf72e77&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=P_QTLqJSw2HLSGgKy7m2TA&expected_price_source=share&expected_price_currency=rub&expected_price=16752",
@@ -527,7 +512,8 @@
     4559791,
     4914403,
     5150143,
-    2459531
+    2459531,
+    8569243
   ],
   "queue_total": 13
 }
