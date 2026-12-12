@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KHV-SHA-2026-12-09-11588",
-      "time": 1796456741.637581
-    },
-    {
       "id": "KHV-HRB-2026-12-18-7146",
       "time": 1796458541.3077245
     },
@@ -351,28 +347,14 @@
     {
       "id": "NQZ-URC-2026-12-16-7595",
       "time": 1797059743.6004999
+    },
+    {
+      "id": "KHV-HRB-2026-12-14-9315",
+      "time": 1797061548.9245808
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "5456",
-      "link": "/search/KHV1412HRB1?t=SU17972805001797279300000100KHVHRB_9b93ee1a6e7835164369c8847bbe84a3_9315&search_date=12122026&expected_price_uuid=01a268a9-1b8a-8030-e184-52c8465244e4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=NiMlEZd2EVqnYBFliXNJeA&expected_price_source=share&expected_price_currency=rub&expected_price=9315",
-      "origin_airport": "KHV",
-      "destination_airport": "HRB",
-      "departure_at": "2026-12-14T20:35:00+10:00",
-      "airline": "HZ",
-      "destination": "HRB",
-      "origin": "KHV",
-      "price": 9315,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 100,
-      "duration_to": 100,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22
-    },
     {
       "flight_number": "5468",
       "link": "/search/VVO1412BJS1?t=SU17972082001797211200000170VVOPKX_e18037d04c288f75a75ab00d12e75db4_7666&search_date=12122026&expected_price_uuid=01a268a7-c728-8030-a2d1-8801039de575&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6xMnBcHRHWTDCsEkDLayIQ&expected_price_source=share&expected_price_currency=rub&expected_price=7666",
@@ -907,7 +889,8 @@
     4448583,
     264778,
     1617470,
-    3623085
+    3623085,
+    7353034
   ],
   "queue_total": 13,
   "vk_date": "2026-12-12",
