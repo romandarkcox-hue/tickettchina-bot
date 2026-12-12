@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-HKT-2026-12-06-29398",
-      "time": 1796464242.5877688
-    },
-    {
-      "id": "OVB-BKK-2026-12-07-29957",
-      "time": 1796466041.443116
-    },
-    {
       "id": "HKT-MOW-2026-12-07-14335",
       "time": 1796467837.5787652
     },
@@ -367,27 +359,13 @@
     {
       "id": "LED-BKK-2027-01-09-33792",
       "time": 1797069042.1413875
+    },
+    {
+      "id": "LED-HKT-2026-12-13-33856",
+      "time": 1797070842.213676
     }
   ],
   "queue": [
-    {
-      "flight_number": "854",
-      "link": "/search/LED1512HKT1?t=EY17973336001797404700000945LEDAUHHKT_24aaaf855324723edfd929017a6c1eb5_36263&search_date=12122026&expected_price_uuid=01a268e7-c5bc-8031-2a7e-8bdc50453997&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LkfDv3bqwapp2B3hM0k-gA&expected_price_source=share&expected_price_currency=rub&expected_price=36263",
-      "origin_airport": "LED",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-15T11:20:00+03:00",
-      "airline": "EY",
-      "destination": "HKT",
-      "origin": "LED",
-      "price": 36263,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 945,
-      "duration_to": 805,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 17.644750957854406
-    },
     {
       "flight_number": "528",
       "link": "/search/HKT2412MOW1?t=C617981190001798236300002195HKTTASSVO_2bee8998ee5fce9b48759a70eb850840_18133&search_date=12122026&expected_price_uuid=01a268e5-c0ed-8030-290f-08ea74e3a30b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dLv0khphSM4tNAI6SLJ2JQ&expected_price_source=share&expected_price_currency=rub&expected_price=18133",
