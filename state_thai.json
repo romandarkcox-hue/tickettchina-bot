@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-HKT-2026-12-06-19426",
-      "time": 1796455240.9067216
-    },
-    {
       "id": "LED-HKT-2026-12-05-22976",
       "time": 1796457044.7024689
     },
@@ -363,27 +359,13 @@
     {
       "id": "OVB-BKK-2026-12-14-29821",
       "time": 1797058244.7772105
+    },
+    {
+      "id": "OVB-HKT-2026-12-15-18992",
+      "time": 1797060042.222871
     }
   ],
   "queue": [
-    {
-      "flight_number": "3515",
-      "link": "/search/OVB1512HKT1?t=9Z17973207001797347700000450OVBHKT_c0002ef499683e7385f6a6e680a87925_18992&search_date=12122026&expected_price_uuid=01a268e9-0d49-8031-6278-2f3d0d6f205a&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=OzHMfpZiJkhLSIrcwBNGoQ&expected_price_source=share&expected_price_currency=rub&expected_price=18992",
-      "origin_airport": "OVB",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-15T07:45:00+07:00",
-      "airline": "9Z",
-      "destination": "HKT",
-      "origin": "OVB",
-      "price": 18992,
-      "gate": "AviaOperator",
-      "return_transfers": 0,
-      "duration": 450,
-      "duration_to": 450,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 17.840038314176244
-    },
     {
       "flight_number": "910",
       "link": "/search/MOW0701BKK1?t=CA17993529001799453400001435SVOPEKBKK_7d29e5e980c0ec10b1dc639feb53e2f6_30275&search_date=12122026&expected_price_uuid=01a268ca-203b-8030-a023-6f0276a0705d&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH1%7CR0%7CTBC1&itinerary_key=ByqTMupni-xhQSw8ssN3Eg&expected_price_source=share&expected_price_currency=rub&expected_price=30275",
