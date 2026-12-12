@@ -419,27 +419,13 @@
     {
       "id": "LED-IST-2026-12-12-7703",
       "time": 1797067857.1580515
+    },
+    {
+      "id": "KZN-AYT-2026-12-15-6218",
+      "time": 1797069669.041068
     }
   ],
   "queue": [
-    {
-      "flight_number": "5844",
-      "link": "/search/KZN1512AYT1?t=DP17973741001797443700001160KZNSVOVKOAYT_78f1b76d5ea7d08c50121fb8ae98e000_6218&search_date=12122026&expected_price_uuid=01a268bf-a54c-8031-6d1f-3ce9d6008faa&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=T-Hzummcdjl_wDIbgpriWA&expected_price_source=share&expected_price_currency=rub&expected_price=6218",
-      "origin_airport": "KZN",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-15T22:35:00+03:00",
-      "airline": "DP",
-      "destination": "AYT",
-      "origin": "KZN",
-      "price": 6218,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1160,
-      "duration_to": 420,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 11.693716475095785
-    },
     {
       "flight_number": "742",
       "link": "/search/TAS1412IST1?t=DP17972166001797250500000685TASVKOIST_9d11a5edbc2742bb8050bd07eb31e5a6_8768&search_date=12122026&expected_price_uuid=01a268d3-fc32-8031-272f-a20c5a283aa5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eTOjny-5QOo8WvOKX49LXw&expected_price_source=share&expected_price_currency=rub&expected_price=8768",
@@ -985,7 +971,8 @@
     2455965,
     5400764,
     3702116,
-    3685615
+    3685615,
+    2723494
   ],
   "vk_date": "2026-12-12",
   "vk_done": 3,
