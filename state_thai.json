@@ -363,27 +363,13 @@
     {
       "id": "MOW-HKT-2026-12-14-31883",
       "time": 1797065445.928543
+    },
+    {
+      "id": "SVX-HKT-2026-12-14-30723",
+      "time": 1797067240.7871895
     }
   ],
   "queue": [
-    {
-      "flight_number": "472",
-      "link": "/search/SVX1101HKT1?t=C617996289001799737800001695SVXTASHKT_78210a77d717cd1b3241f7917ede81b9_31979&search_date=12122026&expected_price_uuid=01a268df-04ab-8031-26ef-38f74974d13a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LqwqLH2_QLqMDtL-SatmDg&expected_price_source=share&expected_price_currency=rub&expected_price=31979",
-      "origin_airport": "SVX",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-11T00:55:00+05:00",
-      "airline": "C6",
-      "destination": "HKT",
-      "origin": "SVX",
-      "price": 31979,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 1695,
-      "duration_to": 545,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 11.42206896551724
-    },
     {
       "flight_number": "620",
       "link": "/search/LED1412BKK1?t=SU17972070001797257400000600LEDBKK_daf6f036dde2078b07a48db991bbd4d2_35575&search_date=12122026&expected_price_uuid=01a268df-e3ad-8030-e495-d06402a78b9d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=peJWByShaphBQ4BKx56JZQ&expected_price_source=share&expected_price_currency=rub&expected_price=35575",
