@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KRR-IST-2026-12-05-4735",
-      "time": 1796454073.3269868
-    },
-    {
       "id": "TBS-IST-2026-12-10-6910",
       "time": 1796455854.2722783
     },
@@ -419,27 +415,13 @@
     {
       "id": "LED-AYT-2026-12-15-6700",
       "time": 1797057059.4507415
+    },
+    {
+      "id": "MOW-AYT-2026-12-15-4980",
+      "time": 1797058875.8875902
     }
   ],
   "queue": [
-    {
-      "flight_number": "839",
-      "link": "/search/MOW1612AYT1?t=DP17974251001797443700000310VKOAYT_8c74ebcb61eab6a57e35067a77d7b878_4992&search_date=12122026&expected_price_uuid=01a268d5-ece6-8030-6232-580ad1437adc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2XJoIbgzokLe6USGXaQ0pQ&expected_price_source=share&expected_price_currency=rub&expected_price=4992",
-      "origin_airport": "VKO",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-16T12:45:00+03:00",
-      "airline": "DP",
-      "destination": "AYT",
-      "origin": "MOW",
-      "price": 4992,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 310,
-      "duration_to": 310,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.238888888888889
-    },
     {
       "flight_number": "228",
       "link": "/search/TBS2412IST1?t=VF17980923001798098300000160TBSSAW_b93024c5bd89d8882dcfd5738e244cfa_6900&search_date=11122026&expected_price_uuid=01a2670a-015e-8030-60c1-403dea46984e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=afRty9eSVKI1E-GlOWjosA&expected_price_source=share&expected_price_currency=rub&expected_price=6900",
@@ -1087,7 +1069,8 @@
     2337485,
     196522,
     4119697,
-    7042641
+    7042641,
+    7509309
   ],
   "vk_date": "2026-12-12",
   "vk_done": 1,
