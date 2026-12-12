@@ -359,27 +359,13 @@
     {
       "id": "KZN-DXB-2026-12-15-7539",
       "time": 1797059132.446937
+    },
+    {
+      "id": "MRV-DXB-2026-12-14-10819",
+      "time": 1797060941.9413998
     }
   ],
   "queue": [
-    {
-      "flight_number": "6914",
-      "link": "/search/MRV1412DXB1?t=DP17972484001797345300001555MRVSVOVKODWC_2ef1359115987508db28081756220122_10819&search_date=12122026&expected_price_uuid=01a268a0-2747-8030-eb8e-83a5fa3e2c8e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=E8ASn2m0CB5H6qn94QSozg&expected_price_source=share&expected_price_currency=rub&expected_price=10819",
-      "origin_airport": "MRV",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-14T11:40:00+03:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "MRV",
-      "price": 10819,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1555,
-      "duration_to": 595,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 12.185823754789274
-    },
     {
       "flight_number": "204",
       "link": "/search/LED1512DXB1?t=DP17973660001797431700001035LEDVKODWC_c26e2d99d7779d152f4d8682a95e7089_8038&search_date=12122026&expected_price_uuid=01a268d6-e1e2-8030-a908-661a0595489a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=wcIq1U7F34EFWU10qVYonQ&expected_price_source=share&expected_price_currency=rub&expected_price=8038",
