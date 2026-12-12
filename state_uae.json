@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AUH-MOW-2026-12-31-9546",
-      "time": 1796468742.2891426
-    },
-    {
       "id": "DXB-TAS-2026-12-31-12345",
       "time": 1796470533.8303792
     },
@@ -363,28 +359,13 @@
     {
       "id": "AUH-MOW-2026-12-30-8169",
       "time": 1797073537.043781
+    },
+    {
+      "id": "DXB-TAS-2026-12-22-12118",
+      "time": 1797075331.1920898
     }
   ],
   "queue": [
-    {
-      "flight_number": "902",
-      "link": "/search/DXB2212TAS1?t=HH17979498001797967800000240DWCTAS_a351922aca79c0a194aa564dc864cb02_12118&search_date=12122026&expected_price_uuid=01a2687f-ac9e-8030-66bb-9a11576f2851&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=bCUw27j9QbZr01haT8dSQQ&expected_price_source=share&expected_price_currency=rub&expected_price=12118",
-      "origin_airport": "DWC",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-22T14:30:00+04:00",
-      "airline": "HH",
-      "destination": "TAS",
-      "origin": "DXB",
-      "price": 12118,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 240,
-      "duration_to": 240,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "273",
       "link": "/search/SHJ0601TAS1?t=G917992218001799239800000240SHJTAS_0f3bb38185f199fb9f6e33c1ed4dc89f_16703&search_date=11122026&expected_price_uuid=01a2658e-9e2d-8031-6caf-5634b5a3f0a8&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=jWbdupYGH58nKkHMJUYMtA&expected_price_source=share&expected_price_currency=rub&expected_price=16703",
