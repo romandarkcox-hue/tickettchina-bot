@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "EVN-DXB-2026-12-13-13688",
-      "time": 1796463335.651122
-    },
-    {
       "id": "DYU-DXB-2026-12-08-17693",
       "time": 1796465132.5622253
     },
@@ -363,27 +359,13 @@
     {
       "id": "EVN-DXB-2026-12-15-14521",
       "time": 1797068135.062297
+    },
+    {
+      "id": "BAK-DXB-2026-12-14-16530",
+      "time": 1797069931.2760985
     }
   ],
   "queue": [
-    {
-      "flight_number": "746",
-      "link": "/search/BAK1412DXB1?t=UT17972607001797346800001435GYDVKODWC_a6cfbd24f251b6554a6fd7f112f14ed7_16520&search_date=11122026&expected_price_uuid=01a26759-8d55-8030-ab3b-36460363c64f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pjC8P0HLDtdfkUwFWugh5A&expected_price_source=share&expected_price_currency=rub&expected_price=16518",
-      "origin_airport": "GYD",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-14T15:05:00+04:00",
-      "airline": "UT",
-      "destination": "DXB",
-      "origin": "BAK",
-      "price": 16518,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1435,
-      "duration_to": 590,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 8.703512132822478
-    },
     {
       "flight_number": "794",
       "link": "/search/DXB0101MOW1?t=DP17988243001798843800000385DWCVKO_7a0a689a71464293fb5c5b76290babb2_7196&search_date=12122026&expected_price_uuid=01a2689f-bca7-8030-69e9-b13853d8787f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=JVtjvgaWSGT9sh4Jif5rvQ&expected_price_source=share&expected_price_currency=rub&expected_price=7196",
