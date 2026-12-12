@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-DXB-2026-12-07-12927",
-      "time": 1796461539.3734658
-    },
-    {
       "id": "EVN-DXB-2026-12-13-13688",
       "time": 1796463335.651122
     },
@@ -363,27 +359,13 @@
     {
       "id": "SVX-AUH-2026-12-17-13121",
       "time": 1797066339.2720013
+    },
+    {
+      "id": "EVN-DXB-2026-12-15-14521",
+      "time": 1797068135.062297
     }
   ],
   "queue": [
-    {
-      "flight_number": "786",
-      "link": "/search/EVN1512DXB1?t=DP17973069001797431700002080EVNVKODWC_6d61a3a537e7911abca85171625d4bbb_14521&search_date=12122026&expected_price_uuid=01a268b3-7287-8031-6538-c23c4a1c47de&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=hiNLUknfgkILaj-norn7fw&expected_price_source=share&expected_price_currency=rub&expected_price=14521",
-      "origin_airport": "EVN",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-15T03:55:00+04:00",
-      "airline": "UT",
-      "destination": "DXB",
-      "origin": "EVN",
-      "price": 14521,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 2080,
-      "duration_to": 605,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.98978288633461
-    },
     {
       "flight_number": "746",
       "link": "/search/BAK1412DXB1?t=UT17972607001797346800001435GYDVKODWC_a6cfbd24f251b6554a6fd7f112f14ed7_16520&search_date=11122026&expected_price_uuid=01a26759-8d55-8030-ab3b-36460363c64f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pjC8P0HLDtdfkUwFWugh5A&expected_price_source=share&expected_price_currency=rub&expected_price=16518",
