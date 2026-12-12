@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-DXB-2026-12-07-8110",
-      "time": 1796456142.635328
-    },
-    {
-      "id": "KRR-DXB-2026-12-11-6850",
-      "time": 1796457942.4392583
-    },
-    {
       "id": "SVX-DXB-2026-12-10-9197",
       "time": 1796459738.1694345
     },
@@ -363,27 +355,13 @@
     {
       "id": "MRV-DXB-2026-12-14-10819",
       "time": 1797060941.9413998
+    },
+    {
+      "id": "LED-DXB-2026-12-15-8127",
+      "time": 1797062742.4559357
     }
   ],
   "queue": [
-    {
-      "flight_number": "204",
-      "link": "/search/LED1512DXB1?t=DP17973660001797431700001035LEDVKODWC_c26e2d99d7779d152f4d8682a95e7089_8038&search_date=12122026&expected_price_uuid=01a268d6-e1e2-8030-a908-661a0595489a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=wcIq1U7F34EFWU10qVYonQ&expected_price_source=share&expected_price_currency=rub&expected_price=8038",
-      "origin_airport": "LED",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-15T20:20:00+03:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "LED",
-      "price": 8038,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1035,
-      "duration_to": 495,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "6526",
       "link": "/search/OVB1512DXB1?t=DP17973210001797431700002025OVBSVOVKODWC_6704f8c4446f4ef7037bd33fcc99ddbc_11511&search_date=12122026&expected_price_uuid=01a268c7-89d5-8031-6324-7e5dd730f6d5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=J5XAS6MQw89gqT-zC9Y6uA&expected_price_source=share&expected_price_currency=rub&expected_price=11511",
