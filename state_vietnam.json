@@ -355,27 +355,13 @@
     {
       "id": "IKT-NHA-2026-12-18-27491",
       "time": 1797064836.7028332
+    },
+    {
+      "id": "MOW-HAN-2027-01-09-29131",
+      "time": 1797066632.2555902
     }
   ],
   "queue": [
-    {
-      "flight_number": "844",
-      "link": "/search/MOW0901HAN1?t=EY17995386001799604600000860SVOAUHHAN_ece73977bb712e789207837dd4f462d3_29131&search_date=12122026&expected_price_uuid=01a268d3-5f23-8030-aaab-2880921286bd&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hqs3wfHAaQBv2JkRHfOIiw&expected_price_source=share&expected_price_currency=rub&expected_price=29131",
-      "origin_airport": "SVO",
-      "destination_airport": "HAN",
-      "departure_at": "2027-01-09T23:50:00+03:00",
-      "airline": "EY",
-      "destination": "HAN",
-      "origin": "MOW",
-      "price": 29131,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 860,
-      "duration_to": 725,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "1413",
       "link": "/search/SVX1212NHA1?t=SU17971116001797257400002310SVXSVOCXR_664c3785186945d456f827fef5e140bf_40966&search_date=12122026&expected_price_uuid=01a26899-fb1f-8030-e879-a598c14bb712&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=uT8QJTY39BtQlu0TvEOVgA&expected_price_source=share&expected_price_currency=rub&expected_price=40966",
@@ -596,7 +582,8 @@
     5016144,
     2996302,
     7151967,
-    2414572
+    2414572,
+    4559791
   ],
   "queue_total": 13
 }
