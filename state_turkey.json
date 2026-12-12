@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-IST-2026-12-07-5833",
-      "time": 1796461264.2592485
-    },
-    {
       "id": "LED-IST-2026-12-07-7380",
       "time": 1796463055.3891137
     },
@@ -419,27 +415,13 @@
     {
       "id": "BAK-IST-2026-12-17-7217",
       "time": 1797064255.6738532
+    },
+    {
+      "id": "AER-AYT-2026-12-16-7484",
+      "time": 1797066069.5248837
     }
   ],
   "queue": [
-    {
-      "flight_number": "5051",
-      "link": "/search/AER1412AYT1?t=A417972280001797236400000140AERAYT_61f03b2f3f3f9bdb972b9091e43bcb93_5929&search_date=12122026&expected_price_uuid=01a268d6-ef8c-8031-2a86-617bf2886d9f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=GjqSPunZ98lvCL7r2AkAow&expected_price_source=share&expected_price_currency=rub&expected_price=5929",
-      "origin_airport": "AER",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-14T06:00:00+03:00",
-      "airline": "A4",
-      "destination": "AYT",
-      "origin": "AER",
-      "price": 5929,
-      "gate": "SuperKassa",
-      "return_transfers": 0,
-      "duration": 140,
-      "duration_to": 140,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 9.973103448275863
-    },
     {
       "flight_number": "118",
       "link": "/search/LED1312IST1?t=2S17971728001797186900000235LEDIST_ea9073d5a3a736d08f89dc4a430bcab2_7648&search_date=12122026&expected_price_uuid=01a268bf-ae1e-8031-6425-1d84d386e254&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=jCpl3tL4zjOfnXFjwARWEw&expected_price_source=share&expected_price_currency=rub&expected_price=7648",
@@ -1019,9 +1001,10 @@
     7509309,
     2670698,
     2455965,
-    5400764
+    5400764,
+    3702116
   ],
   "vk_date": "2026-12-12",
-  "vk_done": 2,
+  "vk_done": 3,
   "queue_total": 15
 }
