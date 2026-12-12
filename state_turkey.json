@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-IST-2026-12-07-7380",
-      "time": 1796463055.3891137
-    },
-    {
       "id": "KZN-AYT-2026-12-07-6182",
       "time": 1796464876.3542607
     },
@@ -419,27 +415,13 @@
     {
       "id": "AER-AYT-2026-12-16-7484",
       "time": 1797066069.5248837
+    },
+    {
+      "id": "LED-IST-2026-12-12-7703",
+      "time": 1797067857.1580515
     }
   ],
   "queue": [
-    {
-      "flight_number": "118",
-      "link": "/search/LED1312IST1?t=2S17971728001797186900000235LEDIST_ea9073d5a3a736d08f89dc4a430bcab2_7648&search_date=12122026&expected_price_uuid=01a268bf-ae1e-8031-6425-1d84d386e254&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=jCpl3tL4zjOfnXFjwARWEw&expected_price_source=share&expected_price_currency=rub&expected_price=7648",
-      "origin_airport": "LED",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-13T14:40:00+03:00",
-      "airline": "2S",
-      "destination": "IST",
-      "origin": "LED",
-      "price": 7648,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 235,
-      "duration_to": 235,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 21.561839080459773
-    },
     {
       "flight_number": "5844",
       "link": "/search/KZN1512AYT1?t=DP17973741001797443700001160KZNSVOVKOAYT_78f1b76d5ea7d08c50121fb8ae98e000_6218&search_date=12122026&expected_price_uuid=01a268bf-a54c-8031-6d1f-3ce9d6008faa&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=T-Hzummcdjl_wDIbgpriWA&expected_price_source=share&expected_price_currency=rub&expected_price=6218",
@@ -1002,7 +984,8 @@
     2670698,
     2455965,
     5400764,
-    3702116
+    3702116,
+    3685615
   ],
   "vk_date": "2026-12-12",
   "vk_done": 3,
