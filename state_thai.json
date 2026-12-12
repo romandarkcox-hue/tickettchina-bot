@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-BKK-2026-12-07-19584",
-      "time": 1796458839.270472
-    },
-    {
       "id": "ALA-HKT-2026-12-09-25517",
       "time": 1796460642.2823267
     },
@@ -363,27 +359,13 @@
     {
       "id": "MOW-BKK-2027-01-08-30275",
       "time": 1797061845.0416837
+    },
+    {
+      "id": "NQZ-HKT-2026-12-14-16315",
+      "time": 1797063640.3217268
     }
   ],
   "queue": [
-    {
-      "flight_number": "5205",
-      "link": "/search/NQZ1412HKT1?t=VSV17972088001797244500000475NQZHKT_cf20fccbd28f3c54ee3e4ccc034368fc_18999&search_date=12122026&expected_price_uuid=01a268c4-54ec-8031-66ba-307cc4f263e3&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=-3975hiWnOu6KOxav3NobA&expected_price_source=share&expected_price_currency=rub&expected_price=18999",
-      "origin_airport": "NQZ",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-14T00:40:00+06:00",
-      "airline": "DV",
-      "destination": "HKT",
-      "origin": "NQZ",
-      "price": 18999,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 475,
-      "duration_to": 475,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.79
-    },
     {
       "flight_number": "806",
       "link": "/search/MOW0801HKT1?t=G917994489001799563500001670DMESHJHKT_fbad64cfbfb40dc380d94b78b0668ddc_31852&search_date=12122026&expected_price_uuid=01a268ce-715a-8030-e8d8-d37c7ee4d7ef&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=WjNLTYO7s9Dw00yZe6kw3A&expected_price_source=share&expected_price_currency=rub&expected_price=31852",
