@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "DXB-MOW-2026-12-31-7198",
-      "time": 1796466932.9470043
-    },
-    {
       "id": "AUH-MOW-2026-12-31-9546",
       "time": 1796468742.2891426
     },
@@ -363,28 +359,13 @@
     {
       "id": "DXB-MOW-2026-12-31-7171",
       "time": 1797071731.1787443
+    },
+    {
+      "id": "AUH-MOW-2026-12-30-8169",
+      "time": 1797073537.043781
     }
   ],
   "queue": [
-    {
-      "flight_number": "754",
-      "link": "/search/AUH3012MOW1?t=DP17986533001798672800000385AUHVKO_bd396bff02e66970c9a63ab400e724bb_8169&search_date=12122026&expected_price_uuid=01a268cc-e8a5-8031-296a-e9faf1ee97f4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Li9S4CIJcS651WSQSTVfNg&expected_price_source=share&expected_price_currency=rub&expected_price=8169",
-      "origin_airport": "AUH",
-      "destination_airport": "VKO",
-      "departure_at": "2026-12-30T17:55:00+04:00",
-      "airline": "DP",
-      "destination": "MOW",
-      "origin": "AUH",
-      "price": 8169,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 385,
-      "duration_to": 385,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "902",
       "link": "/search/DXB2212TAS1?t=HH17979498001797967800000240DWCTAS_a351922aca79c0a194aa564dc864cb02_12118&search_date=12122026&expected_price_uuid=01a2687f-ac9e-8030-66bb-9a11576f2851&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=bCUw27j9QbZr01haT8dSQQ&expected_price_source=share&expected_price_currency=rub&expected_price=12118",
